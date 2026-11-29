@@ -1285,11 +1285,13 @@
      "message": "programmé pour 2026-11-29T01:00:00.000Z"
     },
     "youtube": {
-     "id": "6b0688d3d8874a038cfe3236",
-     "message": "programmé pour 2026-11-29T01:00:00.000Z"
+     "id": "6b0b968a64285fb3375a02c2",
+     "message": "programmé pour 2026-12-07T01:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "relance_yt": "2026-12-07T01:00:00+00:00",
+   "relances_yt": 1,
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
