@@ -26,7 +26,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 2,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -1947,9 +1947,10 @@
     "youtube_description": "They walk into Fairy Garden. Only one team walks out.\nDragon against water should be easy for Zekrom & Mew… unless Keldeo & Regigigas has other plans.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #gamergram #gaming #pokemontrainer #videogames"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Zekrom & Mew vs Keldeo & Regigigas… is the favorite really safe? 🐉💧 #shorts",
+   "valide_le": "2026-12-01T18:06:18.328954+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP054.mp4"
   },
   "EP055": {
@@ -1966,15 +1967,19 @@
     "youtube_description": "This battle in Crystal Cave had me on the edge of my seat.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemonfan #gaming #gamingchannel #videogames #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Primo-Kyogre vs Phione… pure power, no excuses 🔵🔴 #shorts",
+   "valide_le": "2026-12-01T18:06:17.714717+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP055.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274071,
+  976274072
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
