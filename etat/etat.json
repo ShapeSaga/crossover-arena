@@ -1476,6 +1476,7 @@
     "titre": "Lycanroc vs Mega Blaziken… nobody's safe in this one 🪨🔥 #shorts",
     "youtube_description": "Lycanroc vs Mega Blaziken in Banquise. I did not expect this one to go like that.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gamergram #pokemontrainer #videogames #gaming #pokemonfan"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b09e298277f27038a355fe4",
@@ -1496,7 +1497,8 @@
    "test": false,
    "titre": "Lycanroc vs Mega Blaziken… nobody's safe in this one 🪨🔥 #shorts",
    "valide_le": "2026-11-25T07:05:44.548232+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP037.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP037.mp4",
+   "youtube_id": "BoZW8AXLOEw"
   },
   "EP038": {
    "creneau": "2026-12-02T01:00:00+00:00",
@@ -1944,7 +1946,7 @@
     }
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Dialga vs Virizion… don't trust the type chart ⚙️🌿 #shorts",
    "valide_le": "2026-11-30T06:25:42.511420+00:00",
