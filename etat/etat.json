@@ -1491,7 +1491,7 @@
      "message": "programmé pour 2026-12-01T20:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
