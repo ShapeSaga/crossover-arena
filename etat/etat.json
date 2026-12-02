@@ -1556,6 +1556,7 @@
     "titre": "Machamp vs Wailord… no type advantage, all skill 🥊💧 #shorts",
     "youtube_description": "Two Pokémon walk into Quarry. Only one Pokémon walks out.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #videogames #gamingchannel #pokemontrainer #gamingislife"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b0b3418c2c05b6cf49a8d1e",
@@ -1578,7 +1579,8 @@
    "test": false,
    "titre": "Machamp vs Wailord… no type advantage, all skill 🥊💧 #shorts",
    "valide_le": "2026-11-25T07:05:45.384026+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP039.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP039.mp4",
+   "youtube_id": "d2ueX0DLVk0"
   },
   "EP040": {
    "creneau": "2026-12-03T01:00:00+00:00",
@@ -1834,7 +1836,7 @@
    },
    "rappel": true,
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Pecharunt & Koraidon vs Xerneas & Spectrier… one hit could end it ☠️✨ #shorts",
    "valide_le": "2026-11-30T06:25:41.534770+00:00",
