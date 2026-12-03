@@ -837,6 +837,7 @@
     "youtube_description": "This battle in Scorching Desert had me on the edge of my seat.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nBefore you watch the end, tell me in the comments who you're backing:\n🐛 Scolipede & Palafin or ⛏️ Mega Excadrill & Gholdengo?\n\nNew battle every day at noon and 8 PM. If you like these, subscribe, there's a lot more coming."
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b00dca79ffbc8503ce4854a",
@@ -1844,6 +1845,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP048.mp4"
   },
   "EP049": {
+   "creneau": "2026-12-07T01:00:00+00:00",
    "creneau_prevu": "2026-12-07T01:00:00+00:00",
    "envoye_le": "2026-11-29T23:05:53.492589+00:00",
    "message_id": 280,
@@ -1856,8 +1858,25 @@
     "titre": "Mega Latias vs Chi Yu… don't trust the type chart 🐉🌑 #shorts",
     "youtube_description": "This battle in Tropical Jungle had me on the edge of my seat.\nEveryone's going to say Chi Yu because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamingislife #gamingchannel #pokemonfan #gaming #pokemontrainer"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b10c074ed0f95bcaf5e9f1f",
+     "message": "programmé pour 2026-12-07T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b10c072ed0f95bcaf5e9e56",
+     "message": "programmé pour 2026-12-07T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b10c073ed0f95bcaf5e9ebd",
+     "message": "programmé pour 2026-12-07T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story": {
+    "id": "6b10c07629c7a3183cb888ec",
+    "message": "programmé pour 2026-12-07T02:00:00.000Z"
+   },
    "test": false,
    "titre": "Mega Latias vs Chi Yu… don't trust the type chart 🐉🌑 #shorts",
    "valide_le": "2026-11-30T06:25:41.730424+00:00",
