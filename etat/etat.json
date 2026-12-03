@@ -19,6 +19,7 @@
   "story-EP042": "2026-11-30T01:05:40.060894+00:00",
   "story-EP047": "2026-12-02T01:05:48.970792+00:00",
   "story-EP048": "2026-12-02T20:06:01.379925+00:00",
+  "story-EP050": "2026-12-03T20:05:46.762246+00:00",
   "story-EP051": "2026-11-30T20:05:46.157420+00:00",
   "story-EP053": "2026-12-01T20:05:56.660149+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
@@ -1885,6 +1886,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP049.mp4"
   },
   "EP050": {
+   "creneau": "2026-12-07T20:00:00+00:00",
    "creneau_prevu": "2026-12-07T20:00:00+00:00",
    "envoye_le": "2026-11-29T23:05:57.873742+00:00",
    "message_id": 283,
@@ -1897,8 +1899,22 @@
     "titre": "Machamp & Mega Garchomp vs Mandibuzz & Mega Tyranitar… this one went down to the wire 🥊🌑 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nHot take: Mega Tyranitar is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #pokemonfan #gaming #gamingchannel #gamergram"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b11cb973200a1d6bcfaadde",
+     "message": "programmé pour 2026-12-07T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b11cb9509681c76a60c5477",
+     "message": "programmé pour 2026-12-07T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b11cb96a020c73406d688b5",
+     "message": "programmé pour 2026-12-07T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Machamp & Mega Garchomp vs Mandibuzz & Mega Tyranitar… this one went down to the wire 🥊🌑 #shorts",
    "valide_le": "2026-11-30T06:25:41.930057+00:00",
