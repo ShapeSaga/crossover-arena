@@ -1916,7 +1916,8 @@
     }
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Machamp & Mega Garchomp vs Mandibuzz & Mega Tyranitar… this one went down to the wire 🥊🌑 #shorts",
    "valide_le": "2026-11-30T06:25:41.930057+00:00",
