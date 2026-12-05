@@ -2276,7 +2276,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Mew vs Mega Drampa… pure power, no excuses 🔮⭐ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP061.mp4"
@@ -2295,6 +2295,7 @@
     "youtube_description": "They walk into Dragon Sanctuary. Only one team walks out.\nOn paper, Mega Blastoise & Thievul has the edge: water beats fire. But on paper never won a battle.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #pokemonfan #pokemontrainer #videogames #gaming #gamingchannel"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Mega Blastoise & Thievul vs Cinderace & Flareon… don't trust the type chart 💧🔥 #shorts",
@@ -2314,6 +2315,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nEveryone's going to say Calyrex because of the type matchup. I'm not so sure about that.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #gamingislife #gaming #gamergram #pokemonfan"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Mega Mewtwo X vs Calyrex… is the favorite really safe? 🔵🔴 #shorts",
@@ -2356,6 +2358,25 @@
    "test": false,
    "titre": "Melmetal vs Mega Latios… pure power, no excuses ⚙️🐉 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP065.mp4"
+  },
+  "EP066": {
+   "creneau_prevu": "2026-12-11T20:00:00+00:00",
+   "envoye_le": "2026-12-05T23:15:52.110559+00:00",
+   "message_id": 381,
+   "meta": {
+    "hashtags": [],
+    "id": "EP066",
+    "legende": "They walk into Toxic Swamp. Only one team walks out.\n\nEveryone's going to say Cinccino & Escavalier because of the type matchup. I'm not so sure about that.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. Follow so you don't miss the next one.\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #pokemonfan #gamingchannel #gamingislife",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Cinccino & Escavalier vs Greninja & Haxorus… the type chart says one thing… ⭐💧 #shorts",
+    "youtube_description": "They walk into Toxic Swamp. Only one team walks out.\nEveryone's going to say Cinccino & Escavalier because of the type matchup. I'm not so sure about that.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #gamingislife #gaming #videogames #pokemontrainer"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Cinccino & Escavalier vs Greninja & Haxorus… the type chart says one thing… ⭐💧 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP066.mp4"
   }
  },
  "offset": 0,
