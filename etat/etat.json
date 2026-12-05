@@ -2039,11 +2039,13 @@
      "message": "programmé pour 2026-12-05T20:00:00.000Z"
     },
     "youtube": {
-     "id": "6b0f28a1824b31a28e41cfa4",
-     "message": "programmé pour 2026-12-05T20:00:00.000Z"
+     "id": "6b148ab1917a597feb6206a2",
+     "message": "programmé pour 2026-12-13T01:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "relance_yt": "2026-12-13T01:00:00+00:00",
+   "relances_yt": 1,
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
