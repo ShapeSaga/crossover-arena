@@ -24,6 +24,7 @@
   "story-EP053": "2026-12-01T20:05:56.660149+00:00",
   "story-EP054": "2026-12-04T01:09:00.149673+00:00",
   "story-EP055": "2026-12-04T20:05:46.160356+00:00",
+  "story-EP056": "2026-12-05T01:05:40.780286+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
  "correctif_instagram": 1,
@@ -881,6 +882,7 @@
     "youtube_description": "Two Pokémon walk into Night Stadium. Only one Pokémon walks out.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamingchannel #pokemonfan #gamingislife #gamergram #videogames"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b05e992ea43dfa94f1d7a0a",
@@ -2117,6 +2119,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP055.mp4"
   },
   "EP056": {
+   "creneau": "2026-12-09T01:00:00+00:00",
    "creneau_prevu": "2026-12-09T01:00:00+00:00",
    "envoye_le": "2026-12-01T23:05:49.566244+00:00",
    "message_id": 317,
@@ -2129,9 +2132,23 @@
     "titre": "Delphox & Gyarados vs Honchkrow & Revavroom… one hit could end it 🔥🌑 #shorts",
     "youtube_description": "They walk into Haunted Colosseum. Only one team walks out.\nDelphox & Gyarados and Honchkrow & Revavroom can both punch through each other's defenses. One good hit could decide everything.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #videogames #gamergram #pokemonfan #pokemontrainer #gaming"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b136362791eaf0af23b55fe",
+     "message": "programmé pour 2026-12-09T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b136360eaa13026b627d2fe",
+     "message": "programmé pour 2026-12-09T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b136361eaa13026b627d365",
+     "message": "programmé pour 2026-12-09T01:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Delphox & Gyarados vs Honchkrow & Revavroom… one hit could end it 🔥🌑 #shorts",
    "valide_le": "2026-12-03T20:45:49.528609+00:00",
