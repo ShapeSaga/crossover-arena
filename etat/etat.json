@@ -1,5 +1,6 @@
 {
  "alertes": {
+  "abandon-EP058-youtube": "2026-12-06T01:25:36.845368+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-11-25T20:35:47.477119+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
@@ -2207,6 +2208,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP057.mp4"
   },
   "EP058": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-10T01:00:00+00:00",
    "creneau_prevu": "2026-12-10T01:00:00+00:00",
    "envoye_le": "2026-12-02T23:05:54.997813+00:00",
@@ -2231,10 +2235,11 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
-   "story_refus": 2,
+   "statut": "programme",
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Mega Charizard X & Mega Alakazam vs Sinistcha & Vaporeon… this one went down to the wire 🔥🌿 #shorts",
    "valide_le": "2026-12-03T20:45:50.604942+00:00",
