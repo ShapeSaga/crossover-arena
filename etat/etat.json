@@ -28,6 +28,7 @@
   "story-EP055": "2026-12-04T20:05:46.160356+00:00",
   "story-EP056": "2026-12-05T01:05:40.780286+00:00",
   "story-EP058": "2026-12-06T01:05:48.699248+00:00",
+  "story-EP059": "2026-12-06T20:05:39.905380+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
  "correctif_instagram": 1,
@@ -1151,6 +1152,7 @@
     "youtube_description": "Volcarona & Golisopod vs Emboar & Mega Salamence in Crystal Cave. I did not expect this one to go like that.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #pokemontrainer #videogames #gamergram #gaming #gamingislife"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b05f07d700a24460eba53e3",
@@ -2246,6 +2248,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP058.mp4"
   },
   "EP059": {
+   "creneau": "2026-12-10T20:00:00+00:00",
    "creneau_prevu": "2026-12-10T20:00:00+00:00",
    "envoye_le": "2026-12-02T23:05:59.252055+00:00",
    "message_id": 334,
@@ -2258,8 +2261,22 @@
     "titre": "Luxray vs Overqwil… a real coin flip ⚡🌑 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamergram #videogames #gamingchannel #gaming"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b15c01153f3e69d92e96d71",
+     "message": "programmé pour 2026-12-10T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b15c00fd2f760b7339fe005",
+     "message": "programmé pour 2026-12-10T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b15c0100b3f568c37d91db0",
+     "message": "programmé pour 2026-12-10T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Luxray vs Overqwil… a real coin flip ⚡🌑 #shorts",
    "valide_le": "2026-12-03T20:45:50.956458+00:00",
