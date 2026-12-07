@@ -37,7 +37,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 8,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2372,6 +2372,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP063.mp4"
   },
   "EP064": {
+   "creneau": "2026-12-11T01:00:00+00:00",
    "creneau_prevu": "2026-12-11T01:00:00+00:00",
    "envoye_le": "2026-12-05T23:05:52.665150+00:00",
    "message_id": 372,
@@ -2384,11 +2385,29 @@
     "titre": "Mega Sableye & Mega Houndoom vs Volcarona & Enamorus… one hit could end it 🌑🐛 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamergram #pokemonfan #gamingchannel #pokemontrainer #gamingislife"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b16587485735df213a07ea4",
+     "message": "programmé pour 2026-12-11T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b16587385735df213a07e32",
+     "message": "programmé pour 2026-12-11T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b16587485735df213a07e7a",
+     "message": "programmé pour 2026-12-11T01:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
+   "story": {
+    "id": "6b165876d51de05ba65eb03b",
+    "message": "programmé pour 2026-12-11T02:00:00.000Z"
+   },
    "test": false,
    "titre": "Mega Sableye & Mega Houndoom vs Volcarona & Enamorus… one hit could end it 🌑🐛 #shorts",
+   "valide_le": "2026-12-07T06:55:45.247211+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP064.mp4"
   },
   "EP065": {
@@ -2406,9 +2425,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Melmetal vs Mega Latios… pure power, no excuses ⚙️🐉 #shorts",
+   "valide_le": "2026-12-07T06:55:45.628698+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP065.mp4"
   },
   "EP066": {
@@ -2426,9 +2446,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Cinccino & Escavalier vs Greninja & Haxorus… the type chart says one thing… ⭐💧 #shorts",
+   "valide_le": "2026-12-07T06:55:45.828037+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP066.mp4"
   },
   "EP067": {
@@ -2446,9 +2467,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Swellow vs Mega Ampharos… the type chart says one thing… ⭐⚡ #shorts",
+   "valide_le": "2026-12-07T06:55:46.035659+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP067.mp4"
   },
   "EP068": {
@@ -2465,9 +2487,10 @@
     "youtube_description": "They walk into Rocky Arena. Only one team walks out.\nVespiquen & Orbeetle and Mega Gengar & Mega Gallade can both punch through each other's defenses. One good hit could decide everything.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #pokemontrainer #gamingchannel #gaming #videogames #pokemonfan"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Vespiquen & Orbeetle vs Mega Gengar & Mega Gallade… this one went down to the wire 🐛👻 #shorts",
+   "valide_le": "2026-12-07T06:55:46.240713+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP068.mp4"
   },
   "EP069": {
@@ -2484,9 +2507,10 @@
     "youtube_description": "This battle in Central Stadium had me on the edge of my seat.\nAzelf vs Reshiram with no type advantage either way. Honestly, anything can happen.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #pokemontrainer #gaming #gamingislife #gamergram"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Azelf vs Reshiram… pure power, no excuses 🔮🐉 #shorts",
+   "valide_le": "2026-12-07T06:55:46.463325+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP069.mp4"
   },
   "EP070": {
@@ -2503,9 +2527,10 @@
     "youtube_description": "Numel & Drifloon vs Charmander & Bulbasaur in Volcano Forge. I did not expect this one to go like that.\nNumel & Drifloon and Charmander & Bulbasaur can both punch through each other's defenses. One good hit could decide everything.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #charmander #bulbasaur #pokemonfan #pokemontrainer #gamergram #gamingchannel"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Numel & Drifloon vs Charmander & Bulbasaur… nobody's safe in this one 🔵🔴 #shorts",
+   "valide_le": "2026-12-07T06:55:46.669524+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP070.mp4"
   },
   "EP071": {
@@ -2522,15 +2547,25 @@
     "youtube_description": "Two Pokémon walk into Olympic Pool. Only one Pokémon walks out.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamergram #pokemontrainer #gamingchannel #pokemonfan #gamingislife"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
+   "valide_le": "2026-12-07T06:55:46.871526+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP071.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274077,
+  976274078,
+  976274079,
+  976274080,
+  976274081,
+  976274082,
+  976274083,
+  976274084
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
