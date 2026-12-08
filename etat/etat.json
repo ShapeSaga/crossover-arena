@@ -2132,6 +2132,7 @@
     "titre": "Primo-Kyogre vs Phione… pure power, no excuses 🔵🔴 #shorts",
     "youtube_description": "This battle in Crystal Cave had me on the edge of my seat.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemonfan #gaming #gamingchannel #videogames #pokemontrainer"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b131d171925655da3be9534",
@@ -2152,7 +2153,8 @@
    "test": false,
    "titre": "Primo-Kyogre vs Phione… pure power, no excuses 🔵🔴 #shorts",
    "valide_le": "2026-12-01T18:06:17.714717+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP055.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP055.mp4",
+   "youtube_id": "ejdToH1vkM4"
   },
   "EP056": {
    "creneau": "2026-12-09T01:00:00+00:00",
@@ -2607,7 +2609,7 @@
     }
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
    "valide_le": "2026-12-07T06:55:46.871526+00:00",
