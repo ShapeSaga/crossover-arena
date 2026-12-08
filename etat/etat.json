@@ -2092,6 +2092,7 @@
     "titre": "Zekrom & Mew vs Keldeo & Regigigas… is the favorite really safe? 🐉💧 #shorts",
     "youtube_description": "They walk into Fairy Garden. Only one team walks out.\nDragon against water should be easy for Zekrom & Mew… unless Keldeo & Regigigas has other plans.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #gamergram #gaming #pokemontrainer #videogames"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b1212a95d26d3b54cef5903",
@@ -2112,7 +2113,8 @@
    "test": false,
    "titre": "Zekrom & Mew vs Keldeo & Regigigas… is the favorite really safe? 🐉💧 #shorts",
    "valide_le": "2026-12-01T18:06:18.328954+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP054.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP054.mp4",
+   "youtube_id": "qKe6fLT3OtM"
   },
   "EP055": {
    "creneau": "2026-12-08T20:00:00+00:00",
@@ -2567,7 +2569,7 @@
     }
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Numel & Drifloon vs Charmander & Bulbasaur… nobody's safe in this one 🔵🔴 #shorts",
    "valide_le": "2026-12-07T06:55:46.669524+00:00",
