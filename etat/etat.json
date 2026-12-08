@@ -31,6 +31,7 @@
   "story-EP059": "2026-12-06T20:05:39.905380+00:00",
   "story-EP066": "2026-12-07T20:50:11.826132+00:00",
   "story-EP070": "2026-12-08T01:05:49.315166+00:00",
+  "story-EP071": "2026-12-08T20:05:57.735786+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
  "correctif_instagram": 1,
@@ -1276,6 +1277,7 @@
     "youtube_description": "Mew vs Dialga in Sky Stadium. I did not expect this one to go like that.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #pokemontrainer #gamingchannel #gamergram #videogames #gaming"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b073f904b0d1382c82bd126",
@@ -2577,6 +2579,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP070.mp4"
   },
   "EP071": {
+   "creneau": "2026-12-12T20:00:00+00:00",
    "creneau_prevu": "2026-12-12T20:00:00+00:00",
    "envoye_le": "2026-12-06T23:25:55.647570+00:00",
    "message_id": 411,
@@ -2589,8 +2592,22 @@
     "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
     "youtube_description": "Two Pokémon walk into Olympic Pool. Only one Pokémon walks out.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamergram #pokemontrainer #gamingchannel #pokemonfan #gamingislife"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b18632248e88e8dcd967262",
+     "message": "programmé pour 2026-12-12T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b18631ee80204c959ef2104",
+     "message": "programmé pour 2026-12-12T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b186320c731c7cb6cd7485e",
+     "message": "programmé pour 2026-12-12T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
    "valide_le": "2026-12-07T06:55:46.871526+00:00",
