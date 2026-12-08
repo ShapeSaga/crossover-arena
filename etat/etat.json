@@ -2609,7 +2609,8 @@
     }
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
    "valide_le": "2026-12-07T06:55:46.871526+00:00",
