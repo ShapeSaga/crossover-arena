@@ -31,6 +31,7 @@
   "story-EP059": "2026-12-06T20:05:39.905380+00:00",
   "story-EP065": "2026-12-09T15:04:16.548744+00:00",
   "story-EP066": "2026-12-07T20:50:11.826132+00:00",
+  "story-EP067": "2026-12-09T20:05:41.187900+00:00",
   "story-EP070": "2026-12-08T01:05:49.315166+00:00",
   "story-EP071": "2026-12-08T20:05:57.735786+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
@@ -1358,6 +1359,7 @@
     "youtube_description": "This battle in Tropical Jungle had me on the edge of my seat.\nEveryone's going to say Crawdaunt because of the type matchup. I'm not so sure about that.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #gamingislife #videogames #pokemontrainer #pokemonfan #gamingchannel"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0785e6b96dd8d3517881fa",
@@ -2504,6 +2506,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP066.mp4"
   },
   "EP067": {
+   "creneau": "2026-12-13T20:00:00+00:00",
    "creneau_prevu": "2026-12-13T20:00:00+00:00",
    "envoye_le": "2026-12-05T23:25:42.915395+00:00",
    "message_id": 385,
@@ -2516,9 +2519,23 @@
     "titre": "Swellow vs Mega Ampharos… the type chart says one thing… ⭐⚡ #shorts",
     "youtube_description": "Two Pokémon walk into Ice Arena. Only one Pokémon walks out.\nEveryone's going to say Mega Ampharos because of the type matchup. I'm not so sure about that.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamingislife #pokemonfan #gamergram #gaming #gamingchannel"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b19b492c4e74e9961ab83ca",
+     "message": "programmé pour 2026-12-13T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b19b490a7edc30928c18558",
+     "message": "programmé pour 2026-12-13T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b19b491a7edc30928c1855a",
+     "message": "programmé pour 2026-12-13T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Swellow vs Mega Ampharos… the type chart says one thing… ⭐⚡ #shorts",
    "valide_le": "2026-12-07T06:55:46.035659+00:00",
