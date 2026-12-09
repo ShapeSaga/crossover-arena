@@ -29,7 +29,7 @@
   "story-EP056": "2026-12-05T01:05:40.780286+00:00",
   "story-EP058": "2026-12-06T01:05:48.699248+00:00",
   "story-EP059": "2026-12-06T20:05:39.905380+00:00",
-  "story-EP065": "2026-12-09T02:11:24.161328+00:00",
+  "story-EP065": "2026-12-09T15:04:16.548744+00:00",
   "story-EP066": "2026-12-07T20:50:11.826132+00:00",
   "story-EP070": "2026-12-08T01:05:49.315166+00:00",
   "story-EP071": "2026-12-08T20:05:57.735786+00:00",
@@ -41,7 +41,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 4,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2188,7 +2188,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
@@ -2459,7 +2459,7 @@
    },
    "rappel": true,
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Melmetal vs Mega Latios… pure power, no excuses ⚙️🐉 #shorts",
    "valide_le": "2026-12-07T06:55:45.628698+00:00",
@@ -2650,9 +2650,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Mega Charizard X & Dragonite vs Ninetales & Scolipede… the type chart says one thing… 🔵🔴 #shorts",
+   "valide_le": "2026-12-09T15:04:13.687510+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP072.mp4"
   },
   "EP073": {
@@ -2670,9 +2671,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Yveltal vs Zapdos… is the favorite really safe? 🌑⚡ #shorts",
+   "valide_le": "2026-12-09T15:04:13.356919+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP073.mp4"
   },
   "EP074": {
@@ -2689,9 +2691,10 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nFire against dragon should be easy for Arcanine & Aurorus… unless Dragapult & Togekiss has other plans.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gaming #pokemontrainer #videogames #gamingchannel #gamingislife"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Arcanine & Aurorus vs Dragapult & Togekiss… is the favorite really safe? 🔥🐉 #shorts",
+   "valide_le": "2026-12-09T15:04:13.025633+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP074.mp4"
   },
   "EP075": {
@@ -2708,15 +2711,21 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #gamingchannel #videogames #gaming #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
+   "valide_le": "2026-12-09T15:04:12.262622+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP075.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274085,
+  976274086,
+  976274087,
+  976274088
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
