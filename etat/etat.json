@@ -41,7 +41,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 4,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2459,7 +2459,8 @@
    },
    "rappel": true,
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Melmetal vs Mega Latios… pure power, no excuses ⚙️🐉 #shorts",
    "valide_le": "2026-12-07T06:55:45.628698+00:00",
@@ -2720,12 +2721,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274085,
-  976274086,
-  976274087,
-  976274088
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
