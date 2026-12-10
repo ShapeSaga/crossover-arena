@@ -1398,6 +1398,7 @@
     "youtube_description": "They walk into Volcano Forge. Only one team walks out.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gamergram #pokemonfan #videogames #gamingislife #gaming"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0793f1b96dd8d3517e32da",
@@ -2545,6 +2546,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP067.mp4"
   },
   "EP068": {
+   "creneau": "2026-12-14T01:00:00+00:00",
    "creneau_prevu": "2026-12-14T01:00:00+00:00",
    "envoye_le": "2026-12-06T23:05:47.777215+00:00",
    "message_id": 397,
@@ -2557,8 +2559,25 @@
     "titre": "Vespiquen & Orbeetle vs Mega Gengar & Mega Gallade… this one went down to the wire 🐛👻 #shorts",
     "youtube_description": "They walk into Rocky Arena. Only one team walks out.\nVespiquen & Orbeetle and Mega Gengar & Mega Gallade can both punch through each other's defenses. One good hit could decide everything.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #pokemontrainer #gamingchannel #gaming #videogames #pokemonfan"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b19fae2c48a84973969b436",
+     "message": "programmé pour 2026-12-14T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b19fae1ffb6fd582ec9367b",
+     "message": "programmé pour 2026-12-14T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b19fae2c48a84973969b434",
+     "message": "programmé pour 2026-12-14T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story": {
+    "id": "6b19fae5ffb6fd582ec9368f",
+    "message": "programmé pour 2026-12-14T02:00:00.000Z"
+   },
    "test": false,
    "titre": "Vespiquen & Orbeetle vs Mega Gengar & Mega Gallade… this one went down to the wire 🐛👻 #shorts",
    "valide_le": "2026-12-07T06:55:46.240713+00:00",
