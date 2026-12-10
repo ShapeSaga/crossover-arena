@@ -2616,7 +2616,8 @@
     }
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Azelf vs Reshiram… pure power, no excuses 🔮🐉 #shorts",
    "valide_le": "2026-12-07T06:55:46.463325+00:00",
