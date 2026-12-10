@@ -32,6 +32,7 @@
   "story-EP065": "2026-12-09T15:04:16.548744+00:00",
   "story-EP066": "2026-12-07T20:50:11.826132+00:00",
   "story-EP067": "2026-12-09T20:05:41.187900+00:00",
+  "story-EP069": "2026-12-10T20:05:44.646494+00:00",
   "story-EP070": "2026-12-08T01:05:49.315166+00:00",
   "story-EP071": "2026-12-08T20:05:57.735786+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
@@ -1437,6 +1438,7 @@
     "youtube_description": "Two Pokémon walk into Toxic Stadium. Only one Pokémon walks out.\nOn paper, Dugtrio has the edge: ground beats electric. But on paper never won a battle.\n\nHot take: Dugtrio is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingislife #videogames #gaming #gamergram #pokemontrainer"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b089119f0a96d0f2188ccca",
@@ -2584,6 +2586,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP068.mp4"
   },
   "EP069": {
+   "creneau": "2026-12-14T20:00:00+00:00",
    "creneau_prevu": "2026-12-14T20:00:00+00:00",
    "envoye_le": "2026-12-06T23:05:51.888901+00:00",
    "message_id": 400,
@@ -2596,8 +2599,22 @@
     "titre": "Azelf vs Reshiram… pure power, no excuses 🔮🐉 #shorts",
     "youtube_description": "This battle in Central Stadium had me on the edge of my seat.\nAzelf vs Reshiram with no type advantage either way. Honestly, anything can happen.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #pokemontrainer #gaming #gamingislife #gamergram"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1b061550fca4d995299c90",
+     "message": "programmé pour 2026-12-14T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1b061350fca4d995299c75",
+     "message": "programmé pour 2026-12-14T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1b06144095f34b45955465",
+     "message": "programmé pour 2026-12-14T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Azelf vs Reshiram… pure power, no excuses 🔮🐉 #shorts",
    "valide_le": "2026-12-07T06:55:46.463325+00:00",
