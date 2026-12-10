@@ -2295,6 +2295,7 @@
     "titre": "Luxray vs Overqwil… a real coin flip ⚡🌑 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamergram #videogames #gamingchannel #gaming"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b15c01153f3e69d92e96d71",
@@ -2315,7 +2316,8 @@
    "test": false,
    "titre": "Luxray vs Overqwil… a real coin flip ⚡🌑 #shorts",
    "valide_le": "2026-12-03T20:45:50.956458+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP059.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP059.mp4",
+   "youtube_id": "R8eI8pYqbck"
   },
   "EP060": {
    "creneau_prevu": "2026-12-11T01:00:00+00:00",
@@ -2614,7 +2616,7 @@
     }
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Azelf vs Reshiram… pure power, no excuses 🔮🐉 #shorts",
    "valide_le": "2026-12-07T06:55:46.463325+00:00",
