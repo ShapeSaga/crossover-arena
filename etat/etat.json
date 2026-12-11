@@ -35,6 +35,7 @@
   "story-EP069": "2026-12-10T20:05:44.646494+00:00",
   "story-EP070": "2026-12-08T01:05:49.315166+00:00",
   "story-EP071": "2026-12-08T20:05:57.735786+00:00",
+  "story-EP073": "2026-12-11T20:05:45.421205+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
  "correctif_instagram": 1,
@@ -1518,6 +1519,7 @@
     "youtube_description": "Lycanroc vs Mega Blaziken in Banquise. I did not expect this one to go like that.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gamergram #pokemontrainer #videogames #gaming #pokemonfan"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b09e298277f27038a355fe4",
@@ -2738,6 +2740,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP072.mp4"
   },
   "EP073": {
+   "creneau": "2026-12-15T20:00:00+00:00",
    "creneau_prevu": "2026-12-15T20:00:00+00:00",
    "envoye_le": "2026-12-08T00:35:48.778867+00:00",
    "message_id": 424,
@@ -2750,9 +2753,23 @@
     "titre": "Yveltal vs Zapdos… is the favorite really safe? 🌑⚡ #shorts",
     "youtube_description": "Two Pokémon walk into Neon Stadium. Only one Pokémon walks out.\nElectric against dark should be easy for Zapdos… unless Yveltal has other plans.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #gamingchannel #gamingislife #gamergram #pokemonfan"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b1c5797a005c256b60e3c2c",
+     "message": "programmé pour 2026-12-15T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1c5795493a6639d49224b0",
+     "message": "programmé pour 2026-12-15T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1c5796b64bd9c0f1e40118",
+     "message": "programmé pour 2026-12-15T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Yveltal vs Zapdos… is the favorite really safe? 🌑⚡ #shorts",
    "valide_le": "2026-12-09T15:04:13.356919+00:00",
