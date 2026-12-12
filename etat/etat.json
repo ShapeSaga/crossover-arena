@@ -45,7 +45,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 6,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3003,14 +3003,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274089,
-  976274090,
-  976274091,
-  976274092,
-  976274093,
-  976274094
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
