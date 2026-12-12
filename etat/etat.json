@@ -2809,7 +2809,8 @@
     }
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Arcanine & Aurorus vs Dragapult & Togekiss… is the favorite really safe? 🔥🐉 #shorts",
    "valide_le": "2026-12-09T15:04:13.025633+00:00",
