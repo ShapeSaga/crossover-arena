@@ -2851,7 +2851,8 @@
     }
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
    "valide_le": "2026-12-09T15:04:12.262622+00:00",
