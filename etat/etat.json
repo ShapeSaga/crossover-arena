@@ -2686,6 +2686,7 @@
     "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
     "youtube_description": "Two Pokémon walk into Olympic Pool. Only one Pokémon walks out.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamergram #pokemontrainer #gamingchannel #pokemonfan #gamingislife"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b18632248e88e8dcd967262",
@@ -2706,7 +2707,8 @@
    "test": false,
    "titre": "Greedent vs Toxtricity… a real coin flip ⭐⚡ #shorts",
    "valide_le": "2026-12-07T06:55:46.871526+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP071.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP071.mp4",
+   "youtube_id": "sBHBwOuj7RU"
   },
   "EP072": {
    "creneau": "2026-12-15T01:00:00+00:00",
@@ -2849,7 +2851,7 @@
     }
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
    "valide_le": "2026-12-09T15:04:12.262622+00:00",
