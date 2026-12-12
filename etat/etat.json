@@ -37,6 +37,7 @@
   "story-EP071": "2026-12-08T20:05:57.735786+00:00",
   "story-EP073": "2026-12-11T20:05:45.421205+00:00",
   "story-EP074": "2026-12-12T01:05:51.460898+00:00",
+  "story-EP075": "2026-12-12T20:05:49.955694+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
  "correctif_instagram": 1,
@@ -1598,6 +1599,7 @@
     "youtube_description": "Two Pokémon walk into Quarry. Only one Pokémon walks out.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #videogames #gamingchannel #pokemontrainer #gamingislife"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0b3418c2c05b6cf49a8d1e",
@@ -2819,6 +2821,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP074.mp4"
   },
   "EP075": {
+   "creneau": "2026-12-16T20:00:00+00:00",
    "creneau_prevu": "2026-12-16T20:00:00+00:00",
    "envoye_le": "2026-12-09T02:11:18.565554+00:00",
    "message_id": 439,
@@ -2831,8 +2834,22 @@
     "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #gamingchannel #videogames #gaming #pokemontrainer"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1da91b669944ad5ff36a11",
+     "message": "programmé pour 2026-12-16T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1da919466ad54a078a822d",
+     "message": "programmé pour 2026-12-16T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1da91a669944ad5ff36a10",
+     "message": "programmé pour 2026-12-16T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
    "valide_le": "2026-12-09T15:04:12.262622+00:00",
