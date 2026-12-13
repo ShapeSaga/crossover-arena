@@ -2082,12 +2082,12 @@
      "message": "programmé pour 2026-12-05T20:00:00.000Z"
     },
     "youtube": {
-     "id": "6b148ab1917a597feb6206a2",
-     "message": "programmé pour 2026-12-13T01:00:00.000Z"
+     "id": "6b1e0b8a2efac0defcf1bd08",
+     "message": "programmé pour 2026-12-21T01:00:00.000Z"
     }
    },
-   "relance_yt": "2026-12-13T01:00:00+00:00",
-   "relances_yt": 1,
+   "relance_yt": "2026-12-21T01:00:00+00:00",
+   "relances_yt": 2,
    "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
@@ -2479,7 +2479,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
