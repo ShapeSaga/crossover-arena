@@ -6,6 +6,7 @@
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
+  "relance-EP067": "2026-12-13T22:05:39.381189+00:00",
   "stock-bas": "2026-11-24T19:45:54.281142+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
@@ -2558,7 +2559,8 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "relance_erreur": "Buffer a refusé le post : Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
