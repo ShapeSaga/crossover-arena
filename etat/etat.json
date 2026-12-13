@@ -39,6 +39,7 @@
   "story-EP074": "2026-12-12T01:05:51.460898+00:00",
   "story-EP075": "2026-12-12T20:05:49.955694+00:00",
   "story-EP082": "2026-12-13T01:05:37.052262+00:00",
+  "story-EP083": "2026-12-13T20:05:46.342536+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
  "correctif_instagram": 1,
@@ -1680,6 +1681,7 @@
     "youtube_description": "Exeggutor vs Ceruledge in Quarry. I did not expect this one to go like that.\nOn paper, Ceruledge has the edge: fire beats grass. But on paper never won a battle.\n\nHot take: Exeggutor is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #videogames #pokemonfan #gaming #pokemontrainer #gamingislife"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0c85913e3c740122e1417d",
@@ -3021,6 +3023,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP082.mp4"
   },
   "EP083": {
+   "creneau": "2026-12-17T20:00:00+00:00",
    "creneau_prevu": "2026-12-17T20:00:00+00:00",
    "envoye_le": "2026-12-11T23:25:42.795518+00:00",
    "message_id": 487,
@@ -3033,8 +3036,22 @@
     "titre": "Solgaleo vs Registeel… pure power, no excuses 🔮⚙️ #shorts",
     "youtube_description": "Two Pokémon walk into Haunted Colosseum. Only one Pokémon walks out.\nSolgaleo vs Registeel with no type advantage either way. Honestly, anything can happen.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #videogames #gaming #gamingislife #pokemonfan #gamergram"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1efa954e5641fbcce200cd",
+     "message": "programmé pour 2026-12-17T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1efa9357640054289ab7ea",
+     "message": "programmé pour 2026-12-17T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1efa944e5641fbcce20083",
+     "message": "programmé pour 2026-12-17T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Solgaleo vs Registeel… pure power, no excuses 🔮⚙️ #shorts",
    "valide_le": "2026-12-12T12:15:40.527931+00:00",
