@@ -2000,6 +2000,7 @@
     "youtube_description": "Two Pokémon walk into Turquoise Lagoon. Only one Pokémon walks out.\nMesprit vs Arceus with no type advantage either way. Honestly, anything can happen.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #pokemonfan #gaming #gamingchannel #gamergram"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0dd716a85b6ee3c5003736",
@@ -2950,6 +2951,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP078.mp4"
   },
   "EP079": {
+   "creneau": "2026-12-18T20:00:00+00:00",
    "creneau_prevu": "2026-12-18T20:00:00+00:00",
    "envoye_le": "2026-12-10T23:05:49.013998+00:00",
    "message_id": 464,
@@ -2962,9 +2964,26 @@
     "titre": "Mega Alakazam vs Ninetales… no type advantage, all skill 🔮🔥 #shorts",
     "youtube_description": "This battle in Ice Arena had me on the edge of my seat.\nNo real type advantage here, so it's pure power and timing.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamingchannel #videogames #gamergram #gaming"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b204c16c48b29bc066f9b0c",
+     "message": "programmé pour 2026-12-18T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b204c13c48b29bc066f9683",
+     "message": "programmé pour 2026-12-18T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b204c149e1f579e622e4f79",
+     "message": "programmé pour 2026-12-18T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
+   "story": {
+    "id": "6b204c18eccdeff2f715f085",
+    "message": "programmé pour 2026-12-18T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Mega Alakazam vs Ninetales… no type advantage, all skill 🔮🔥 #shorts",
    "valide_le": "2026-12-12T12:15:42.016456+00:00",
