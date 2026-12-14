@@ -2563,7 +2563,7 @@
     }
    },
    "rappel": true,
-   "relance_erreur": "Buffer a refusé le post : Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+   "relance_erreur": "Buffer GraphQL : An unexpected error occurred",
    "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
