@@ -2586,6 +2586,7 @@
     "titre": "Vespiquen & Orbeetle vs Mega Gengar & Mega Gallade… this one went down to the wire 🐛👻 #shorts",
     "youtube_description": "They walk into Rocky Arena. Only one team walks out.\nVespiquen & Orbeetle and Mega Gengar & Mega Gallade can both punch through each other's defenses. One good hit could decide everything.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #pokemontrainer #gamingchannel #gaming #videogames #pokemonfan"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b19fae2c48a84973969b436",
@@ -2608,7 +2609,8 @@
    "test": false,
    "titre": "Vespiquen & Orbeetle vs Mega Gengar & Mega Gallade… this one went down to the wire 🐛👻 #shorts",
    "valide_le": "2026-12-07T06:55:46.240713+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP068.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP068.mp4",
+   "youtube_id": "tZhDYjM10Vs"
   },
   "EP069": {
    "creneau": "2026-12-14T20:00:00+00:00",
@@ -2940,7 +2942,7 @@
    },
    "rappel": true,
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Mew & Fezandipiti vs Mesprit & Lugia… the type chart says one thing… 🔵🔴 #shorts",
    "valide_le": "2026-12-12T12:15:42.313510+00:00",
