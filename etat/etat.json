@@ -2761,7 +2761,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b1bd8c97b7f7683b5f7bf2b",
     "message": "programmé pour 2026-12-15T02:00:00.000Z"
