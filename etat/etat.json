@@ -3026,7 +3026,8 @@
     }
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Liepard & Ceruledge vs Espeon & Chesnaught… this one went down to the wire 🌑🔮 #shorts",
    "valide_le": "2026-12-12T12:15:41.733888+00:00",
