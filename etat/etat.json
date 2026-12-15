@@ -40,6 +40,7 @@
   "story-EP074": "2026-12-12T01:05:51.460898+00:00",
   "story-EP075": "2026-12-12T20:05:49.955694+00:00",
   "story-EP078": "2026-12-14T01:05:40.769817+00:00",
+  "story-EP080": "2026-12-15T01:05:53.966162+00:00",
   "story-EP082": "2026-12-13T01:05:37.052262+00:00",
   "story-EP083": "2026-12-13T20:05:46.342536+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
@@ -2039,6 +2040,7 @@
     "youtube_description": "This battle in Scorching Desert had me on the edge of my seat.\nShaymin & Espeon and Mega Venusaur & Mega Scizor can both punch through each other's defenses. One good hit could decide everything.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #videogames #pokemontrainer #gamingislife #pokemonfan #gamergram"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0e612310c83b182a96a574",
@@ -2994,6 +2996,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP079.mp4"
   },
   "EP080": {
+   "creneau": "2026-12-19T01:00:00+00:00",
    "creneau_prevu": "2026-12-19T01:00:00+00:00",
    "envoye_le": "2026-12-11T23:05:48.078439+00:00",
    "message_id": 475,
@@ -3006,8 +3009,22 @@
     "titre": "Liepard & Ceruledge vs Espeon & Chesnaught… this one went down to the wire 🌑🔮 #shorts",
     "youtube_description": "This battle in Scorching Desert had me on the edge of my seat.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #gamingchannel #pokemonfan #gamingislife #gamergram #pokemontrainer"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b20926ff00666398b9b0635",
+     "message": "programmé pour 2026-12-19T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b20926dde170f7913bf28e1",
+     "message": "programmé pour 2026-12-19T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b20926e8f61f5c2da43d26f",
+     "message": "programmé pour 2026-12-19T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Liepard & Ceruledge vs Espeon & Chesnaught… this one went down to the wire 🌑🔮 #shorts",
    "valide_le": "2026-12-12T12:15:41.733888+00:00",
