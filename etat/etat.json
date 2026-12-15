@@ -2801,12 +2801,14 @@
      "message": "programmé pour 2026-12-15T20:00:00.000Z"
     },
     "youtube": {
-     "id": "6b1c5796b64bd9c0f1e40118",
-     "message": "programmé pour 2026-12-15T20:00:00.000Z"
+     "id": "6b21b9b1c41b29785c5a4231",
+     "message": "programmé pour 2026-12-23T01:00:00.000Z"
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "relance_yt": "2026-12-23T01:00:00+00:00",
+   "relances_yt": 1,
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
