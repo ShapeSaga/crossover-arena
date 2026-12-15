@@ -5,6 +5,7 @@
   "file-instagram": "2026-11-25T20:35:47.477119+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
+  "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "stock-bas": "2026-11-24T19:45:54.281142+00:00",
@@ -2081,6 +2082,7 @@
     "titre": "Dialga vs Virizion… don't trust the type chart ⚙️🌿 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nEveryone's going to say Virizion because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #videogames #pokemonfan #gamergram #gaming #gamingislife"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0f28a1afe7d4ff7a87eaf4",
@@ -3036,6 +3038,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP080.mp4"
   },
   "EP081": {
+   "creneau": "2026-12-19T20:00:00+00:00",
    "creneau_prevu": "2026-12-19T20:00:00+00:00",
    "envoye_le": "2026-12-11T23:05:51.851653+00:00",
    "message_id": 478,
@@ -3048,8 +3051,24 @@
     "titre": "Hoopa vs Xerneas… a real coin flip 🔮✨ #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nHoopa vs Xerneas with no type advantage either way. Honestly, anything can happen.\n\nHot take: Hoopa is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gaming #pokemonfan #gamingislife #gamingchannel #pokemontrainer"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219d9d4a64895771ec95f5",
+     "message": "programmé pour 2026-12-19T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219d9b653045a6cdc3fa29",
+     "message": "programmé pour 2026-12-19T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story": {
+    "id": "6b219da09f30ec2de90a0183",
+    "message": "programmé pour 2026-12-19T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Hoopa vs Xerneas… a real coin flip 🔮✨ #shorts",
    "valide_le": "2026-12-12T12:15:41.414396+00:00",
