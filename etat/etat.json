@@ -53,7 +53,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3062,7 +3062,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story": {
@@ -3201,9 +3201,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Palafin & Weavile vs Hydreigon & Wigglytuff… this one went down to the wire 💧🌑 #shorts",
+   "valide_le": "2026-12-15T20:15:43.082752+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP086.mp4"
   },
   "EP087": {
@@ -3221,9 +3222,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Volcarona vs Glimmora… don't trust the type chart 🐛🪨 #shorts",
+   "valide_le": "2026-12-15T20:15:42.734625+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP087.mp4"
   },
   "EP088": {
@@ -3240,9 +3242,10 @@
     "youtube_description": "This battle in Toundra had me on the edge of my seat.\nEveryone's going to say Mega Sceptile & Meowscarada because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #umbreon #gamergram #videogames #gamingchannel #gamingislife #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Umbreon & Palossand vs Mega Sceptile & Meowscarada… don't trust the type chart 🌑🌿 #shorts",
+   "valide_le": "2026-12-15T20:15:42.391768+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP088.mp4"
   },
   "EP089": {
@@ -3259,9 +3262,10 @@
     "youtube_description": "Mega Houndoom vs Spectrier in Banquise. I did not expect this one to go like that.\nEveryone's going to say Mega Houndoom because of the type matchup. I'm not so sure about that.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingislife #gamergram #videogames #pokemontrainer #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Mega Houndoom vs Spectrier… the type chart says one thing… 🌑👻 #shorts",
+   "valide_le": "2026-12-15T20:15:42.012583+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP089.mp4"
   },
   "EP090": {
@@ -3278,9 +3282,10 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gamingislife #videogames #gamergram #pokemontrainer #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Boldore & Dewott vs Mega Absol & Jigglypuff… no type advantage, all skill 🪨🌑 #shorts",
+   "valide_le": "2026-12-15T20:15:41.650408+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP090.mp4"
   },
   "EP091": {
@@ -3297,15 +3302,23 @@
     "youtube_description": "This battle in Olympic Pool had me on the edge of my seat.\nPsychic against normal should be easy for Mega Mewtwo X… unless Mega Drampa has other plans.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #pokemonfan #gamingchannel #pokemontrainer #gamingislife #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Mega Drampa vs Mega Mewtwo X… the type chart says one thing… ⭐🔮 #shorts",
+   "valide_le": "2026-12-15T20:15:40.934253+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP091.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274095,
+  976274096,
+  976274097,
+  976274098,
+  976274099,
+  976274100
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
