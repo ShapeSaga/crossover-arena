@@ -2875,6 +2875,7 @@
     "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #gamingchannel #videogames #gaming #pokemontrainer"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b1da91b669944ad5ff36a11",
@@ -2895,7 +2896,8 @@
    "test": false,
    "titre": "Pelipper vs Mega Metagross… a real coin flip 💧⚙️ #shorts",
    "valide_le": "2026-12-09T15:04:12.262622+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP075.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP075.mp4",
+   "youtube_id": "CXdB3855UBA"
   },
   "EP076": {
    "creneau_prevu": "2026-12-17T01:00:00+00:00",
@@ -3306,10 +3308,10 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Mega Houndoom vs Spectrier… the type chart says one thing… 🌑👻 #shorts",
    "valide_le": "2026-12-15T20:15:42.012583+00:00",
