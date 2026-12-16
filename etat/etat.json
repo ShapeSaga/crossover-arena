@@ -7,6 +7,7 @@
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
+  "pub-EP088-youtube": "2026-12-16T01:05:46.934286+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "stock-bas": "2026-11-24T19:45:54.281142+00:00",
@@ -45,6 +46,7 @@
   "story-EP080": "2026-12-15T01:05:53.966162+00:00",
   "story-EP082": "2026-12-13T01:05:37.052262+00:00",
   "story-EP083": "2026-12-13T20:05:46.342536+00:00",
+  "story-EP088": "2026-12-16T01:05:49.028310+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
@@ -1848,6 +1850,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nEveryone's going to say Ho Oh because of the type matchup. I'm not so sure about that.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gamingchannel #pokemonfan #videogames #gaming #pokemontrainer"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0f6eeac64318af525625c7",
@@ -3235,6 +3238,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP087.mp4"
   },
   "EP088": {
+   "creneau": "2026-12-20T01:00:00+00:00",
    "creneau_prevu": "2026-12-20T01:00:00+00:00",
    "envoye_le": "2026-12-14T23:05:55.450662+00:00",
    "message_id": 528,
@@ -3247,8 +3251,21 @@
     "titre": "Umbreon & Palossand vs Mega Sceptile & Meowscarada… don't trust the type chart 🌑🌿 #shorts",
     "youtube_description": "This battle in Toundra had me on the edge of my seat.\nEveryone's going to say Mega Sceptile & Meowscarada because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #umbreon #gamergram #videogames #gamingchannel #gamingislife #gaming"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b21e3eb3926306790324a0d",
+     "message": "programmé pour 2026-12-20T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b21e3e93926306790324a0a",
+     "message": "programmé pour 2026-12-20T01:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story_refus": 1,
    "test": false,
    "titre": "Umbreon & Palossand vs Mega Sceptile & Meowscarada… don't trust the type chart 🌑🌿 #shorts",
    "valide_le": "2026-12-15T20:15:42.391768+00:00",
