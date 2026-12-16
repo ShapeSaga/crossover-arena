@@ -2844,11 +2844,13 @@
      "message": "programmé pour 2026-12-16T01:00:00.000Z"
     },
     "youtube": {
-     "id": "6b1c9deae4127730e13371a3",
-     "message": "programmé pour 2026-12-16T01:00:00.000Z"
+     "id": "6b22000eff6a69206466757a",
+     "message": "programmé pour 2026-12-24T01:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "relance_yt": "2026-12-24T01:00:00+00:00",
+   "relances_yt": 1,
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
