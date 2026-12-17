@@ -2,6 +2,7 @@
  "alertes": {
   "abandon-EP058-youtube": "2026-12-06T01:25:36.845368+00:00",
   "abandon-EP081-youtube": "2026-12-15T20:25:51.381723+00:00",
+  "abandon-EP086-youtube": "2026-12-17T01:25:40.342988+00:00",
   "abandon-EP088-youtube": "2026-12-16T01:25:45.321328+00:00",
   "abandon-EP089-youtube": "2026-12-16T20:25:31.145800+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
@@ -3208,6 +3209,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP085.mp4"
   },
   "EP086": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-21T01:00:00+00:00",
    "creneau_prevu": "2026-12-21T01:00:00+00:00",
    "envoye_le": "2026-12-13T23:05:49.130281+00:00",
@@ -3233,10 +3237,11 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
-   "story_refus": 2,
+   "statut": "programme",
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Palafin & Weavile vs Hydreigon & Wigglytuff… this one went down to the wire 💧🌑 #shorts",
    "valide_le": "2026-12-15T20:15:43.082752+00:00",
