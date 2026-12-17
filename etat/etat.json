@@ -3151,6 +3151,7 @@
     "titre": "Solgaleo vs Registeel… pure power, no excuses 🔮⚙️ #shorts",
     "youtube_description": "Two Pokémon walk into Haunted Colosseum. Only one Pokémon walks out.\nSolgaleo vs Registeel with no type advantage either way. Honestly, anything can happen.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #videogames #gaming #gamingislife #pokemonfan #gamergram"
    },
+   "miniature_yt": true,
    "programme": {
     "instagram": {
      "id": "6b1efa954e5641fbcce200cd",
@@ -3171,7 +3172,8 @@
    "test": false,
    "titre": "Solgaleo vs Registeel… pure power, no excuses 🔮⚙️ #shorts",
    "valide_le": "2026-12-12T12:15:40.527931+00:00",
-   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP083.mp4"
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP083.mp4",
+   "youtube_id": "dhAQ1O4xExg"
   },
   "EP084": {
    "creneau_prevu": "2026-12-20T01:00:00+00:00",
@@ -3278,10 +3280,10 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Volcarona vs Glimmora… don't trust the type chart 🐛🪨 #shorts",
    "valide_le": "2026-12-15T20:15:42.734625+00:00",
