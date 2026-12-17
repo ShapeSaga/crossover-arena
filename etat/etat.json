@@ -11,6 +11,7 @@
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
   "pub-EP086-youtube": "2026-12-17T01:05:44.979229+00:00",
+  "pub-EP087-youtube": "2026-12-17T20:05:37.914409+00:00",
   "pub-EP088-youtube": "2026-12-16T01:05:46.934286+00:00",
   "pub-EP089-youtube": "2026-12-16T20:05:41.844671+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
@@ -52,6 +53,7 @@
   "story-EP082": "2026-12-13T01:05:37.052262+00:00",
   "story-EP083": "2026-12-13T20:05:46.342536+00:00",
   "story-EP086": "2026-12-17T01:05:47.562218+00:00",
+  "story-EP087": "2026-12-17T20:05:40.620587+00:00",
   "story-EP088": "2026-12-16T01:05:49.028310+00:00",
   "story-EP089": "2026-12-16T20:05:54.711940+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
@@ -1978,6 +1980,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nHot take: Mega Tyranitar is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #pokemonfan #gaming #gamingchannel #gamergram"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b11cb973200a1d6bcfaadde",
@@ -3250,6 +3253,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP086.mp4"
   },
   "EP087": {
+   "creneau": "2026-12-21T20:00:00+00:00",
    "creneau_prevu": "2026-12-21T20:00:00+00:00",
    "envoye_le": "2026-12-13T23:05:52.610736+00:00",
    "message_id": 515,
@@ -3262,9 +3266,22 @@
     "titre": "Volcarona vs Glimmora… don't trust the type chart 🐛🪨 #shorts",
     "youtube_description": "Two Pokémon walk into Psychic Stadium. Only one Pokémon walks out.\nRock against bug should be easy for Glimmora… unless Volcarona has other plans.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #gamergram #videogames #gamingislife #gamingchannel #pokemontrainer"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b24409201f7744e666fb373",
+     "message": "programmé pour 2026-12-21T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b244090acfc73b3bbd1e99d",
+     "message": "programmé pour 2026-12-21T20:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story_refus": 1,
    "test": false,
    "titre": "Volcarona vs Glimmora… don't trust the type chart 🐛🪨 #shorts",
    "valide_le": "2026-12-15T20:15:42.734625+00:00",
