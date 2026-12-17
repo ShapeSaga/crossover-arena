@@ -9,6 +9,7 @@
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
+  "pub-EP086-youtube": "2026-12-17T01:05:44.979229+00:00",
   "pub-EP088-youtube": "2026-12-16T01:05:46.934286+00:00",
   "pub-EP089-youtube": "2026-12-16T20:05:41.844671+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
@@ -49,6 +50,7 @@
   "story-EP080": "2026-12-15T01:05:53.966162+00:00",
   "story-EP082": "2026-12-13T01:05:37.052262+00:00",
   "story-EP083": "2026-12-13T20:05:46.342536+00:00",
+  "story-EP086": "2026-12-17T01:05:47.562218+00:00",
   "story-EP088": "2026-12-16T01:05:49.028310+00:00",
   "story-EP089": "2026-12-16T20:05:54.711940+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
@@ -1934,6 +1936,7 @@
     "youtube_description": "This battle in Tropical Jungle had me on the edge of my seat.\nEveryone's going to say Chi Yu because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamingislife #gamingchannel #pokemonfan #gaming #pokemontrainer"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b10c074ed0f95bcaf5e9f1f",
@@ -3205,6 +3208,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP085.mp4"
   },
   "EP086": {
+   "creneau": "2026-12-21T01:00:00+00:00",
    "creneau_prevu": "2026-12-21T01:00:00+00:00",
    "envoye_le": "2026-12-13T23:05:49.130281+00:00",
    "message_id": 512,
@@ -3217,9 +3221,22 @@
     "titre": "Palafin & Weavile vs Hydreigon & Wigglytuff… this one went down to the wire 💧🌑 #shorts",
     "youtube_description": "This battle in Neon Stadium had me on the edge of my seat.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #videogames #gaming #pokemontrainer #pokemonfan #gamingislife"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b233569b6be098f59467dbf",
+     "message": "programmé pour 2026-12-21T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2335679d055cc19db2d95f",
+     "message": "programmé pour 2026-12-21T01:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story_refus": 1,
    "test": false,
    "titre": "Palafin & Weavile vs Hydreigon & Wigglytuff… this one went down to the wire 💧🌑 #shorts",
    "valide_le": "2026-12-15T20:15:43.082752+00:00",
