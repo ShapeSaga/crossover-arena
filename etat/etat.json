@@ -2975,12 +2975,14 @@
      "message": "programmé pour 2026-12-18T01:00:00.000Z"
     },
     "youtube": {
-     "id": "6b1f40e1409ff95798a2b668",
-     "message": "programmé pour 2026-12-18T01:00:00.000Z"
+     "id": "6b24bf2a51188606e6154d84",
+     "message": "programmé pour 2026-12-26T01:00:00.000Z"
     }
    },
    "rappel": true,
    "relance_erreur": "Buffer a refusé le post : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+   "relance_yt": "2026-12-26T01:00:00+00:00",
+   "relances_yt": 1,
    "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
@@ -3566,6 +3568,25 @@
    "test": false,
    "titre": "Feraligatr & Mega Banette vs Arboliva & Flygon… nobody's safe in this one 💧🌿 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP098.mp4"
+  },
+  "EP100": {
+   "creneau_prevu": "2026-12-23T20:00:00+00:00",
+   "envoye_le": "2026-12-18T05:05:42.530443+00:00",
+   "message_id": 605,
+   "meta": {
+    "hashtags": [],
+    "id": "EP100",
+    "legende": "This battle in Quarry had me on the edge of my seat.\n\nLugia & Mew vs Manaphy & Cosmoem with no type advantage either way. Honestly, anything can happen.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. Follow so you don't miss the next one.\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #gamingchannel #pokemontrainer #gamergram",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Lugia & Mew vs Manaphy & Cosmoem… pure power, no excuses 🔮💧 #shorts",
+    "youtube_description": "This battle in Quarry had me on the edge of my seat.\nLugia & Mew vs Manaphy & Cosmoem with no type advantage either way. Honestly, anything can happen.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #pokemontrainer #gamergram #gaming #gamingislife #videogames"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Lugia & Mew vs Manaphy & Cosmoem… pure power, no excuses 🔮💧 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP100.mp4"
   }
  },
  "offset": 0,
