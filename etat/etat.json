@@ -57,6 +57,7 @@
   "story-EP087": "2026-12-17T20:05:40.620587+00:00",
   "story-EP088": "2026-12-16T01:05:49.028310+00:00",
   "story-EP089": "2026-12-16T20:05:54.711940+00:00",
+  "story-EP090": "2026-12-18T01:05:39.409298+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
   "yt-droits": "2026-11-20T00:47:55.417648+00:00"
  },
@@ -2139,6 +2140,7 @@
     "youtube_description": "They walk into Fairy Garden. Only one team walks out.\nDragon against water should be easy for Zekrom & Mew… unless Keldeo & Regigigas has other plans.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #gamergram #gaming #pokemontrainer #videogames"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1212a95d26d3b54cef5903",
@@ -3371,6 +3373,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP089.mp4"
   },
   "EP090": {
+   "creneau": "2026-12-22T01:00:00+00:00",
    "creneau_prevu": "2026-12-22T01:00:00+00:00",
    "envoye_le": "2026-12-14T23:15:49.671272+00:00",
    "message_id": 536,
@@ -3383,8 +3386,22 @@
     "titre": "Boldore & Dewott vs Mega Absol & Jigglypuff… no type advantage, all skill 🪨🌑 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNeither side has the type edge, which makes this one a real coin flip.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gamingislife #videogames #gamergram #pokemontrainer #gaming"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b2486e1fe56bf747cdba9bc",
+     "message": "programmé pour 2026-12-22T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2486dfc0c7ba1de1698fea",
+     "message": "programmé pour 2026-12-22T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2486e01944729d889cbfd0",
+     "message": "programmé pour 2026-12-22T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Boldore & Dewott vs Mega Absol & Jigglypuff… no type advantage, all skill 🪨🌑 #shorts",
    "valide_le": "2026-12-15T20:15:41.650408+00:00",
