@@ -17,6 +17,7 @@
   "pub-EP089-youtube": "2026-12-16T20:05:41.844671+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
+  "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
   "stock-bas": "2026-11-24T19:45:54.281142+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
@@ -2979,7 +2980,8 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "relance_erreur": "Buffer a refusé le post : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day.",
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
