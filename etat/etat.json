@@ -7,7 +7,7 @@
   "abandon-EP088-youtube": "2026-12-16T01:25:45.321328+00:00",
   "abandon-EP089-youtube": "2026-12-16T20:25:31.145800+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
-  "file-instagram": "2026-11-25T20:35:47.477119+00:00",
+  "file-instagram": "2026-12-18T20:03:22.729873+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
@@ -15,6 +15,7 @@
   "pub-EP087-youtube": "2026-12-17T20:05:37.914409+00:00",
   "pub-EP088-youtube": "2026-12-16T01:05:46.934286+00:00",
   "pub-EP089-youtube": "2026-12-16T20:05:41.844671+00:00",
+  "pub-EP091-youtube": "2026-12-18T20:03:22.239876+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
@@ -2180,6 +2181,7 @@
     "youtube_description": "This battle in Crystal Cave had me on the edge of my seat.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemonfan #gaming #gamingchannel #videogames #pokemontrainer"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b131d171925655da3be9534",
@@ -3413,6 +3415,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP090.mp4"
   },
   "EP091": {
+   "creneau": "2026-12-22T20:00:00+00:00",
    "creneau_prevu": "2026-12-22T20:00:00+00:00",
    "envoye_le": "2026-12-14T23:15:53.436369+00:00",
    "message_id": 539,
@@ -3425,7 +3428,15 @@
     "titre": "Mega Drampa vs Mega Mewtwo X… the type chart says one thing… ⭐🔮 #shorts",
     "youtube_description": "This battle in Olympic Pool had me on the edge of my seat.\nPsychic against normal should be easy for Mega Mewtwo X… unless Mega Drampa has other plans.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #pokemonfan #gamingchannel #pokemontrainer #gamingislife #gaming"
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b2591883371caceac4e804f",
+     "message": "programmé pour 2026-12-22T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Mega Drampa vs Mega Mewtwo X… the type chart says one thing… ⭐🔮 #shorts",
