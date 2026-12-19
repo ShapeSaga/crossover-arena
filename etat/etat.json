@@ -3062,11 +3062,13 @@
      "message": "programmé pour 2026-12-19T01:00:00.000Z"
     },
     "youtube": {
-     "id": "6b20926e8f61f5c2da43d26f",
-     "message": "programmé pour 2026-12-19T01:00:00.000Z"
+     "id": "6b25f481b69b913abb9a290a",
+     "message": "programmé pour 2026-12-27T01:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "relance_yt": "2026-12-27T01:00:00+00:00",
+   "relances_yt": 1,
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
