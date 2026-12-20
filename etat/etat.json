@@ -3703,7 +3703,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Talonflame & Baxcalibur vs Mega Alakazam & Mega Ampharos… nobody's safe in this one 🔥🔮 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP104.mp4"
@@ -3782,6 +3782,7 @@
     "youtube_description": "This battle in Psychic Stadium had me on the edge of my seat.\nNeither side has the type edge, which makes this one a real coin flip.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #pokemonfan #gamingislife #gaming #gamergram #pokemontrainer"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Decidueye & Zekrom vs Mega Lopunny & Mega Kangaskhan… pure power, no excuses 🌿⭐ #shorts",
@@ -3865,8 +3866,8 @@
   },
   "EP113": {
    "creneau_prevu": "2026-12-24T01:00:00+00:00",
-   "envoye_le": "2026-12-20T23:30:55.258644+00:00",
-   "message_id": 673,
+   "envoye_le": "2026-12-20T23:31:44.684434+00:00",
+   "message_id": 682,
    "meta": {
     "hashtags": [],
     "id": "EP113",
@@ -3883,9 +3884,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP113.mp4"
   },
   "EP114": {
-   "creneau_prevu": "2026-12-26T01:00:00+00:00",
-   "envoye_le": "2026-12-20T23:31:03.294158+00:00",
-   "message_id": 676,
+   "creneau_prevu": "2026-12-24T20:00:00+00:00",
+   "envoye_le": "2026-12-20T23:31:50.932138+00:00",
+   "message_id": 685,
    "meta": {
     "hashtags": [],
     "id": "EP114",
