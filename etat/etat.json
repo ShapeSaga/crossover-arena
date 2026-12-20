@@ -3683,7 +3683,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Solgaleo vs Regice… the type chart says one thing… 🔮❄️ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP103.mp4"
@@ -3762,6 +3762,7 @@
     "youtube_description": "Sylveon vs Donphan in Volcano Forge. I did not expect this one to go like that.\nNo real type advantage here, so it's pure power and timing.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #gamingislife #pokemontrainer #videogames #gamingchannel"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Sylveon vs Donphan… pure power, no excuses ✨⛏️ #shorts",
@@ -3861,6 +3862,44 @@
    "test": false,
    "titre": "Mega Blaziken & Tyrantrum vs Scovillain & Snorlax… nobody's safe in this one 🔥🌿 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP112.mp4"
+  },
+  "EP113": {
+   "creneau_prevu": "2026-12-24T01:00:00+00:00",
+   "envoye_le": "2026-12-20T23:30:55.258644+00:00",
+   "message_id": 673,
+   "meta": {
+    "hashtags": [],
+    "id": "EP113",
+    "legende": "Two Pokémon walk into Quarry. Only one Pokémon walks out.\n\nGhost against bug should be easy for Chandelure… unless Parasect has other plans.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battles every day at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #pokemontrainer #gamergram #pokemonfan",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Parasect vs Chandelure… the type chart says one thing… 🐛👻 #shorts",
+    "youtube_description": "Two Pokémon walk into Quarry. Only one Pokémon walks out.\nGhost against bug should be easy for Chandelure… unless Parasect has other plans.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamergram #pokemonfan #gamingchannel #gamingislife #gaming"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Parasect vs Chandelure… the type chart says one thing… 🐛👻 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP113.mp4"
+  },
+  "EP114": {
+   "creneau_prevu": "2026-12-26T01:00:00+00:00",
+   "envoye_le": "2026-12-20T23:31:03.294158+00:00",
+   "message_id": 676,
+   "meta": {
+    "hashtags": [],
+    "id": "EP114",
+    "legende": "Honestly, I changed my mind three times watching this one.\n\nNo real type advantage here, so it's pure power and timing.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. Follow so you don't miss the next one.\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #gengar #pokemonfan #videogames",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Melmetal & Mega Lucario vs Mega Gengar & Ogerpon… a real coin flip ⚙️👻 #shorts",
+    "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo real type advantage here, so it's pure power and timing.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #pokemonfan #videogames #gamingchannel #pokemontrainer #gaming"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Melmetal & Mega Lucario vs Mega Gengar & Ogerpon… a real coin flip ⚙️👻 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP114.mp4"
   }
  },
  "offset": 0,
