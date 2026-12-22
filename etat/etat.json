@@ -21,7 +21,7 @@
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
-  "stock-bas": "2026-11-24T19:45:54.281142+00:00",
+  "stock-bas": "2026-12-22T08:01:42.502718+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
   "story-EP031": "2026-11-25T20:05:38.979039+00:00",
@@ -3425,7 +3425,7 @@
      "message": "programmé pour 2026-12-22T01:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
    "test": false,
@@ -3808,7 +3808,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Grimmsnarl vs Mega Gardevoir… one hit could end it 🌑🔮 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP109.mp4"
@@ -3828,7 +3828,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Sneasler & Flygon vs Glaceon & Poliwrath… nobody's safe in this one 🥊❄️ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP110.mp4"
@@ -3927,6 +3927,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo real type advantage here, so it's pure power and timing.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingislife #gaming #pokemontrainer #videogames #gamergram"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Terapagos vs Mega Darkrai… a real coin flip ⭐🌑 #shorts",
@@ -3946,6 +3947,7 @@
     "youtube_description": "This battle in Sandy Arena had me on the edge of my seat.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nHot take: Incineroar is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemonfan #gamingchannel #videogames #gamingislife #gamergram"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Mega Dragalge & Roserade vs Mega Gardevoir & Incineroar… this one went down to the wire ☠️🔮 #shorts",
