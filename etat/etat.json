@@ -7,6 +7,7 @@
   "abandon-EP088-youtube": "2026-12-16T01:25:45.321328+00:00",
   "abandon-EP089-youtube": "2026-12-16T20:25:31.145800+00:00",
   "abandon-EP091-youtube": "2026-12-18T20:15:46.301022+00:00",
+  "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-18T20:03:22.729873+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
@@ -18,10 +19,12 @@
   "pub-EP089-youtube": "2026-12-16T20:05:41.844671+00:00",
   "pub-EP091-instagram": "2026-12-18T20:05:45.590468+00:00",
   "pub-EP091-youtube": "2026-12-18T20:03:22.239876+00:00",
+  "pub-EP130-youtube": "2026-12-24T00:45:47.479710+00:00",
+  "pub-EP134-youtube": "2026-12-24T00:45:52.369632+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
-  "stock-bas": "2026-12-23T05:45:37.778963+00:00",
+  "stock-bas": "2026-12-24T00:45:45.028297+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
   "story-EP031": "2026-11-25T20:05:38.979039+00:00",
@@ -73,7 +76,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 9,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4197,12 +4200,13 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Mega Alakazam & Sunflora vs Ariados & Luxray… this one went down to the wire 🔮🐛 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP128.mp4"
   },
   "EP130": {
+   "creneau": "2026-12-24T20:00:00+00:00",
    "creneau_prevu": "2026-12-24T01:00:00+00:00",
    "envoye_le": "2026-12-23T06:05:41.200811+00:00",
    "message_id": 759,
@@ -4215,10 +4219,27 @@
     "titre": "Mega Excadrill & Latios vs Yveltal & Mega Tyranitar… one hit could end it ⛏️🌑 #shorts",
     "youtube_description": "This battle in Toundra had me on the edge of my seat.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #pokemontrainer #gamergram #gaming #gamingislife #gamingchannel"
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b2c6b3c2880381f19249ad0",
+     "message": "programmé pour 2026-12-24T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2c6b3af4651c6202c5c6ed",
+     "message": "programmé pour 2026-12-24T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
+   "story": {
+    "id": "6b2c6b3ea67e7d5caa5f5839",
+    "message": "programmé pour 2026-12-24T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Mega Excadrill & Latios vs Yveltal & Mega Tyranitar… one hit could end it ⛏️🌑 #shorts",
+   "valide_le": "2026-12-24T00:45:44.158872+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP130.mp4"
   },
   "EP131": {
@@ -4235,7 +4256,7 @@
     "youtube_description": "This battle in Olympic Pool had me on the edge of my seat.\nNo real type advantage here, so it's pure power and timing.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemontrainer #gamergram #gamingislife #gamingchannel #videogames"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Arboliva vs Mega Gardevoir… no type advantage, all skill 🌿🔮 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP131.mp4"
@@ -4254,12 +4275,13 @@
     "youtube_description": "This battle in Toundra had me on the edge of my seat.\nNormal against normal should be easy for Snorlax & Umbreon… unless Stoutland & Mega Chimecho has other plans.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #snorlax #umbreon #gamergram #pokemonfan #videogames #gamingislife"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Stoutland & Mega Chimecho vs Snorlax & Umbreon… the type chart says one thing… 🔵🔴 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP132.mp4"
   },
   "EP134": {
+   "creneau": "2026-12-26T20:00:00+00:00",
    "creneau_prevu": "2026-12-26T20:00:00+00:00",
    "envoye_le": "2026-12-23T11:55:42.230511+00:00",
    "message_id": 772,
@@ -4272,10 +4294,27 @@
     "titre": "Ninjask & Cursola vs Mega Houndoom & Ninetales… this one went down to the wire 🐛🌑 #shorts",
     "youtube_description": "They walk into Crystal Cave. Only one team walks out.\nNinjask & Cursola and Mega Houndoom & Ninetales can both punch through each other's defenses. One good hit could decide everything.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #videogames #gamingchannel #gamingislife #pokemontrainer #pokemonfan"
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b2c6b41cf4001168b4417aa",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2c6b3ff4651c6202c5c98b",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
+   "story": {
+    "id": "6b2c6b423bd26f9f130bc9bf",
+    "message": "programmé pour 2026-12-26T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Ninjask & Cursola vs Mega Houndoom & Ninetales… this one went down to the wire 🐛🌑 #shorts",
+   "valide_le": "2026-12-24T00:45:43.147248+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP134.mp4"
   },
   "EP135": {
@@ -4292,7 +4331,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nEveryone's going to say Moltres because of the type matchup. I'm not so sure about that.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #videogames #gamingislife #gamergram #pokemontrainer #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Mega Venusaur vs Moltres… don't trust the type chart 🌿🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP135.mp4"
@@ -4311,7 +4350,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nJolteon & Mega Pidgeot and Crabominable & Feraligatr can both punch through each other's defenses. One good hit could decide everything.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #pokemontrainer #gaming #gamingchannel #pokemonfan #gamergram"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Jolteon & Mega Pidgeot vs Crabominable & Feraligatr… this one went down to the wire ⚡🥊 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP136.mp4"
@@ -4330,9 +4369,10 @@
     "youtube_description": "This battle in Neon Stadium had me on the edge of my seat.\nNo real type advantage here, so it's pure power and timing.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemonfan #pokemontrainer #gamingislife #gamergram #videogames"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Mew vs Tapu Koko… a real coin flip 🔮⚡ #shorts",
+   "valide_le": "2026-12-24T00:45:42.131032+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP137.mp4"
   },
   "EP138": {
@@ -4349,15 +4389,26 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nOn paper, Mega Absol & Spewpa has the edge: dark beats ghost. But on paper never won a battle.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemontrainer #videogames #gamingchannel #gamergram #pokemonfan"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Mega Absol & Spewpa vs Haunter & Bisharp… don't trust the type chart 🌑👻 #shorts",
+   "valide_le": "2026-12-24T00:45:41.443976+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP138.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274101,
+  976274102,
+  976274103,
+  976274104,
+  976274105,
+  976274106,
+  976274107,
+  976274108,
+  976274109
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
