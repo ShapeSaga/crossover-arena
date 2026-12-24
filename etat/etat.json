@@ -2636,6 +2636,7 @@
     "youtube_description": "They walk into Rocky Arena. Only one team walks out.\nVespiquen & Orbeetle and Mega Gengar & Mega Gallade can both punch through each other's defenses. One good hit could decide everything.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #pokemontrainer #gamingchannel #gaming #videogames #pokemonfan"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b19fae2c48a84973969b436",
@@ -4168,6 +4169,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP126.mp4"
   },
   "EP127": {
+   "creneau": "2026-12-28T01:00:00+00:00",
    "creneau_prevu": "2026-12-28T01:00:00+00:00",
    "envoye_le": "2026-12-22T23:25:50.238452+00:00",
    "message_id": 747,
@@ -4180,9 +4182,26 @@
     "titre": "Ceruledge vs Delcatty… no type advantage, all skill 🔥⭐ #shorts",
     "youtube_description": "This battle in Central Stadium had me on the edge of my seat.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemonfan #videogames #gamingislife #gamingchannel #gaming"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2c6fe3f4651c6202c723c0",
+     "message": "programmé pour 2026-12-28T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2c6fe1f4651c6202c723bb",
+     "message": "programmé pour 2026-12-28T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2c6fe2fd474052d293807c",
+     "message": "programmé pour 2026-12-28T01:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
+   "story": {
+    "id": "6b2c6fe5a67e7d5caa60da4c",
+    "message": "programmé pour 2026-12-28T02:00:00.000Z"
+   },
    "test": false,
    "titre": "Ceruledge vs Delcatty… no type advantage, all skill 🔥⭐ #shorts",
    "valide_le": "2026-12-24T00:49:08.031610+00:00",
