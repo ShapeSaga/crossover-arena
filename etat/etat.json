@@ -7,6 +7,8 @@
   "abandon-EP088-youtube": "2026-12-16T01:25:45.321328+00:00",
   "abandon-EP089-youtube": "2026-12-16T20:25:31.145800+00:00",
   "abandon-EP091-youtube": "2026-12-18T20:15:46.301022+00:00",
+  "abandon-EP130-youtube": "2026-12-24T00:55:37.996739+00:00",
+  "abandon-EP134-youtube": "2026-12-24T00:55:39.031138+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-18T20:03:22.729873+00:00",
@@ -76,7 +78,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 7,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4207,6 +4209,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP128.mp4"
   },
   "EP130": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-24T20:00:00+00:00",
    "creneau_prevu": "2026-12-24T01:00:00+00:00",
    "envoye_le": "2026-12-23T06:05:41.200811+00:00",
@@ -4231,9 +4236,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story": {
     "id": "6b2c6b3ea67e7d5caa5f5839",
     "message": "programmé pour 2026-12-24T21:00:00.000Z"
@@ -4282,6 +4287,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP132.mp4"
   },
   "EP134": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-26T20:00:00+00:00",
    "creneau_prevu": "2026-12-26T20:00:00+00:00",
    "envoye_le": "2026-12-23T11:55:42.230511+00:00",
@@ -4306,9 +4314,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story": {
     "id": "6b2c6b423bd26f9f130bc9bf",
     "message": "programmé pour 2026-12-26T21:00:00.000Z"
@@ -4399,15 +4407,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274110,
-  976274111,
-  976274112,
-  976274113,
-  976274114,
-  976274115,
-  976274116
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
