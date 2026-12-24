@@ -76,7 +76,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 9,
+  "clics_recus": 7,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4060,7 +4060,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Suicune vs Primo-Groudon… don't trust the type chart 💧⛏️ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP121.mp4"
@@ -4080,7 +4080,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Cosmog & Xerneas vs Primo-Kyogre & Terrakion… don't trust the type chart 🔮💧 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP122.mp4"
@@ -4100,7 +4100,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Parasect vs Togekiss… the type chart says one thing… 🐛✨ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP123.mp4"
@@ -4120,7 +4120,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Koraidon & Mega Darkrai vs Genesect & Mega Latias… one hit could end it 🥊🐛 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP124.mp4"
@@ -4140,7 +4140,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Mega Venusaur vs Flareon… don't trust the type chart 🌿🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP125.mp4"
@@ -4160,7 +4160,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Lapras & Eelektrik vs Vanillish & Pikachu… don't trust the type chart 💧❄️ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP126.mp4"
@@ -4180,9 +4180,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Ceruledge vs Delcatty… no type advantage, all skill 🔥⭐ #shorts",
+   "valide_le": "2026-12-24T00:49:08.031610+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP127.mp4"
   },
   "EP128": {
@@ -4230,7 +4231,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story": {
@@ -4305,7 +4306,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story": {
@@ -4399,15 +4400,13 @@
  "offset": 0,
  "pause": false,
  "relais_a_confirmer": [
-  976274101,
-  976274102,
-  976274103,
-  976274104,
-  976274105,
-  976274106,
-  976274107,
-  976274108,
-  976274109
+  976274110,
+  976274111,
+  976274112,
+  976274113,
+  976274114,
+  976274115,
+  976274116
  ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
