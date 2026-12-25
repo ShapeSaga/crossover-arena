@@ -23,6 +23,7 @@
   "pub-EP091-youtube": "2026-12-18T20:03:22.239876+00:00",
   "pub-EP130-youtube": "2026-12-24T00:45:47.479710+00:00",
   "pub-EP134-youtube": "2026-12-24T00:45:52.369632+00:00",
+  "pub-EP138-youtube": "2026-12-25T20:00:25.902505+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
@@ -2838,6 +2839,7 @@
     "youtube_description": "Two Pokémon walk into Neon Stadium. Only one Pokémon walks out.\nElectric against dark should be easy for Zapdos… unless Yveltal has other plans.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #gamingchannel #gamingislife #gamergram #pokemonfan"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1c5797a005c256b60e3c2c",
@@ -4428,6 +4430,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP137.mp4"
   },
   "EP138": {
+   "creneau": "2026-12-29T20:00:00+00:00",
    "creneau_prevu": "2026-12-29T20:00:00+00:00",
    "envoye_le": "2026-12-23T23:25:55.286401+00:00",
    "message_id": 793,
@@ -4440,8 +4443,24 @@
     "titre": "Mega Absol & Spewpa vs Haunter & Bisharp… don't trust the type chart 🌑👻 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nOn paper, Mega Absol & Spewpa has the edge: dark beats ghost. But on paper never won a battle.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemontrainer #videogames #gamingchannel #gamergram #pokemonfan"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2ecb5c2b0a871074f386e9",
+     "message": "programmé pour 2026-12-29T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ecb569150bd720a615bef",
+     "message": "programmé pour 2026-12-29T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story": {
+    "id": "6b2ecb5f3b7750b7eaafc508",
+    "message": "programmé pour 2026-12-29T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Mega Absol & Spewpa vs Haunter & Bisharp… don't trust the type chart 🌑👻 #shorts",
    "valide_le": "2026-12-24T00:45:41.443976+00:00",
@@ -4468,7 +4487,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP139.mp4"
   },
   "EP140": {
-   "creneau_prevu": "2026-12-25T20:00:00+00:00",
+   "creneau_prevu": null,
    "envoye_le": "2026-12-24T05:15:36.711903+00:00",
    "message_id": 813,
    "meta": {
