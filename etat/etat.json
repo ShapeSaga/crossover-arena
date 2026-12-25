@@ -9,6 +9,7 @@
   "abandon-EP091-youtube": "2026-12-18T20:15:46.301022+00:00",
   "abandon-EP130-youtube": "2026-12-24T00:55:37.996739+00:00",
   "abandon-EP134-youtube": "2026-12-24T00:55:39.031138+00:00",
+  "abandon-EP138-youtube": "2026-12-25T20:15:38.821481+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-18T20:03:22.729873+00:00",
@@ -4430,6 +4431,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP137.mp4"
   },
   "EP138": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-29T20:00:00+00:00",
    "creneau_prevu": "2026-12-29T20:00:00+00:00",
    "envoye_le": "2026-12-23T23:25:55.286401+00:00",
@@ -4454,9 +4458,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story": {
     "id": "6b2ecb5f3b7750b7eaafc508",
     "message": "programmé pour 2026-12-29T21:00:00.000Z"
