@@ -2796,6 +2796,7 @@
     "youtube_description": "This battle in Toxic Stadium had me on the edge of my seat.\nOn paper, Mega Charizard X & Dragonite has the edge: fire beats fire. But on paper never won a battle.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamergram #videogames #gamingchannel #gaming #pokemonfan"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1bd8c8baead1aa1bfe3463",
@@ -4387,6 +4388,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP136.mp4"
   },
   "EP137": {
+   "creneau": "2026-12-29T01:00:00+00:00",
    "creneau_prevu": "2026-12-29T01:00:00+00:00",
    "envoye_le": "2026-12-23T23:25:47.776650+00:00",
    "message_id": 790,
@@ -4399,8 +4401,25 @@
     "titre": "Mew vs Tapu Koko… a real coin flip 🔮⚡ #shorts",
     "youtube_description": "This battle in Neon Stadium had me on the edge of my seat.\nNo real type advantage here, so it's pure power and timing.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemonfan #pokemontrainer #gamingislife #gamergram #videogames"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b2dc15f2b0a8710749f0f6c",
+     "message": "programmé pour 2026-12-29T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2dc15d1190b2fe8464656e",
+     "message": "programmé pour 2026-12-29T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2dc15e1444d0e1aa183b4e",
+     "message": "programmé pour 2026-12-29T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story": {
+    "id": "6b2dc1616a8dfd2bf7933c55",
+    "message": "programmé pour 2026-12-29T02:00:00.000Z"
+   },
    "test": false,
    "titre": "Mew vs Tapu Koko… a real coin flip 🔮⚡ #shorts",
    "valide_le": "2026-12-24T00:45:42.131032+00:00",
@@ -4427,7 +4446,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP138.mp4"
   },
   "EP139": {
-   "creneau_prevu": "2026-12-25T01:00:00+00:00",
+   "creneau_prevu": null,
    "envoye_le": "2026-12-24T05:05:37.871903+00:00",
    "message_id": 809,
    "meta": {
