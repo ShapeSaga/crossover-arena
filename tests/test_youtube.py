@@ -149,3 +149,34 @@ def test_jour_avec_relance_garde_2_shorts_max(monde):
     apres = o.creneaux_libres(3)
     from collections import Counter
     assert max(Counter(d.date() for d in apres).values()) <= 2 and sum(d.date() == jour for d in apres) <= 1
+
+
+@pytest.mark.parametrize("panne", [False, True])
+def test_envoi_direct_une_seule_fois(monde, panne):
+    o, s, t = monde
+    s.kv["refresh"] = "RT-secret"
+    o.etat.episodes.clear()
+    o.conf["publication"]["youtube_direct"] = ["EP138", "EP139", "EP140"]
+    base = {"statut": PROGRAMME, "titre": "A vs B #shorts", "creneau": (t[0] + timedelta(days=3)).isoformat(),
+            "meta": {"titre": "A vs B #shorts", "youtube_description": "desc"}, "video_url": "https://h.test/v.mp4", "programme": {}}
+    o.etat.episodes.update(EP138=dict(base), EP139=dict(base, programme={"youtube": {"id": "b"}}), EP140=dict(base, statut="envoye"))
+    appels, ancien = [], s.request
+
+    def request(methode, url, **kw):
+        if url == "https://h.test/v.mp4":
+            return Rep({}, 200, b"MP4")
+        if url.endswith("upload/youtube/v3/videos"):
+            assert kw["json"]["status"]["privacyStatus"] == "public" and kw["json"]["snippet"]["title"] == "A vs B #shorts"
+            r = Rep({}); r.headers = {"Location": "https://envoi.test/1"}; return r
+        if url == "https://envoi.test/1":
+            assert kw["data"] == b"MP4"; appels.append(url)
+            return Rep({"error": "uploadLimitExceeded"}, 400) if panne else Rep(
+                {"id": "VID42", "status": {"privacyStatus": "public", "uploadStatus": "uploaded"}})
+        return ancien(methode, url, **kw)
+    s.request = request
+    for _ in range(2):
+        MiniaturesYouTube(o).cycle()
+    f = o.etat.episodes["EP138"]
+    assert len(appels) == 1                                            # jamais deux envois, même après un échec
+    assert f["youtube_direct"].startswith("échec") if panne else (f["youtube_id"] == "VID42" and s.poses == ["VID42"])
+    assert "AT2" not in json.dumps(o.etat.donnees)

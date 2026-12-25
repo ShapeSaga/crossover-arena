@@ -24,6 +24,7 @@ validation:
 publication:
   plateformes: ["tiktok", "youtube", "instagram"]
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
+  youtube_direct: ["EP138"]        # essai du 26/12 : envoi direct sur YouTube, sans Buffer (1 fois par vidéo)
   limite_file_par_canal: 10
   contenu_ia: true                 # arènes dessinées avec l'aide d'une IA : étiquette « contenu IA » par prudence
   buffer:

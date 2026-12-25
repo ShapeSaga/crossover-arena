@@ -35,7 +35,8 @@ ATTENTE_APRES_CRENEAU = timedelta(minutes=15)
 ABANDON_APRES = timedelta(hours=36)  # Short introuvable sur la chaîne après ce délai : on prévient et on arrête
 VERIF_APRES = timedelta(hours=2)     # Short toujours absent 2 h après son heure : Buffer a raté, le robot le relance
 RELANCES_MAX = 3
-# Pas d'envoi direct par l'API YouTube : sans audit Google, une vidéo envoyée ainsi reste bloquée en « privé ».
+# Envoi direct par l'API YouTube : possible en public sans audit Google depuis le 02/11/2026 (Revision History de l'API).
+# Une vidéo n'est envoyée qu'une fois : l'état passe à « en cours » AVANT l'envoi ; après un échec, jamais de nouvel essai seul.
 FENETRE = timedelta(days=9)          # les couvertures restent 10 jours dans la release
 
 
@@ -221,6 +222,51 @@ class MiniaturesYouTube:
                 params={"videoId": video_id, "uploadType": "media"}, data=image,
                 headers={"Authorization": f"Bearer {jeton}", "Content-Type": "image/jpeg"}, etiquette="YouTube miniature")
 
+    # ------------------------------------------------------------------ envoi direct (sans Buffer)
+    def envoyer(self, jeton: str, f: dict) -> dict:
+        """Envoie la vidéo sur la chaîne, en public. Renvoie la ressource vidéo de YouTube (id, status)."""
+        m = f["meta"]
+        video = requete(self.session, "GET", f["video_url"], timeout=300, etiquette="Vidéo hébergée").content
+        corps = {"snippet": {"title": m["titre"][:100], "description": m.get("youtube_description") or m.get("legende", ""),
+                             "categoryId": str(self.o.conf["publication"]["buffer"].get("youtube_categorie", "20"))},
+                 "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False,
+                            "containsSyntheticMedia": bool(self.o.conf["publication"].get("contenu_ia"))}}
+        h = {"Authorization": f"Bearer {jeton}"}
+        r = requete(self.session, "POST", "https://www.googleapis.com/upload/youtube/v3/videos",
+                    params={"uploadType": "resumable", "part": "snippet,status"}, json=corps,
+                    headers={**h, "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(video))},
+                    etiquette="YouTube ouverture d'envoi")
+        return requete(self.session, "PUT", r.headers["Location"], data=video, headers={**h, "Content-Type": "video/mp4"},
+                       timeout=600, tentatives=1, etiquette="YouTube envoi").json()
+
+    def envois_directs(self, jeton: str) -> None:
+        """Vidéos listées dans config.yaml (publication.youtube_direct) : validées et refusées par Buffer sur YouTube."""
+        for cle in self.o.conf["publication"].get("youtube_direct") or []:
+            f = self.o.etat.episodes.get(cle)
+            if (not f or f.get("youtube_direct") or f.get("test") or f["statut"] not in (PROGRAMME, PUBLIE)
+                    or "youtube" in (f.get("programme") or {}) or not f.get("video_url") or f.get("nettoye")):
+                continue
+            f["youtube_direct"] = "en cours"
+            self.o.etat.sauvegarder()
+            try:
+                v = self.envoyer(jeton, f)
+            except Exception as exc:  # noqa: BLE001
+                f["youtube_direct"] = "échec : " + self.masquer(f"{exc} {getattr(exc, 'corps', '')}")[:400]
+                self.o.etat.sauvegarder()
+                log.error("Envoi direct %s : %s", cle, f["youtube_direct"])
+                self.o.alerter(f"yt-direct-{cle}", f"{cle} : envoi direct sur YouTube refusé. {f['youtube_direct'][:200]}")
+                continue
+            f["youtube_id"] = v["id"]
+            f["youtube_direct"] = f"{v['status'].get('privacyStatus')} / {v['status'].get('uploadStatus')}"
+            self.o.etat.sauvegarder()
+            log.info("Envoi direct YouTube : %s (%s) %s", cle, v["id"], f["youtube_direct"])
+            image = self.couverture(cle)
+            if image:
+                self.poser(jeton, v["id"], image)
+                f["miniature_yt"] = True
+            self.o.bot.envoyer_message(f"▶️ <b>{echapper(cle)}</b> envoyé directement sur YouTube, sans Buffer\n"
+                                       f"https://youtube.com/shorts/{v['id']}")
+
     def cycle(self) -> None:
         if not (self.client_id and self.client_secret):
             return
@@ -232,6 +278,7 @@ class MiniaturesYouTube:
             jeton = self.autorisation(relais)
             if not jeton:
                 return
+            self.envois_directs(jeton)
             liste = self.a_traiter()
             if not liste:
                 return
