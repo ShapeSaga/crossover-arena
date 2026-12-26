@@ -4593,7 +4593,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Rattata vs Charmander… no type advantage, all skill ⭐🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP150.mp4"
@@ -4613,7 +4613,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Charizard vs Gengar… a real coin flip 🔥👻 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP151.mp4"
@@ -4633,7 +4633,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Reuniclus vs Swampert… pure power, no excuses 🔮💧 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP152.mp4"
@@ -4755,6 +4755,25 @@
    "test": false,
    "titre": "Typhlosion vs Ursaluna… don't trust the type chart 🔥⛏️ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP158.mp4"
+  },
+  "EP161": {
+   "creneau_prevu": "2026-12-27T01:00:00+00:00",
+   "envoye_le": "2026-12-26T11:28:41.774596+00:00",
+   "message_id": 891,
+   "meta": {
+    "hashtags": [],
+    "id": "EP161",
+    "legende": "This battle in Psychic Stadium had me on the edge of my seat.\n\nOverqwil vs Flareon with no type advantage either way. Honestly, anything can happen.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battles every day at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #pokemonfan #pokemontrainer #gamingislife",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Overqwil vs Flareon… a real coin flip 🌑🔥 #shorts",
+    "youtube_description": "This battle in Psychic Stadium had me on the edge of my seat.\nOverqwil vs Flareon with no type advantage either way. Honestly, anything can happen.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #pokemontrainer #gamingislife #gamingchannel #gaming #gamergram"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Overqwil vs Flareon… a real coin flip 🌑🔥 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP161.mp4"
   }
  },
  "offset": 0,
