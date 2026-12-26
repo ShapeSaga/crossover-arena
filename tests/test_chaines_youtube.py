@@ -1,0 +1,141 @@
+"""2e Short du jour sur les 4 chaînes. FAUX serveurs (Telegram, réceptionniste, Google, GitHub) : aucune vraie clé."""
+import json
+from datetime import datetime, timedelta, timezone
+
+import pytest
+
+from robot import chaines_youtube, reseau
+from robot.config import Secrets, charger_config
+from robot.etat import Etat
+from robot.orchestrateur import Orchestrateur
+
+reseau.dormir = lambda s: None
+RELAIS = "https://relais.test"
+T0 = datetime(2026, 12, 27, 7, 0, tzinfo=timezone.utc)
+SOIR = "2026-12-27T19:00:00+00:00"
+
+
+class Rep:
+    def __init__(self, donnees, statut=200, contenu=None, entetes=None):
+        self._d, self.status_code, self.headers = donnees, statut, entetes or {}
+        self.text = json.dumps(donnees); self.ok = statut < 400
+        self.content = contenu if contenu is not None else self.text.encode()
+
+    def json(self):
+        return self._d
+
+
+def fiche(creneau=SOIR, **k):
+    return {"statut": "programme", "creneau": creneau, "programme": {"tiktok": {"id": "1"}}, "abandon": {"youtube": True},
+            "video_url": "https://github.com/x/releases/download/videos/E.mp4", "envoye_le": creneau, "message_id": 1, "titre": "T",
+            "meta": {"titre": "The Duck", "legende": "L", "hashtags": ["#shorts"]}, **k}
+
+
+class Faux:
+    def __init__(self):
+        self.headers, self.kv, self.messages, self.ouvertures, self.envois, self.poses = {}, {}, [], [], [], []
+        self.titre, self.refus, self.coupure = {}, False, False
+        self.depots = {d: {"EP001": fiche()} for d in ("shape-saga", "swamp-replay", "kevin-got-cooked")}
+
+    def request(self, methode, url, **kw):
+        if "api.telegram.org" in url:
+            self.messages.append(kw.get("json") or kw.get("data"))
+            return Rep({"ok": True, "result": {"message_id": 1}})
+        if url.startswith(RELAIS):
+            chemin, _, c = url[len(RELAIS):].partition("?c=")
+            if methode == "GET":
+                return Rep({"code": self.kv.get("code" + c), "refresh": self.kv.get("refresh" + c)})
+            if chemin == "/youtube/jeton":
+                self.kv["refresh" + c] = kw["json"]["refresh"]
+            else:
+                self.kv.pop({"/youtube/code-lu": "code", "/youtube/oubli": "refresh"}[chemin] + c, None)
+            return Rep({"ok": True})
+        if url == "https://oauth2.googleapis.com/token":
+            qui = (kw["data"].get("code") or kw["data"].get("refresh_token")).split("-")[1]
+            return Rep({"refresh_token": f"RTsecret-{qui}", "access_token": f"ATsecret-{qui}"})
+        if "raw.githubusercontent.com" in url:
+            depot = url.split("/")[4]
+            if url.endswith("config.yaml"):
+                return Rep({}, contenu=b"publication: {contenu_ia: false, buffer: {youtube_categorie: '20'}}")
+            return Rep({"episodes": self.depots[depot]})
+        if url.endswith("youtube/v3/channels"):
+            qui = kw["headers"]["Authorization"].split("-")[1]
+            return Rep({"items": [{"snippet": {"title": self.titre.get(qui, {"shape": "Shape Saga", "swamp": "SwampReplay", "kevin": "kevingotcooked"}[qui])}}]})
+        if "releases/download" in url:
+            return Rep({}, contenu=b"mp4")
+        if "thumbnails/set" in url:
+            self.poses.append(kw["params"]["videoId"]); return Rep({})
+        if "upload/youtube/v3/videos" in url:
+            if self.refus:
+                return Rep({"error": "quota"}, 403)
+            self.ouvertures.append((kw["headers"]["Authorization"].split("-")[1], kw["json"]))
+            return Rep({}, entetes={"Location": "https://envoi.test/1"})
+        if url == "https://envoi.test/1":
+            self.envois.append(self.ouvertures[-1][0])
+            return Rep({"error": "x"}, 500) if self.coupure else Rep({"id": f"V{len(self.envois)}", "status": self.ouvertures[-1][1]["status"]})
+        raise AssertionError(f"appel inattendu : {methode} {url}")
+
+
+@pytest.fixture
+def monde(tmp_path, monkeypatch):
+    monkeypatch.setenv("YOUTUBE_CLIENT_ID", "cid"); monkeypatch.setenv("YOUTUBE_CLIENT_SECRET", "GOCSPX-secret")
+    monkeypatch.setattr(Orchestrateur, "adresse_relais", lambda self: RELAIS)
+    s, t = Faux(), [T0]
+    o = Orchestrateur(config=charger_config(), secrets=Secrets("tok", "42", "buf", "ghp", "ShapeSaga/crossover-arena"),
+                      etat=Etat(tmp_path / "etat.json"), session=s, maintenant=lambda: t[0], dossier_episodes=tmp_path)
+    s.kv["refresh"] = "RTsecret-cross"
+    return o, s, t
+
+
+def test_un_message_trois_boutons_puis_chaque_chaine_recoit_sa_video(monde):
+    o, s, _ = monde
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert len(s.messages) == 1 and len(s.messages[0]["reply_markup"]["inline_keyboard"]) == 3 and not s.envois
+    liens = [b[0]["url"] for b in s.messages[0]["reply_markup"]["inline_keyboard"]]
+    assert [x.rsplit("state=", 1)[1].split(".")[1] for x in liens] == ["shape", "swamp", "kevin"]
+    for c in ("shape", "swamp", "kevin"):
+        s.kv["code" + c] = f"CODE-{c}"
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["shape", "swamp", "kevin"]                              # une fois chacune, sur la bonne chaîne
+    st = s.ouvertures[0][1]
+    assert st["status"]["publishAt"] == "2026-12-27T19:00:00Z" and st["status"]["privacyStatus"] == "private"
+    assert st["snippet"]["description"].endswith("#shorts") and st["snippet"]["categoryId"] == "20"
+    assert "secret" not in json.dumps(o.etat.donnees) + json.dumps(s.messages)
+
+
+def test_mauvaise_chaine_refusee(monde):
+    o, s, _ = monde
+    s.kv["codeshape"], s.titre["shape"] = "CODE-shape", "Crossover Arena"
+    chaines_youtube.cycle(o)
+    assert "refreshshape" not in s.kv and not s.envois and "Crossover Arena" in s.messages[0]["text"]
+
+
+def test_crossover_utilise_l_autorisation_deja_donnee(monde):
+    o, s, _ = monde
+    s.depots = {k: {} for k in s.depots}
+    o.etat.episodes.update(EP1=fiche(), EP2=fiche(youtube_direct="public"), EP3=fiche(abandon=None),
+                           EP4=fiche((T0 + timedelta(days=3)).isoformat()), EP5=fiche((T0 - timedelta(hours=13)).isoformat()),
+                           EP6=fiche((T0 - timedelta(hours=1)).isoformat()), EP7=fiche(statut="envoye"))
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["cross", "cross"] and s.poses == ["V1", "V2"]
+    assert s.ouvertures[0][1]["status"]["privacyStatus"] == "public" and "publishAt" not in s.ouvertures[0][1]["status"]
+    assert set(o.etat.donnees["chaines_youtube"]["crossover"]["videos"]) == {"EP1", "EP6"}
+
+
+def test_refus_trois_essais_coupure_jamais_renvoyee(monde):
+    o, s, _ = monde
+    s.kv["refreshshape"], s.refus = "RTsecret-shape", True
+    for _i in range(5):
+        chaines_youtube.cycle(o)
+    v = o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP001"]
+    assert v["essais"] == 3 and v["statut"].startswith("échec") and not s.envois
+    v.clear(); s.refus, s.coupure = False, True
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["shape"]
+
+
+def test_un_depot_en_panne_ne_bloque_pas_les_autres(monde):
+    o, s, _ = monde
+    s.kv.update(refreshswamp="RTsecret-swamp"); del s.depots["shape-saga"]
+    chaines_youtube.cycle(o)
+    assert s.envois == ["swamp"]

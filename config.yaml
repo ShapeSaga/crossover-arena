@@ -25,6 +25,11 @@ publication:
   plateformes: ["tiktok", "youtube", "instagram"]
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
   youtube_direct: ["EP138"]        # essai du 26/12 : envoi direct sur YouTube, sans Buffer (1 fois par vidéo)
+  youtube_chaines:                 # 2 Shorts par jour sur chaque chaîne (Chahine, 26/12) : ceux que Buffer refuse partent en direct (robot/chaines_youtube.py)
+    - { nom: "Crossover Arena" }
+    - { cle: "shape", nom: "Shape Saga", depot: "ShapeSaga/shape-saga" }
+    - { cle: "swamp", nom: "Swamp Replay", depot: "ShapeSaga/swamp-replay" }
+    - { cle: "kevin", nom: "Kevin Got Cooked", depot: "gorgonzella/kevin-got-cooked" }
   limite_file_par_canal: 10
   contenu_ia: true                 # arènes dessinées avec l'aide d'une IA : étiquette « contenu IA » par prudence
   buffer:

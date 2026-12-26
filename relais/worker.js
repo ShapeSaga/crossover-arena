@@ -72,9 +72,10 @@ export default {
         + `<body style="font-family:sans-serif;background:#0b0e1f;color:#fff;text-align:center;padding:48px 16px">`
         + `<h1>${titre}</h1><p style="font-size:18px">${texte}</p></body>`, { headers: { "content-type": "text/html; charset=utf-8" } });
       const code = url.searchParams.get("code");
-      if (!env.YOUTUBE_STATE || url.searchParams.get("state") !== env.YOUTUBE_STATE || !code)
+      const [etat, chaine = ""] = String(url.searchParams.get("state") || "").split(".");   // « etat.chaine » : une autorisation par chaîne
+      if (!env.YOUTUBE_STATE || etat !== env.YOUTUBE_STATE || !/^[a-z]*$/.test(chaine) || !code)
         return page("❌ Autorisation non reçue", url.searchParams.get("error") ? "Google a répondu : " + url.searchParams.get("error") : "Lien invalide : reprends le bouton du bot Telegram.");
-      await env.CLICS.put("youtube:code", code, { expirationTtl: 3600 });
+      await env.CLICS.put("youtube:code" + (chaine && ":" + chaine), code, { expirationTtl: 3600 });
       await tg(env, "sendMessage", { chat_id: env.TELEGRAM_CHAT_ID, text: "🔐 Autorisation YouTube reçue ✔️ Le robot la met en place à son prochain passage." });
       return page("✅ C'est fait", "Autorisation reçue. Tu peux fermer cette page : le robot confirmera sur Telegram.");
     }
@@ -82,8 +83,8 @@ export default {
       const corps = url.pathname === "/"
         ? `<h1>Crossover Arena</h1><p>Private robot of the Crossover Arena channel: it publishes daily Pokémon battle Shorts and sets their thumbnails.</p>`
           + `<p><a style="color:#7cf" href="https://www.youtube.com/@CrossoverArena">youtube.com/@CrossoverArena</a> · <a style="color:#7cf" href="/confidentialite">Privacy policy</a></p>`
-        : `<h1>Privacy policy</h1><p>This robot is used only by the owner of the Crossover Arena YouTube channel.</p>`
-          + `<p>With the owner's permission it reads the channel's own video list and sets thumbnails on the channel's own videos. `
+        : `<h1>Privacy policy</h1><p>This robot is used only by the owner of the Crossover Arena, Shape Saga, Swamp Replay and Kevin Got Cooked YouTube channels.</p>`
+          + `<p>With the owner's permission it reads the channel's own video list, uploads the owner's own videos and sets their thumbnails. `
           + `It collects no data about viewers or other people, shares nothing with third parties and sells nothing.</p>`
           + `<p>The authorization is stored privately and can be revoked at any time at myaccount.google.com/permissions.</p>`;
       return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Crossover Arena</title>`
@@ -91,15 +92,16 @@ export default {
         { headers: { "content-type": "text/html; charset=utf-8" } });
     }
     if (req.headers.get("X-Cle") !== env.ROBOT_KEY) return new Response("non", { status: 403 });
+    const suffixe = /^[a-z]+$/.test(url.searchParams.get("c") || "") ? ":" + url.searchParams.get("c") : "";   // chaîne YouTube concernée
     if (url.pathname === "/youtube/jeton" && req.method === "GET")
-      return json({ ok: true, code: await env.CLICS.get("youtube:code"), refresh: await env.CLICS.get("youtube:refresh") });
+      return json({ ok: true, code: await env.CLICS.get("youtube:code" + suffixe), refresh: await env.CLICS.get("youtube:refresh" + suffixe) });
     if (url.pathname === "/youtube/jeton" && req.method === "POST") {
       const { refresh } = await req.json();
-      if (refresh) await env.CLICS.put("youtube:refresh", refresh);
+      if (refresh) await env.CLICS.put("youtube:refresh" + suffixe, refresh);
       return json({ ok: true });
     }
-    if (url.pathname === "/youtube/code-lu" && req.method === "POST") { await env.CLICS.delete("youtube:code"); return json({ ok: true }); }
-    if (url.pathname === "/youtube/oubli" && req.method === "POST") { await env.CLICS.delete("youtube:refresh"); return json({ ok: true }); }
+    if (url.pathname === "/youtube/code-lu" && req.method === "POST") { await env.CLICS.delete("youtube:code" + suffixe); return json({ ok: true }); }
+    if (url.pathname === "/youtube/oubli" && req.method === "POST") { await env.CLICS.delete("youtube:refresh" + suffixe); return json({ ok: true }); }
     if (url.pathname === "/clics" && req.method === "GET") {
       const liste = await env.CLICS.list({ prefix: "clic:" });
       const maj = [];

@@ -551,6 +551,10 @@ class Orchestrateur:
         from .youtube import MiniaturesYouTube
         MiniaturesYouTube(self).cycle()
 
+    def chaines_youtube(self) -> None:
+        from .chaines_youtube import cycle
+        cycle(self)
+
     def menage(self) -> None:
         jours = self.conf["publication"]["hebergement"]["conserver_jours"]
         for cle, f in self.etat.episodes.items():
@@ -582,6 +586,7 @@ class Orchestrateur:
         for nom, fn in (("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
                         ("nouveaux horaires", self.replanifier), ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
                         ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
+                        ("2e Short YouTube des 4 chaînes", self.chaines_youtube),
                         ("ménage", self.menage)):
             self._etape(nom, fn)
         self.etat.sauvegarder()

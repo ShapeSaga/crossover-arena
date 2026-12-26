@@ -1,0 +1,207 @@
+"""2e Short du jour sur les 4 chaînes YouTube de Chahine, sans Buffer (Buffer gratuit : 1 Short par 24 h et par chaîne).
+
+Ce robot est le seul à avoir les clés Google et il passe toutes les 10 minutes : il sert donc aussi Shape Saga, Swamp Replay
+et Kevin Got Cooked. Il lit leur état public (etat/etat.json), prend les vidéos programmées que Buffer n'a pas mises sur YouTube
+(« abandon.youtube ») et les envoie jusqu'à 36 h avant, en privé avec une heure de publication : YouTube les publie à l'heure pile.
+Liste des chaînes : config.yaml > publication.youtube_chaines. Une autorisation Google par chaîne, demandée sur Telegram,
+gardée dans le réceptionniste (KV privée). Une vidéo n'est jamais envoyée deux fois.
+"""
+from __future__ import annotations
+
+import logging
+import re
+from datetime import datetime, timedelta, timezone
+
+import yaml
+
+from . import planning
+from .etat import PROGRAMME, PUBLIE
+from .reseau import requete
+from .telegram_bot import echapper
+from .youtube import REDEMANDER, MiniaturesYouTube
+
+log = logging.getLogger(__name__)
+API = "https://www.googleapis.com"
+AVANCE = timedelta(hours=36)
+RETARD_MAX = timedelta(hours=12)     # créneau passé depuis plus longtemps : on laisse tomber
+ESSAIS_MAX = 3                       # ouvertures d'envoi refusées (aucune vidéo créée) avant d'abandonner
+ENVOIS_PAR_PASSAGE = 4
+
+
+def _nu(t: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (t or "").casefold())
+
+
+class ChaineYouTube(MiniaturesYouTube):
+    """Une chaîne. « cle » vide = Crossover Arena, avec l'autorisation déjà donnée pour les miniatures."""
+
+    def __init__(self, orch, reglages: dict):
+        super().__init__(orch)
+        self.cle, self.nom, self.depot = reglages.get("cle") or "", reglages["nom"], reglages.get("depot") or ""
+        self.memo = orch.etat.donnees.setdefault("chaines_youtube", {}).setdefault(self.cle or "crossover", {})
+        self.videos = self.memo.setdefault("videos", {})
+
+    # ------------------------------------------------------------------ autorisation (une par chaîne)
+    def etat_oauth(self) -> str:
+        return super().etat_oauth() + (f".{self.cle}" if self.cle else "")
+
+    def coffre(self, relais: str) -> dict:
+        return requete(self.session, "GET", relais + "/youtube/jeton" + (f"?c={self.cle}" if self.cle else ""),
+                       headers=self.cle_relais(), etiquette="Réceptionniste YouTube").json()
+
+    def ranger(self, relais: str, chemin: str, corps: dict | None = None) -> None:
+        super().ranger(relais, chemin + (f"?c={self.cle}" if self.cle else ""), corps)
+
+    def bonne_chaine(self, jeton: str) -> tuple[bool, str]:
+        r = requete(self.session, "GET", f"{API}/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                    headers={"Authorization": f"Bearer {jeton}"}, etiquette="YouTube chaîne").json()
+        s = (r.get("items") or [{}])[0].get("snippet") or {}
+        return _nu(self.nom) in (_nu(s.get("title")), _nu(s.get("customUrl"))), s.get("title") or "aucune"
+
+    def acces_chaine(self, relais: str) -> str | None:
+        """Jeton d'accès, ou None s'il faut (re)demander l'autorisation."""
+        c = self.coffre(relais)
+        refresh = c.get("refresh")
+        if c.get("code") and self.cle:                                   # nouvel accord donné : il l'emporte
+            self._secrets.append(c["code"])
+            try:
+                refresh = self.echanger(relais, c["code"])
+            finally:
+                self.ranger(relais, "/youtube/code-lu")                 # un code ne sert qu'une fois
+            jeton = self.acces(refresh)
+            ok, vue = self.bonne_chaine(jeton) if jeton else (False, "aucune")
+            if not ok:                                                   # jamais une vidéo sur la chaîne d'un autre projet
+                self.memo["demande_le"] = None
+                self.o.bot.envoyer_message(f"❌ Tu as choisi la chaîne « {echapper(vue)} », il fallait <b>{echapper(self.nom)}</b>. "
+                                           "Le bouton revient juste après.")
+                return None
+            self.ranger(relais, "/youtube/jeton", {"refresh": refresh})
+            self.memo.update(autorise_le=self.o.maintenant().isoformat(), demande_le=None)
+            self.o.bot.envoyer_message(f"✅ <b>{echapper(self.nom)}</b> : YouTube autorisé, 2 vidéos par jour.")
+            return jeton
+        if not refresh:
+            return None
+        self._secrets.append(refresh)
+        jeton = self.acces(refresh)
+        if jeton is None and self.cle:                                   # autorisation retirée côté Google
+            self.ranger(relais, "/youtube/oubli")
+            self.memo.update(autorise_le=None, demande_le=None)
+        return jeton
+
+    # ------------------------------------------------------------------ vidéos
+    def lire(self, fichier: str) -> str:
+        return requete(self.session, "GET", f"https://raw.githubusercontent.com/{self.depot}/main/{fichier}",
+                       etiquette=f"{self.nom} {fichier}").content.decode("utf-8")
+
+    def a_envoyer(self) -> list[tuple[str, dict]]:
+        import json
+        t = self.o.maintenant()
+        episodes = json.loads(self.lire("etat/etat.json"))["episodes"] if self.depot else self.o.etat.episodes
+        return [(cle, f) for cle, f in sorted(episodes.items(), key=lambda x: x[1].get("creneau") or "")
+                if f.get("statut") in (PROGRAMME, PUBLIE) and not f.get("test") and not f.get("youtube_direct")
+                and not (self.videos.get(cle) or {}).get("statut")
+                and (f.get("abandon") or {}).get("youtube") and "youtube" not in (f.get("programme") or {})
+                and f.get("creneau") and f.get("video_url") and f.get("meta") and not f.get("nettoye")
+                and t - RETARD_MAX <= datetime.fromisoformat(f["creneau"]) <= t + AVANCE]
+
+    def ouvrir(self, jeton: str, f: dict, pub: dict) -> tuple[str, bytes, bool]:
+        """Prépare l'envoi (aucune vidéo n'est encore créée). Renvoie (adresse d'envoi, vidéo, programmée ?)."""
+        m = f["meta"]
+        video = requete(self.session, "GET", f["video_url"], timeout=300, etiquette="Vidéo hébergée").content
+        creneau = datetime.fromisoformat(f["creneau"]).astimezone(timezone.utc)
+        plus_tard = creneau > self.o.maintenant() + timedelta(minutes=15)
+        statut = {"privacyStatus": "private" if plus_tard else "public", "selfDeclaredMadeForKids": False,
+                  "containsSyntheticMedia": bool(pub.get("contenu_ia"))}
+        if plus_tard:
+            statut["publishAt"] = creneau.strftime("%Y-%m-%dT%H:%M:%SZ")
+        texte = f"{m.get('youtube_description') or m.get('legende', '')}\n\n{' '.join(m.get('hashtags') or [])}".strip()
+        corps = {"snippet": {"title": m["titre"][:100], "description": texte,
+                             "categoryId": str((pub.get("buffer") or {}).get("youtube_categorie", "24"))}, "status": statut}
+        r = requete(self.session, "POST", f"{API}/upload/youtube/v3/videos",
+                    params={"uploadType": "resumable", "part": "snippet,status"}, json=corps,
+                    headers={"Authorization": f"Bearer {jeton}", "X-Upload-Content-Type": "video/mp4",
+                             "X-Upload-Content-Length": str(len(video))}, etiquette="YouTube ouverture d'envoi")
+        return r.headers["Location"], video, plus_tard
+
+    def envoyer_une(self, jeton: str, cle: str, f: dict, pub: dict) -> None:
+        def detail(exc):
+            return self.masquer(f"{exc} {getattr(exc, 'corps', '')}")[:400]
+        v, nom = self.videos.setdefault(cle, {}), f"{self.nom} {cle}"
+        try:
+            adresse, video, plus_tard = self.ouvrir(jeton, f, pub)
+        except Exception as exc:  # noqa: BLE001
+            v["essais"] = v.get("essais", 0) + 1
+            if v["essais"] >= ESSAIS_MAX:
+                v["statut"] = "échec : " + detail(exc)
+            log.error("Ouverture %s : %s", nom, detail(exc))
+            self.o.alerter(f"yt-ouv-{self.cle}-{cle}", f"{nom} : YouTube refuse l'envoi. {detail(exc)}")
+            return
+        v["statut"] = "en cours"
+        self.o.etat.sauvegarder()
+        try:
+            r = requete(self.session, "PUT", adresse, data=video, timeout=600, tentatives=1, etiquette="YouTube envoi",
+                        headers={"Authorization": f"Bearer {jeton}", "Content-Type": "video/mp4"}).json()
+        except Exception as exc:  # noqa: BLE001  (la vidéo est peut-être arrivée : jamais de nouvel essai seul)
+            v["statut"] = "échec : " + detail(exc)
+            log.error("Envoi %s : %s", nom, detail(exc))
+            self.o.alerter(f"yt-env-{self.cle}-{cle}", f"{nom} : envoi à YouTube interrompu, à vérifier dans YouTube Studio. {detail(exc)}")
+            return
+        st = r.get("status") or {}
+        v.update(id=r["id"], statut=f"{st.get('privacyStatus')} / {st.get('publishAt') or st.get('uploadStatus')}")
+        self.o.etat.sauvegarder()
+        log.info("Envoi direct %s : %s %s", nom, r["id"], v["statut"])
+        if plus_tard and not st.get("publishAt"):
+            self.o.alerter(f"yt-prog-{self.cle}-{cle}", f"{nom} : YouTube n'a pas gardé l'heure de publication, la vidéo reste privée.")
+        if not self.depot:                                               # Crossover : miniature néon
+            try:
+                image = self.couverture(cle)
+                if image:
+                    self.poser(jeton, r["id"], image)
+            except Exception as exc:  # noqa: BLE001
+                log.warning("Miniature %s : %s", nom, detail(exc))
+        quand = "publication " + planning.en_clair(datetime.fromisoformat(f["creneau"]), self.o.conf["cadence"]) if plus_tard else "en ligne"
+        self.o.bot.envoyer_message(f"▶️ <b>{echapper(nom)}</b> envoyé à YouTube, {echapper(quand)}\nhttps://youtube.com/shorts/{r['id']}")
+
+    def servir(self, relais: str, place: int) -> tuple[int, bool]:
+        """Renvoie (vidéos envoyées, autorisation manquante ?)."""
+        liste = self.a_envoyer()
+        if not liste and (self.memo.get("autorise_le") or not self.cle):
+            return 0, False
+        jeton = self.acces_chaine(relais)
+        if not jeton:
+            return 0, bool(self.cle)                                     # Crossover est redemandé par les miniatures
+        pub = (yaml.safe_load(self.lire("config.yaml"))["publication"] if self.depot else self.o.conf["publication"]) if liste else {}
+        for cle, f in liste[:place]:
+            self.envoyer_une(jeton, cle, f, pub)
+        return len(liste[:place]), False
+
+
+def cycle(orch) -> None:
+    chaines = [ChaineYouTube(orch, r) for r in orch.conf["publication"].get("youtube_chaines") or []]
+    if not chaines or not (chaines[0].client_id and chaines[0].client_secret):
+        return
+    relais, place, manquantes = chaines[0].relais(), ENVOIS_PAR_PASSAGE, []
+    if not relais:
+        return
+    for c in chaines:
+        try:                                                             # une chaîne en panne ne bloque pas les autres
+            n, manque = c.servir(relais, place)
+            place -= n
+            if manque:
+                manquantes.append(c)
+        except Exception as exc:  # noqa: BLE001
+            texte = c.masquer(f"{exc} {getattr(exc, 'corps', '')}")[:300]
+            log.error("YouTube %s : %s", c.nom, texte)
+            orch.alerter(f"yt-chaine-{c.cle}", f"YouTube {c.nom} : {texte}")
+        orch.etat.sauvegarder()
+    t = orch.maintenant()
+    dues = [c for c in manquantes if not c.memo.get("demande_le") or t - datetime.fromisoformat(c.memo["demande_le"]) >= REDEMANDER]
+    if not dues:
+        return
+    orch.bot.appel("sendMessage", json_corps={
+        "chat_id": orch.bot.chat_id, "parse_mode": "HTML", "disable_web_page_preview": True,
+        "text": ("🔐 <b>2 vidéos YouTube par jour</b>\nTouche chaque bouton une fois et choisis la chaîne écrite dessus, puis <b>Autoriser</b>.\n"
+                 "Si Google affiche « appli non validée » : <i>Paramètres avancés</i> → <i>Accéder</i> (normal, c'est ton robot à toi)."),
+        "reply_markup": {"inline_keyboard": [[{"text": f"🔐 {c.nom}", "url": c.lien_autorisation(relais)}] for c in dues]}})
+    for c in dues:
+        c.memo["demande_le"] = t.isoformat()
