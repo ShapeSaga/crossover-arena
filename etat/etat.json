@@ -84,7 +84,8 @@
    }
   },
   "kevin": {
-   "demande_le": "2026-12-26T20:21:13.150953+00:00",
+   "autorise_le": "2026-12-26T20:32:56.795979+00:00",
+   "demande_le": null,
    "videos": {
     "EP006": {
      "id": "wVcs9kOld_4",
@@ -93,21 +94,32 @@
    }
   },
   "shape": {
-   "demande_le": "2026-12-26T20:21:13.150953+00:00",
+   "autorise_le": "2026-12-26T20:32:45.132099+00:00",
+   "demande_le": null,
    "videos": {
     "EP151": {
-     "id": "eniJuhu0L40",
+     "id": "60wu7HIT4s8",
      "statut": "public / uploaded"
     },
     "EP169": {
-     "id": "968shVpK8g8",
+     "id": "YY4YL-Tl8lo",
      "statut": "private / 2026-12-27T19:00:00Z"
     }
    }
   },
   "swamp": {
-   "demande_le": "2026-12-26T20:19:48.554277+00:00",
-   "videos": {}
+   "autorise_le": "2026-12-26T20:32:51.449427+00:00",
+   "demande_le": null,
+   "videos": {
+    "EP148": {
+     "id": "OPpmns6eR_4",
+     "statut": "public / uploaded"
+    },
+    "EP149": {
+     "id": "G8AQd7cSrPA",
+     "statut": "private / 2026-12-27T20:00:00Z"
+    }
+   }
   }
  },
  "correctif_instagram": 1,
