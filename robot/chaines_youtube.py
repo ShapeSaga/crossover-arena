@@ -199,6 +199,9 @@ def cycle(orch) -> None:
             log.error("YouTube %s : %s", c.nom, texte)
             orch.alerter(f"yt-chaine-{c.cle}", f"YouTube {c.nom} : {texte}")
         orch.etat.sauvegarder()
+    if manquantes:                                                       # identifiant (public) de l'appli Google, pour refaire les liens depuis le PC
+        requete(chaines[0].session, "POST", relais + "/youtube/jeton?c=client", json={"refresh": chaines[0].client_id},
+                headers=chaines[0].cle_relais(), etiquette="Réceptionniste YouTube")
     t = orch.maintenant()
     dues = [c for c in manquantes if not c.memo.get("demande_le") or t - datetime.fromisoformat(c.memo["demande_le"]) >= REDEMANDER]
     if not dues:
