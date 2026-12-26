@@ -60,7 +60,7 @@ class Faux:
             return Rep({"episodes": self.depots[depot]})
         if url.endswith("youtube/v3/channels"):
             qui = kw["headers"]["Authorization"].split("-")[1]
-            return Rep({"items": [{"snippet": {"title": self.titre.get(qui, {"shape": "Shape Saga", "swamp": "SwampReplay", "kevin": "kevingotcooked"}[qui])}}]})
+            return Rep({"items": [{"snippet": {"title": self.titre.get(qui, {"shape": "Shape Saga", "swamp": "SwampReplay", "kevin": "kevingotcooked", "cross": "Crossover Arena"}[qui])}}]})
         if "releases/download" in url:
             return Rep({}, contenu=b"mp4")
         if "thumbnails/set" in url:
@@ -125,6 +125,7 @@ def test_crossover_utilise_l_autorisation_deja_donnee(monde):
 def test_refus_trois_essais_coupure_jamais_renvoyee(monde):
     o, s, _ = monde
     s.kv["refreshshape"], s.refus = "RTsecret-shape", True
+    o.etat.donnees["chaines_youtube"] = {"shape": {"autorise_le": T0.isoformat()}}
     for _i in range(5):
         chaines_youtube.cycle(o)
     v = o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP001"]
@@ -137,5 +138,26 @@ def test_refus_trois_essais_coupure_jamais_renvoyee(monde):
 def test_un_depot_en_panne_ne_bloque_pas_les_autres(monde):
     o, s, _ = monde
     s.kv.update(refreshswamp="RTsecret-swamp"); del s.depots["shape-saga"]
+    o.etat.donnees["chaines_youtube"] = {"swamp": {"autorise_le": T0.isoformat()}}
     chaines_youtube.cycle(o)
     assert s.envois == ["swamp"]
+
+
+@pytest.mark.parametrize("deja", [False, True])
+def test_jeton_d_une_autre_chaine_jamais_utilise(monde, deja):
+    """26/12 : l'ancien réceptionniste ignorait « ?c= » et rendait le jeton de Crossover pour toutes les chaînes."""
+    o, s, _ = monde
+    for c in ("shape", "swamp", "kevin"):
+        s.kv["refresh" + c] = "RTsecret-cross"
+        if deja:
+            o.etat.donnees.setdefault("chaines_youtube", {})[c] = {"autorise_le": T0.isoformat()}
+    chaines_youtube.cycle(o)
+    assert not s.envois
+
+
+def test_video_partie_sur_la_mauvaise_chaine_renvoyee_une_fois(monde):
+    o, s, _ = monde
+    s.kv["refreshshape"] = "RTsecret-shape"
+    o.etat.donnees["chaines_youtube"] = {"shape": {"autorise_le": T0.isoformat(), "videos": {"EP001": {"id": "968shVpK8g8", "statut": "private"}}}}
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["shape"]

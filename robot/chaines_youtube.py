@@ -26,6 +26,7 @@ AVANCE = timedelta(hours=36)
 RETARD_MAX = timedelta(hours=12)     # créneau passé depuis plus longtemps : on laisse tomber
 ESSAIS_MAX = 3                       # ouvertures d'envoi refusées (aucune vidéo créée) avant d'abandonner
 ENVOIS_PAR_PASSAGE = 4
+MAUVAISE_CHAINE = ("eniJuhu0L40", "968shVpK8g8", "wVcs9kOld_4")   # 26/12 : envoyées par erreur sur Crossover, à renvoyer sur leur chaîne
 
 
 def _nu(t: str) -> str:
@@ -79,7 +80,7 @@ class ChaineYouTube(MiniaturesYouTube):
             self.memo.update(autorise_le=self.o.maintenant().isoformat(), demande_le=None)
             self.o.bot.envoyer_message(f"✅ <b>{echapper(self.nom)}</b> : YouTube autorisé, 2 vidéos par jour.")
             return jeton
-        if not refresh:
+        if not refresh or (self.cle and not self.memo.get("autorise_le")):   # jamais autorisée ici : ce jeton n'est pas le sien
             return None
         self._secrets.append(refresh)
         jeton = self.acces(refresh)
@@ -99,7 +100,7 @@ class ChaineYouTube(MiniaturesYouTube):
         episodes = json.loads(self.lire("etat/etat.json"))["episodes"] if self.depot else self.o.etat.episodes
         return [(cle, f) for cle, f in sorted(episodes.items(), key=lambda x: x[1].get("creneau") or "")
                 if f.get("statut") in (PROGRAMME, PUBLIE) and not f.get("test") and not f.get("youtube_direct")
-                and not (self.videos.get(cle) or {}).get("statut")
+                and not ((self.videos.get(cle) or {}).get("statut") and self.videos[cle].get("id") not in MAUVAISE_CHAINE)
                 and (f.get("abandon") or {}).get("youtube") and "youtube" not in (f.get("programme") or {})
                 and f.get("creneau") and f.get("video_url") and f.get("meta") and not f.get("nettoye")
                 and t - RETARD_MAX <= datetime.fromisoformat(f["creneau"]) <= t + AVANCE]
@@ -170,6 +171,10 @@ class ChaineYouTube(MiniaturesYouTube):
         jeton = self.acces_chaine(relais)
         if not jeton:
             return 0, bool(self.cle)                                     # Crossover est redemandé par les miniatures
+        if liste:                                                        # contrôle AVANT CHAQUE envoi (26/12 : 3 vidéos parties sur Crossover)
+            ok, vue = self.bonne_chaine(jeton)
+            if not ok:
+                raise RuntimeError(f"l'autorisation donne la chaîne « {vue} » au lieu de « {self.nom} » : rien n'est envoyé")
         pub = (yaml.safe_load(self.lire("config.yaml"))["publication"] if self.depot else self.o.conf["publication"]) if liste else {}
         for cle, f in liste[:place]:
             self.envoyer_une(jeton, cle, f, pub)
