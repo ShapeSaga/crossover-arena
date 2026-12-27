@@ -147,7 +147,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 1,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5100,6 +5100,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP177.mp4"
   },
   "EP178": {
+   "creneau": "2026-12-30T01:00:00+00:00",
    "creneau_prevu": "2026-12-30T01:00:00+00:00",
    "envoye_le": "2026-12-27T20:45:46.610697+00:00",
    "message_id": 981,
@@ -5112,16 +5113,36 @@
     "titre": "Charizard vs 29 Pokémon… no type advantage, all skill 🔵🔴 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo real type advantage here, so it's pure power and timing.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #charizard #gamergram #gamingislife #pokemontrainer #gamingchannel #pokemonfan"
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b317b47099bea9d0332df0d",
+     "message": "programmé pour 2026-12-30T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b317b45becfa98201a0b95e",
+     "message": "programmé pour 2026-12-30T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b317b467b4f623d929a9932",
+     "message": "programmé pour 2026-12-30T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story": {
+    "id": "6b317b4a099bea9d0332df10",
+    "message": "programmé pour 2026-12-30T02:00:00.000Z"
+   },
    "test": false,
    "titre": "Charizard vs 29 Pokémon… no type advantage, all skill 🔵🔴 #shorts",
+   "valide_le": "2026-12-27T20:55:32.211501+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP178.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274131
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
