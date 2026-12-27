@@ -28,7 +28,7 @@
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
-  "stock-bas": "2026-12-26T11:35:36.530017+00:00",
+  "stock-bas": "2026-12-27T13:25:48.639167+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
   "story-EP031": "2026-11-25T20:05:38.979039+00:00",
@@ -147,7 +147,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 13,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4806,7 +4806,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Aurorus vs Ninetales… one hit could end it 🪨🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP157.mp4"
@@ -4826,7 +4826,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Typhlosion vs Ursaluna… don't trust the type chart 🔥⛏️ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP158.mp4"
@@ -4846,7 +4846,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Overqwil vs Flareon… a real coin flip 🌑🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP161.mp4"
@@ -4865,7 +4865,7 @@
     "youtube_description": "Two Pokémon walk into Haunted Colosseum. Only one Pokémon walks out.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gamergram #videogames #gamingislife #pokemontrainer #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Arceus vs Rayquaza… no type advantage, all skill ⭐🐉 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP164.mp4"
@@ -4884,7 +4884,7 @@
     "youtube_description": "Lugia vs Reshiram in Neon Stadium. I did not expect this one to go like that.\nNo real type advantage here, so it's pure power and timing.\n\nHot take: Lugia is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #gamingislife #videogames #gaming #pokemontrainer #gamingchannel"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Lugia vs Reshiram… pure power, no excuses 🔮🐉 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP165.mp4"
@@ -4903,7 +4903,7 @@
     "youtube_description": "Zoroark vs Lumineon in Stade d'Acier. I did not expect this one to go like that.\nNo real type advantage here, so it's pure power and timing.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gamingislife #gaming #pokemontrainer #videogames #pokemonfan"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Zoroark vs Lumineon… a real coin flip 🌑💧 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP166.mp4"
@@ -4922,7 +4922,7 @@
     "youtube_description": "This battle in Giant Dojo had me on the edge of my seat.\nOn paper, Yveltal has the edge: dark beats psychic. But on paper never won a battle.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #mewtwo #pokemonfan #gamingislife #gaming #gamergram #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Yveltal vs Mewtwo… is the favorite really safe? 🌑🔮 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP167.mp4"
@@ -4941,7 +4941,7 @@
     "youtube_description": "Machamp vs Typhlosion in Central Stadium. I did not expect this one to go like that.\nNeither side has the type edge, which makes this one a real coin flip.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #pokemonfan #videogames #gamingchannel #gamergram #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Machamp vs Typhlosion… no type advantage, all skill 🥊🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP168.mp4"
@@ -4960,7 +4960,7 @@
     "youtube_description": "Two Pokémon walk into Dragon Sanctuary. Only one Pokémon walks out.\nRegigigas vs Xerneas with no type advantage either way. Honestly, anything can happen.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #videogames #gamingislife #gamergram #pokemontrainer #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Regigigas vs Xerneas… pure power, no excuses ⭐✨ #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP169.mp4"
@@ -4979,7 +4979,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nWater against fire should be easy for Feraligatr… unless Charizard has other plans.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #charizard #videogames #gamingchannel #gaming #pokemonfan #gamergram"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Feraligatr vs Charizard… don't trust the type chart 💧🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP170.mp4"
@@ -4998,7 +4998,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #gamergram #gamingislife #pokemontrainer #gaming #videogames"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Gengar vs Delphox… this one went down to the wire 👻🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP171.mp4"
@@ -5017,7 +5017,7 @@
     "youtube_description": "Zeraora vs Heatran in Haunted Colosseum. I did not expect this one to go like that.\nNo real type advantage here, so it's pure power and timing.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #pokemontrainer #gamingislife #videogames #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Zeraora vs Heatran… a real coin flip ⚡🔥 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP172.mp4"
@@ -5036,7 +5036,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo real type advantage here, so it's pure power and timing.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #gamingislife #gamergram #pokemontrainer #videogames #pokemonfan"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "30 Pokémon vs Giant Deoxys… a real coin flip 🔵🔴 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP174.mp4"
@@ -5044,7 +5044,21 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274117,
+  976274118,
+  976274119,
+  976274120,
+  976274121,
+  976274122,
+  976274123,
+  976274124,
+  976274125,
+  976274126,
+  976274127,
+  976274128,
+  976274129
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
