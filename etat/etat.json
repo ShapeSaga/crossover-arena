@@ -25,6 +25,7 @@
   "pub-EP130-youtube": "2026-12-24T00:45:47.479710+00:00",
   "pub-EP134-youtube": "2026-12-24T00:45:52.369632+00:00",
   "pub-EP138-youtube": "2026-12-25T20:00:25.902505+00:00",
+  "pub-EP179-youtube": "2026-12-27T23:55:44.354500+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
@@ -147,7 +148,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 1,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5141,6 +5142,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP178.mp4"
   },
   "EP179": {
+   "creneau": "2026-12-30T20:00:00+00:00",
    "creneau_prevu": "2026-12-30T20:00:00+00:00",
    "envoye_le": "2026-12-27T23:15:40.873019+00:00",
    "message_id": 988,
@@ -5153,10 +5155,27 @@
     "titre": "Gengar & Nidoking vs Flygon & Vikavolt… one hit could end it 👻⛏️ #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamergram #pokemonfan #gamingchannel #gaming #pokemontrainer"
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b31a581ff2c8162da9bf685",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b31a57fcd21efd262cc9b92",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
+   "story": {
+    "id": "6b31a5837b4f623d92ab3a93",
+    "message": "programmé pour 2026-12-30T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Gengar & Nidoking vs Flygon & Vikavolt… one hit could end it 👻⛏️ #shorts",
+   "valide_le": "2026-12-27T23:55:41.185886+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP179.mp4"
   },
   "EP180": {
@@ -5200,7 +5219,9 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274132
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
