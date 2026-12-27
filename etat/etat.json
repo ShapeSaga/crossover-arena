@@ -147,7 +147,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 13,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5040,25 +5040,49 @@
    "test": false,
    "titre": "30 Pokémon vs Giant Deoxys… a real coin flip 🔵🔴 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP174.mp4"
+  },
+  "EP175": {
+   "creneau_prevu": "2026-12-27T20:00:00+00:00",
+   "envoye_le": "2026-12-27T13:35:40.149626+00:00",
+   "message_id": 969,
+   "meta": {
+    "hashtags": [],
+    "id": "EP175",
+    "legende": "Two Pokémon walk into Central Stadium. Only one Pokémon walks out.\n\nNo real type advantage here, so it's pure power and timing.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battles every day at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #gaming #gamingislife #gamergram",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Gardevoir vs 29 Pokémon… a real coin flip 🔵🔴 #shorts",
+    "youtube_description": "Two Pokémon walk into Central Stadium. Only one Pokémon walks out.\nNo real type advantage here, so it's pure power and timing.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #gamingislife #gamergram #pokemontrainer #pokemonfan #videogames"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Gardevoir vs 29 Pokémon… a real coin flip 🔵🔴 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP175.mp4"
+  },
+  "EP176": {
+   "creneau_prevu": "2026-12-28T20:00:00+00:00",
+   "envoye_le": "2026-12-27T13:35:43.337726+00:00",
+   "message_id": 972,
+   "meta": {
+    "hashtags": [],
+    "id": "EP176",
+    "legende": "30 Pokémon vs Giant Zacian in Neon Stadium. I did not expect this one to go like that.\n\nNeither side has the type edge, which makes this one a real coin flip.\n\nHot take: Giant Zacian is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. Follow so you don't miss the next one.\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #gamergram #pokemonfan #pokemontrainer",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "30 Pokémon vs Giant Zacian… no type advantage, all skill 🔵🔴 #shorts",
+    "youtube_description": "30 Pokémon vs Giant Zacian in Neon Stadium. I did not expect this one to go like that.\nNeither side has the type edge, which makes this one a real coin flip.\n\nHot take: Giant Zacian is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemonfan #pokemontrainer #gaming #gamingchannel #gamingislife"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "30 Pokémon vs Giant Zacian… no type advantage, all skill 🔵🔴 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP176.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274117,
-  976274118,
-  976274119,
-  976274120,
-  976274121,
-  976274122,
-  976274123,
-  976274124,
-  976274125,
-  976274126,
-  976274127,
-  976274128,
-  976274129
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
