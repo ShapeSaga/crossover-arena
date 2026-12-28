@@ -10,6 +10,7 @@
   "abandon-EP130-youtube": "2026-12-24T00:55:37.996739+00:00",
   "abandon-EP134-youtube": "2026-12-24T00:55:39.031138+00:00",
   "abandon-EP138-youtube": "2026-12-25T20:15:38.821481+00:00",
+  "abandon-EP179-youtube": "2026-12-28T00:15:43.004823+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-18T20:03:22.729873+00:00",
@@ -102,6 +103,14 @@
     "EP023": {
      "id": "10idSVDAGc4",
      "statut": "private / 2026-12-28T00:00:00Z"
+    },
+    "EP024": {
+     "id": "StOzVDqgIvk",
+     "statut": "private / 2026-12-28T20:00:00Z"
+    },
+    "EP025": {
+     "id": "4oWQ7kU8E98",
+     "statut": "private / 2026-12-29T00:00:00Z"
     }
    }
   },
@@ -148,7 +157,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 2,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5142,6 +5151,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP178.mp4"
   },
   "EP179": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-30T20:00:00+00:00",
    "creneau_prevu": "2026-12-30T20:00:00+00:00",
    "envoye_le": "2026-12-27T23:15:40.873019+00:00",
@@ -5166,9 +5178,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story": {
     "id": "6b31a5837b4f623d92ab3a93",
     "message": "programmé pour 2026-12-30T21:00:00.000Z"
@@ -5211,7 +5223,7 @@
     "youtube_description": "This battle in Haunted Colosseum had me on the edge of my seat.\nCeruledge & Boltund and Houndoom & Beheeyem can both punch through each other's defenses. One good hit could decide everything.\n\nWhat's your favorite Pokémon of all time? The most liked answer gets its own battle 👀\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamingislife #pokemonfan #gamingchannel #videogames #gamergram"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Ceruledge & Boltund vs Houndoom & Beheeyem… nobody's safe in this one 🔥🌑 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP181.mp4"
@@ -5230,15 +5242,38 @@
     "youtube_description": "Two Pokémon walk into Psychic Stadium. Only one Pokémon walks out.\nEveryone's going to say Machamp & Venusaur & Pawmot because of the type matchup. I'm not so sure about that.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamingislife #gaming #gamergram #gamingchannel"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Meowscarada & Dusknoir & Empoleon vs Machamp & Venusaur & Pawmot 🌿🥊 #shorts",
+   "valide_le": "2026-12-28T00:15:36.734840+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP182.mp4"
+  },
+  "EP183": {
+   "creneau_prevu": "2026-12-31T20:00:00+00:00",
+   "envoye_le": "2026-12-28T00:15:39.511263+00:00",
+   "message_id": 1005,
+   "meta": {
+    "hashtags": [],
+    "id": "EP183",
+    "legende": "Two Pokémon walk into Dragon Sanctuary. Only one Pokémon walks out.\n\nNo real type advantage here, so it's pure power and timing.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battles every day at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #pokemonfan #gamingislife #gaming",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Garchomp vs 29 Pokémon… pure power, no excuses 🔵🔴 #shorts",
+    "youtube_description": "Two Pokémon walk into Dragon Sanctuary. Only one Pokémon walks out.\nNo real type advantage here, so it's pure power and timing.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingislife #gaming #videogames #gamingchannel #pokemontrainer"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Garchomp vs 29 Pokémon… pure power, no excuses 🔵🔴 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP183.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274133,
+  976274134
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
