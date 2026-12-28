@@ -148,7 +148,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 1,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5166,7 +5166,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story": {
@@ -5215,13 +5215,30 @@
    "test": false,
    "titre": "Ceruledge & Boltund vs Houndoom & Beheeyem… nobody's safe in this one 🔥🌑 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP181.mp4"
+  },
+  "EP182": {
+   "creneau_prevu": "2027-01-01T01:00:00+00:00",
+   "envoye_le": "2026-12-28T00:05:38.257585+00:00",
+   "message_id": 1001,
+   "meta": {
+    "hashtags": [],
+    "id": "EP182",
+    "legende": "Two Pokémon walk into Psychic Stadium. Only one Pokémon walks out.\n\nEveryone's going to say Machamp & Venusaur & Pawmot because of the type matchup. I'm not so sure about that.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. Follow so you don't miss the next one.\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamingislife",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Meowscarada & Dusknoir & Empoleon vs Machamp & Venusaur & Pawmot 🌿🥊 #shorts",
+    "youtube_description": "Two Pokémon walk into Psychic Stadium. Only one Pokémon walks out.\nEveryone's going to say Machamp & Venusaur & Pawmot because of the type matchup. I'm not so sure about that.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamingislife #gaming #gamergram #gamingchannel"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Meowscarada & Dusknoir & Empoleon vs Machamp & Venusaur & Pawmot 🌿🥊 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP182.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274132
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
