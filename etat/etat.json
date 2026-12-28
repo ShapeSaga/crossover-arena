@@ -117,6 +117,10 @@
     "EP026": {
      "id": "ge_CTA76qIc",
      "statut": "private / 2026-12-29T20:00:00Z"
+    },
+    "EP027": {
+     "id": "VULDlhJ5vx8",
+     "statut": "private / 2026-12-30T00:00:00Z"
     }
    }
   },
@@ -171,7 +175,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 8,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5087,6 +5091,7 @@
     "youtube_description": "Two Pokémon walk into Central Stadium. Only one Pokémon walks out.\nNo real type advantage here, so it's pure power and timing.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #gamingislife #gamergram #pokemontrainer #pokemonfan #videogames"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Gardevoir vs 29 Pokémon… a real coin flip 🔵🔴 #shorts",
@@ -5106,6 +5111,7 @@
     "youtube_description": "30 Pokémon vs Giant Zacian in Neon Stadium. I did not expect this one to go like that.\nNeither side has the type edge, which makes this one a real coin flip.\n\nHot take: Giant Zacian is overrated. Change my mind 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemonfan #pokemontrainer #gaming #gamingchannel #gamingislife"
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "30 Pokémon vs Giant Zacian… no type advantage, all skill 🔵🔴 #shorts",
@@ -5311,7 +5317,7 @@
     }
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Garchomp vs 29 Pokémon… pure power, no excuses 🔵🔴 #shorts",
    "valide_le": "2026-12-28T09:46:17.622688+00:00",
@@ -5460,16 +5466,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274135,
-  976274136,
-  976274137,
-  976274138,
-  976274139,
-  976274140,
-  976274141,
-  976274142
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
