@@ -72,6 +72,7 @@
   "story-EP089": "2026-12-16T20:05:54.711940+00:00",
   "story-EP090": "2026-12-18T01:05:39.409298+00:00",
   "story-EP091": "2026-12-18T20:15:49.295868+00:00",
+  "story-EP182": "2026-12-28T01:05:36.438763+00:00",
   "yt-EP053": "2026-12-22T15:49:45.806829+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
   "yt-chaine-kevin": "2026-12-27T13:05:34.094608+00:00",
@@ -3081,6 +3082,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nPsychic against psychic should be easy for Mesprit & Lugia… unless Mew & Fezandipiti has other plans.\n\nWhich arena should the next battle be in? Volcano, ocean, space, something crazier? 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #gamingislife #gamingchannel #gaming #pokemontrainer #videogames"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b1f40e25764005428af71d6",
@@ -5229,6 +5231,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP181.mp4"
   },
   "EP182": {
+   "creneau": "2027-01-01T01:00:00+00:00",
    "creneau_prevu": "2027-01-01T01:00:00+00:00",
    "envoye_le": "2026-12-28T00:05:38.257585+00:00",
    "message_id": 1001,
@@ -5241,8 +5244,22 @@
     "titre": "Meowscarada & Dusknoir & Empoleon vs Machamp & Venusaur & Pawmot 🌿🥊 #shorts",
     "youtube_description": "Two Pokémon walk into Psychic Stadium. Only one Pokémon walks out.\nEveryone's going to say Machamp & Venusaur & Pawmot because of the type matchup. I'm not so sure about that.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamingislife #gaming #gamergram #gamingchannel"
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b31b5deda623337d2614a82",
+     "message": "programmé pour 2027-01-01T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b31b5dc31208f43e1c7cd7f",
+     "message": "programmé pour 2027-01-01T01:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b31b5dd7b4f623d92b1ecbe",
+     "message": "programmé pour 2027-01-01T01:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Meowscarada & Dusknoir & Empoleon vs Machamp & Venusaur & Pawmot 🌿🥊 #shorts",
    "valide_le": "2026-12-28T00:15:36.734840+00:00",
