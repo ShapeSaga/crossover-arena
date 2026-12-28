@@ -13,7 +13,7 @@
   "abandon-EP179-youtube": "2026-12-28T00:15:43.004823+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
-  "file-instagram": "2026-12-18T20:03:22.729873+00:00",
+  "file-instagram": "2026-12-28T20:05:42.106719+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
@@ -27,6 +27,7 @@
   "pub-EP134-youtube": "2026-12-24T00:45:52.369632+00:00",
   "pub-EP138-youtube": "2026-12-25T20:00:25.902505+00:00",
   "pub-EP179-youtube": "2026-12-27T23:55:44.354500+00:00",
+  "pub-EP184-youtube": "2026-12-28T20:05:41.813570+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
@@ -3142,6 +3143,7 @@
     "youtube_description": "This battle in Ice Arena had me on the edge of my seat.\nNo real type advantage here, so it's pure power and timing.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #pokemonfan #gamingchannel #videogames #gamergram #gaming"
    },
    "miniature_yt": true,
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b204c16c48b29bc066f9b0c",
@@ -5098,7 +5100,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP175.mp4"
   },
   "EP176": {
-   "creneau_prevu": "2026-12-28T20:00:00+00:00",
+   "creneau_prevu": null,
    "envoye_le": "2026-12-27T13:35:43.337726+00:00",
    "message_id": 972,
    "meta": {
@@ -5325,6 +5327,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP183.mp4"
   },
   "EP184": {
+   "creneau": "2027-01-01T20:00:00+00:00",
    "creneau_prevu": "2027-01-01T20:00:00+00:00",
    "envoye_le": "2026-12-28T00:35:35.836454+00:00",
    "message_id": 1013,
@@ -5337,7 +5340,15 @@
     "titre": "30 Pokémon vs Giant Dialga… a real coin flip 🔵🔴 #shorts",
     "youtube_description": "Two Pokémon walk into Central Stadium. Only one Pokémon walks out.\n30 Pokémon vs Giant Dialga with no type advantage either way. Honestly, anything can happen.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gaming #pokemontrainer #pokemonfan #gamingislife #gamergram"
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b32c114342c77b8814e69b6",
+     "message": "programmé pour 2027-01-01T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "30 Pokémon vs Giant Dialga… a real coin flip 🔵🔴 #shorts",
