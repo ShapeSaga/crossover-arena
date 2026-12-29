@@ -14,7 +14,7 @@
   "abandon-EP184-youtube": "2026-12-28T20:23:59.326304+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
-  "file-instagram": "2026-12-28T20:05:42.106719+00:00",
+  "file-instagram": "2026-12-29T10:55:26.345620+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
@@ -91,6 +91,10 @@
     "EP134": {
      "id": "E7O4VHEnm68",
      "statut": "public / uploaded"
+    },
+    "EP179": {
+     "id": "5mY_-Ed4LZc",
+     "statut": "private / 2026-12-30T20:00:00Z"
     }
    }
   },
@@ -125,6 +129,10 @@
     "EP027": {
      "id": "VULDlhJ5vx8",
      "statut": "private / 2026-12-30T00:00:00Z"
+    },
+    "EP028": {
+     "id": "oxozHSbO0vQ",
+     "statut": "private / 2026-12-30T20:00:00Z"
     }
    }
   },
@@ -147,6 +155,10 @@
     "EP173": {
      "id": "gaDvgGxdBUU",
      "statut": "private / 2026-12-29T19:00:00Z"
+    },
+    "EP175": {
+     "id": "OZltPmSoNfs",
+     "statut": "private / 2026-12-30T19:00:00Z"
     }
    }
   },
@@ -169,6 +181,10 @@
     "EP151": {
      "id": "cenZ6uUo3B4",
      "statut": "private / 2026-12-29T20:00:00Z"
+    },
+    "EP152": {
+     "id": "ICzl7hsx8ek",
+     "statut": "private / 2026-12-30T20:00:00Z"
     }
    }
   }
@@ -179,7 +195,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 2,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4544,7 +4560,7 @@
      "message": "programmé pour 2026-12-29T01:00:00.000Z"
     }
    },
-   "relance_erreur": "Buffer a refusé le post : You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
+   "relance_erreur": "Buffer a refusé le post : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
    "statut": "publie",
    "story": {
     "id": "6b2dc1616a8dfd2bf7933c55",
@@ -5397,7 +5413,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -5519,9 +5535,10 @@
     "youtube_description": "Two Pokémon walk into Psychic Stadium. Only one Pokémon walks out.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamingchannel #pokemonfan #gamergram #videogames #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Charizard & Leavanny vs Greninja & Chandelure… this one went down to the wire 🔥💧 #shorts",
+   "valide_le": "2026-12-29T10:55:25.286601+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP191.mp4"
   },
   "EP192": {
@@ -5538,15 +5555,19 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nRayquaza & Zacian & Kyogre and Groudon & Deoxys & Koraidon can both punch through each other's defenses. One good hit could decide everything.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #pokemonfan #pokemontrainer #gamergram #videogames #gamingislife"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Rayquaza & Zacian & Kyogre vs Groudon & Deoxys & Koraidon 🐉⛏️ #shorts",
+   "valide_le": "2026-12-29T10:55:24.741243+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP192.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274143,
+  976274144
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
