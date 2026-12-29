@@ -1,6 +1,6 @@
 {
- "id": "0",
- "action": "attente",
- "ok": false,
- "erreur": "action inconnue"
+ "id": "5a73ed89b671",
+ "action": "lire",
+ "commentaires": [],
+ "ok": true
 }
