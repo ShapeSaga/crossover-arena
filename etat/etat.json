@@ -12,6 +12,7 @@
   "abandon-EP138-youtube": "2026-12-25T20:15:38.821481+00:00",
   "abandon-EP179-youtube": "2026-12-28T00:15:43.004823+00:00",
   "abandon-EP184-youtube": "2026-12-28T20:23:59.326304+00:00",
+  "abandon-EP185-youtube": "2026-12-29T18:05:39.873530+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-29T10:55:26.345620+00:00",
@@ -33,7 +34,7 @@
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
-  "relance-EP137": "2026-12-29T03:08:56.531395+00:00",
+  "relance-EP137": "2026-12-29T18:05:41.625449+00:00",
   "stock-bas": "2026-12-27T13:25:48.639167+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
@@ -133,6 +134,10 @@
     "EP028": {
      "id": "oxozHSbO0vQ",
      "statut": "private / 2026-12-30T20:00:00Z"
+    },
+    "EP029": {
+     "id": "Lm89h9oBYBg",
+     "statut": "private / 2026-12-31T00:00:00Z"
     }
    }
   },
@@ -195,7 +200,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 2,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5119,7 +5124,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Gardevoir vs 29 Pokémon… a real coin flip 🔵🔴 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP175.mp4"
@@ -5139,7 +5144,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "30 Pokémon vs Giant Zacian… no type advantage, all skill 🔵🔴 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP176.mp4"
@@ -5393,6 +5398,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP184.mp4"
   },
   "EP185": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-02T01:00:00+00:00",
    "creneau_prevu": "2027-01-02T01:00:00+00:00",
    "envoye_le": "2026-12-28T01:25:39.937954+00:00",
@@ -5413,7 +5421,7 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
    "statut": "valide",
    "test": false,
@@ -5564,10 +5572,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274143,
-  976274144
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
