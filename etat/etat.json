@@ -5431,7 +5431,7 @@
     "youtube": 3
    },
    "statut": "programme",
-   "story_refus": 1,
+   "story_refus": 2,
    "test": false,
    "titre": "Koraidon vs Diancie… this one went down to the wire 🥊🪨 #shorts",
    "valide_le": "2026-12-28T09:46:17.919001+00:00",
@@ -5458,7 +5458,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
