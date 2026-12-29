@@ -13,6 +13,7 @@
   "abandon-EP179-youtube": "2026-12-28T00:15:43.004823+00:00",
   "abandon-EP184-youtube": "2026-12-28T20:23:59.326304+00:00",
   "abandon-EP185-youtube": "2026-12-29T18:05:39.873530+00:00",
+  "abandon-EP186-youtube": "2026-12-29T20:25:43.583845+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-29T10:55:26.345620+00:00",
@@ -5431,13 +5432,17 @@
     "youtube": 3
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Koraidon vs Diancie… this one went down to the wire 🥊🪨 #shorts",
    "valide_le": "2026-12-28T09:46:17.919001+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP185.mp4"
   },
   "EP186": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-02T20:00:00+00:00",
    "creneau_prevu": "2027-01-02T20:00:00+00:00",
    "envoye_le": "2026-12-28T01:35:42.119640+00:00",
@@ -5458,7 +5463,7 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
    "statut": "valide",
    "test": false,
