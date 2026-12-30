@@ -29,8 +29,10 @@ STOCK_ALERTE = 4                         # créneaux vides (sur 7 jours) sans vi
 STORY_APRES = timedelta(hours=1)       # story Instagram « NEW REEL » après le Reel
 NOMS = {"tiktok": "TikTok", "youtube": "YouTube", "instagram": "Instagram"}
 META = ("id", "titre", "legende", "youtube_description", "hashtags", "miniature_s", "sondage", "test", "genre")
-FENETRE_ENIGMES = timedelta(days=2)  # 2 énigmes + 8 combats = 10 posts : les énigmes ne prennent jamais la place d'un combat
-FENETRE_BUFFER = timedelta(days=4)   # offre gratuite : 10 posts en attente par réseau -> on ne confie à Buffer que 4 jours
+# Offre gratuite : 10 posts en attente par réseau. Sur Instagram, 2 jours = 4 combats + 2 énigmes + les stories du lendemain (2 ou 3).
+# 30/12 : avec 4 jours de combats et leurs stories, la file était pleine et l'énigme du jour n'est pas sortie.
+FENETRE_ENIGMES = FENETRE_BUFFER = timedelta(days=2)
+FENETRE_STORY = timedelta(hours=24)
 ABANDON_APRES = 3                    # refus définitifs de Buffer avant d'abandonner un réseau pour un épisode
 # 21/11 (Chahine) : sur toutes les vidéos, demander bien en évidence quel combat les spectateurs veulent voir
 APPEL = ("━━━━━━━━━━━━━━━\n"
@@ -385,10 +387,6 @@ class Orchestrateur:
                     f["statut"] = VALIDE
             self.etat.donnees["correctif_instagram"] = 1
         prets = {e["id"]: e for e in self.episodes_prets()}
-        for cle, f in sorted(self.etat.episodes.items()):     # vidéos programmées avant les stories (21/11)
-            if f["statut"] == PROGRAMME and not f.get("test") and f.get("creneau") and f.get("meta")                     and not f.get("story") and datetime.fromisoformat(f["creneau"]) > self.maintenant():
-                self.programmer_story(cle, f, dict(f["meta"], id=cle), datetime.fromisoformat(f["creneau"]))
-                self.etat.sauvegarder()
         for cle, f in sorted(self.etat.episodes.items()):
             if f["statut"] != VALIDE:
                 continue
@@ -403,6 +401,10 @@ class Orchestrateur:
                 self.publier_episode(cle, f, ep)
             finally:
                 self.etat.sauvegarder()                 # chaque réseau programmé est noté tout de suite
+        for cle, f in sorted(self.etat.episodes.items()):     # stories : après les vidéos, qui passent d'abord dans la file Buffer
+            if f["statut"] == PROGRAMME and not f.get("test") and f.get("creneau") and f.get("meta")                     and not f.get("story") and datetime.fromisoformat(f["creneau"]) > self.maintenant():
+                self.programmer_story(cle, f, dict(f["meta"], id=cle), datetime.fromisoformat(f["creneau"]))
+                self.etat.sauvegarder()
 
     def publication(self, cle: str, f: dict, ep: dict, plateforme: str, date: datetime) -> Publication:
         tags = ep.get("hashtags", [])
@@ -479,6 +481,8 @@ class Orchestrateur:
         (modèle du profil + Reel qui joue dans le cadre). Sans lien cliquable : l'API ne le permet pas."""
         if "instagram" not in f["programme"] or f.get("story") or f.get("story_abandon"):
             return
+        if date > self.maintenant() + FENETRE_STORY:
+            return                                      # plus tard : une story ne prend jamais la place d'une vidéo
         nom = f"{cle}_story.mp4"
         try:
             asset = next((a for a in self.hebergeur.lister() if a["name"] == nom), None)
@@ -487,6 +491,11 @@ class Orchestrateur:
             return
         if not asset:
             return                                      # vidéo d'avant les stories : rien à faire
+        try:
+            if not f.get("test") and self.publieurs["instagram"].places_disponibles("instagram") == 0:
+                return                                  # file pleine : nouvel essai au prochain passage, sans compter un refus
+        except ErreurPublication as exc:
+            log.warning("Places Buffer inconnues (%s) : on essaie quand même", exc)
         p = self.publication(cle, f, ep, "instagram", date + STORY_APRES)
         p.cle, p.texte, p.video_url, p.story = f"{cle}-story", "New reel 🔥", asset["browser_download_url"], True
         try:

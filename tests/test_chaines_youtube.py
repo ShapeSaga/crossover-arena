@@ -188,3 +188,12 @@ def test_short_rate_par_buffer_part_en_direct_une_fois(monde):
     chaines_youtube.cycle(o)
     assert s.envois == ["shape"]
     assert o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP002"] == {"id": "DEJA", "statut": "sorti par Buffer"}
+
+
+def test_instagram_en_attente_ne_bloque_pas_youtube(monde):
+    """30/12 : l'énigme restait « valide » faute de place sur Instagram, et YouTube ne partait pas."""
+    o, s, _ = monde
+    s.depots = {k: {} for k in s.depots}
+    o.etat.episodes.update(EP1=fiche(statut="valide"), EP2=fiche(statut="valide", abandon=None))
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["cross"] and set(o.etat.donnees["chaines_youtube"]["crossover"]["videos"]) == {"EP1"}

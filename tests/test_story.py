@@ -53,3 +53,33 @@ def test_story_pour_video_deja_programmee(monde):
     assert [p.date.isoformat() for p in b.crees if p.story] == ["2026-11-21T21:00:00+00:00"]
     o.publier_valides()
     assert len(b.crees) == 1
+
+
+def test_file_pleine_ou_story_lointaine_ne_prend_pas_la_place_d_une_video(monde):
+    """30/12 : les stories remplissaient la file Instagram (10 posts) et l'énigme du jour n'est pas sortie."""
+    from robot.etat import PROGRAMME
+    o, s, t = monde
+    b = preparer(o, t, ["EP020.mp4", "EP020_story.mp4"])
+    f = o.etat.episodes["EP020"]
+    f["statut"], f["programme"] = PROGRAMME, {p: {"id": p} for p in ("youtube", "tiktok", "instagram")}
+    b.places_disponibles = lambda p: 0
+    for _ in range(4):
+        o.publier_valides()
+    assert not b.crees and not f.get("story_abandon") and not f.get("story_refus")
+    b.places_disponibles = lambda p: 1
+    f["creneau"] = "2026-11-22T20:00:00+00:00"                          # dans 34 h : trop tôt
+    o.publier_valides()
+    assert not b.crees
+    t[0] = datetime(2026, 11, 22, 9, 0, tzinfo=timezone.utc)
+    o.publier_valides()
+    assert [p.story for p in b.crees] == [True]
+
+
+def test_la_video_passe_avant_les_stories(monde):
+    from robot.etat import PROGRAMME
+    o, s, t = monde
+    b = preparer(o, t, ["EP019_story.mp4"])
+    o.etat.episodes["EP019"] = {**o.etat.episodes["EP020"], "statut": PROGRAMME, "programme": {p: {"id": p} for p in ("youtube", "tiktok", "instagram")}}
+    b.places_disponibles = lambda p: 1 - sum(x.plateforme == p for x in b.crees)
+    o.publier_valides()
+    assert [x.episode_id for x in b.crees if x.plateforme == "instagram"] == ["EP020"]

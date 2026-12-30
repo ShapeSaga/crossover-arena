@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 import yaml
 
 from . import planning
-from .etat import PROGRAMME, PUBLIE
+from .etat import PROGRAMME, PUBLIE, VALIDE
 from .reseau import requete
 from .telegram_bot import echapper
 from .youtube import REDEMANDER, MiniaturesYouTube
@@ -103,7 +103,7 @@ class ChaineYouTube(MiniaturesYouTube):
         t = self.o.maintenant()
         episodes = json.loads(self.lire("etat/etat.json"))["episodes"] if self.depot else self.o.etat.episodes
         return [(cle, f) for cle, f in sorted(episodes.items(), key=lambda x: x[1].get("creneau") or "")
-                if f.get("statut") in (PROGRAMME, PUBLIE) and not f.get("test") and not f.get("youtube_direct")
+                if f.get("statut") in (VALIDE, PROGRAMME, PUBLIE) and not f.get("test") and not f.get("youtube_direct")
                 and not ((self.videos.get(cle) or {}).get("statut") and self.videos[cle].get("id") not in MAUVAISE_CHAINE)
                 and f.get("creneau") and f.get("video_url") and f.get("meta") and not f.get("nettoye")
                 and self.a_l_heure(f, t - datetime.fromisoformat(f["creneau"]))]
