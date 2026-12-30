@@ -170,7 +170,7 @@ class MiniaturesYouTube:
         if n >= RELANCES_MAX or not f.get("video_url") or f.get("nettoye") or not f.get("meta"):
             return False
         from .publieurs import ErreurPublication
-        date = self.o.prochain_creneau().astimezone(timezone.utc)
+        date = self.o.prochain_creneau(planning.genre(f)).astimezone(timezone.utc)
         try:
             res = self.o.publieurs["youtube"].programmer(
                 self.o.publication(cle, f, dict(f["meta"], id=cle), "youtube", date))

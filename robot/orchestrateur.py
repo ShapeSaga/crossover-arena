@@ -28,7 +28,8 @@ MAX_YOUTUBE_JOUR = 2                    # limite Buffer (offre gratuite) : 2 Sho
 STOCK_ALERTE = 4                         # créneaux vides (sur 7 jours) sans vidéo prête -> alerte Telegram
 STORY_APRES = timedelta(hours=1)       # story Instagram « NEW REEL » après le Reel
 NOMS = {"tiktok": "TikTok", "youtube": "YouTube", "instagram": "Instagram"}
-META = ("id", "titre", "legende", "youtube_description", "hashtags", "miniature_s", "sondage", "test")
+META = ("id", "titre", "legende", "youtube_description", "hashtags", "miniature_s", "sondage", "test", "genre")
+FENETRE_ENIGMES = timedelta(days=2)  # 2 énigmes + 8 combats = 10 posts : les énigmes ne prennent jamais la place d'un combat
 FENETRE_BUFFER = timedelta(days=4)   # offre gratuite : 10 posts en attente par réseau -> on ne confie à Buffer que 4 jours
 ABANDON_APRES = 3                    # refus définitifs de Buffer avant d'abandonner un réseau pour un épisode
 # 21/11 (Chahine) : sur toutes les vidéos, demander bien en évidence quel combat les spectateurs veulent voir
@@ -113,7 +114,12 @@ class Orchestrateur:
 
     def legende(self, ep: dict) -> str:
         tags = " ".join(ep.get("hashtags", []))
-        return avec_appel(f"{ep.get('legende', '')}\n\n{tags}".strip())
+        return self.appel(ep, f"{ep.get('legende', '')}\n\n{tags}".strip())
+
+    @staticmethod
+    def appel(ep: dict, texte: str) -> str:
+        """« Quel combat veux-tu voir ? » n'a rien à faire sous une énigme."""
+        return texte if planning.genre(ep) == "enigme" else avec_appel(texte)
 
     # ------------------------------------------------------------------ Telegram
     def adresse_relais(self) -> str | None:
@@ -230,7 +236,13 @@ class Orchestrateur:
         Les épisodes de test (brouillons) ne prennent pas de créneau."""
         cad = self.conf["cadence"]
         jour, libres = planning.places_libres(self.etat.episodes, self.maintenant(), cad)
-        a_envoyer = [e for e in self.episodes_prets() if e["id"] not in self.etat.episodes and not e.get("test")]
+        nouveaux = [e for e in self.episodes_prets() if e["id"] not in self.etat.episodes and not e.get("test")]
+        a_envoyer = [e for e in nouveaux if planning.genre(e) == "combat"]
+        _, libres_enigmes = planning.places_libres(self.etat.episodes, self.maintenant(), planning.cadence_de(cad, "enigme"))
+        enigmes = min(len(libres_enigmes), len(nouveaux) - len(a_envoyer))
+        if enigmes:
+            self.bot.envoyer_message(f"🧩 <b>{enigmes} énigme(s) à valider</b>, une par jour à partir de {planning.en_clair(libres_enigmes[0], cad)}. "
+                                     "✅ = publiée à son heure, ❌ = remplacée.")
         if cad.get("jours_avance") and len(libres) >= STOCK_ALERTE and not a_envoyer:
             # règle de Chahine : toujours 7 jours d'avance. Des créneaux vides et rien de prêt = la fabrique ne livre plus
             self.alerter("stock-bas", f"Stock bas : {len(libres)} créneau(x) sans vidéo sur les {cad['jours_avance']} "
@@ -252,11 +264,15 @@ class Orchestrateur:
                 if place <= 0:
                     continue
                 prevu = None
+            elif planning.genre(ep) == "enigme":
+                if not libres_enigmes:
+                    continue
+                prevu = libres_enigmes.pop(0)
             elif libres:
                 prevu = libres.pop(0)
             else:
                 continue
-            if prevu and not cad.get("jours_avance") and self.etat.donnees.get("annonce") != jour.isoformat():
+            if prevu and jour and not cad.get("jours_avance") and self.etat.donnees.get("annonce") != jour.isoformat():
                 self.etat.donnees["annonce"] = jour.isoformat()
                 self.bot.envoyer_message(
                     f"🌙 <b>Vidéos de {planning.JOURS[jour.weekday()]} {jour:%d/%m}</b>\n"
@@ -329,18 +345,19 @@ class Orchestrateur:
                 self.bot.envoyer_message(f"⏰ {echapper(cle)} attend ta réponse (✅ ou ❌).", reponse_a=f["message_id"])
 
     # ------------------------------------------------------------------ publication
-    def prochain_creneau(self) -> datetime:
-        return self.creneaux_libres(1)[0]
+    def prochain_creneau(self, genre: str = "combat") -> datetime:
+        return self.creneaux_libres(1, genre=genre)[0]
 
-    def creneaux_libres(self, n: int, apres: datetime | None = None) -> list[datetime]:
+    def creneaux_libres(self, n: int, apres: datetime | None = None, genre: str = "combat") -> list[datetime]:
         """Les n prochains créneaux libres (12 h / 20 h par défaut, voir config.yaml), à partir de maintenant + marge."""
         out: list[datetime] = []
         tz = ZoneInfo(self.conf["cadence"]["fuseau"])
         now = self.maintenant().astimezone(tz)
-        pris = {f.get("creneau") or f.get("creneau_prevu") for f in self.etat.episodes.values() if f["statut"] in planning.ACTIFS}
-        pris |= {f["relance_yt"] for f in self.etat.episodes.values() if f.get("relance_yt")}   # Short YouTube relancé
+        memes = [f for f in self.etat.episodes.values() if planning.genre(f) == genre]   # chaque genre a ses heures et son compte
+        pris = {f.get("creneau") or f.get("creneau_prevu") for f in memes if f["statut"] in planning.ACTIFS}
+        pris |= {f["relance_yt"] for f in memes if f.get("relance_yt")}   # Short YouTube relancé
         marge = timedelta(minutes=self.conf["cadence"]["marge_minutes"])
-        heures = sorted(tuple(int(x) for x in h.split(":")) for h in self.conf["cadence"]["creneaux"])
+        heures = sorted(tuple(int(x) for x in h.split(":")) for h in planning.cadence_de(self.conf["cadence"], genre)["creneaux"])
         par_jour = {}                                   # Buffer refuse plus de 2 Shorts YouTube par jour
         for x in pris:
             if x:
@@ -376,7 +393,7 @@ class Orchestrateur:
             if f["statut"] != VALIDE:
                 continue
             prevu = f.get("creneau") or f.get("creneau_prevu")
-            if prevu and datetime.fromisoformat(prevu) > self.maintenant() + FENETRE_BUFFER:
+            if prevu and datetime.fromisoformat(prevu) > self.maintenant() + (FENETRE_ENIGMES if planning.genre(f) == "enigme" else FENETRE_BUFFER):
                 continue                                # validé, mis en réserve : confié à Buffer plus tard
             ep = prets.get(cle) or (dict(f["meta"], id=cle) if f.get("meta") and f.get("video_url") else None)
             if not ep:
@@ -391,7 +408,7 @@ class Orchestrateur:
         tags = ep.get("hashtags", [])
         texte = self.legende(ep)
         if plateforme == "youtube":
-            texte = avec_appel(f"{ep.get('youtube_description') or ep.get('legende', '')}\n\n{' '.join(tags)}".strip())
+            texte = self.appel(ep, f"{ep.get('youtube_description') or ep.get('legende', '')}\n\n{' '.join(tags)}".strip())
         return Publication(cle=f"{cle}-{plateforme}", episode_id=cle, plateforme=plateforme, date=date, texte=texte,
                            titre=(ep.get("titre") or cle)[:100], hashtags=tags, video_url=f["video_url"],
                            contenu_ia=bool(self.conf["publication"]["contenu_ia"]), brouillon=bool(f.get("test")),
@@ -412,14 +429,14 @@ class Orchestrateur:
             if prevu and datetime.fromisoformat(prevu) >= self.maintenant() + marge:
                 f["creneau"] = prevu
             else:
-                f["creneau"] = self.prochain_creneau().astimezone(timezone.utc).isoformat()
+                f["creneau"] = self.prochain_creneau(planning.genre(f)).astimezone(timezone.utc).isoformat()
                 if prevu:
                     self.alerter(f"decale-{cle}", f"{cle} validé trop près de son heure : décalé au "
                                  + planning.en_clair(datetime.fromisoformat(f["creneau"]), self.conf["cadence"]))
         if f.get("creneau") and not test and datetime.fromisoformat(f["creneau"]) < self.maintenant() + timedelta(minutes=10):
             ancien = f["creneau"]                       # créneau raté (Buffer en panne...) : prochain créneau libre, pas « maintenant »
             f["creneau"] = None
-            f["creneau"] = self.prochain_creneau().astimezone(timezone.utc).isoformat()
+            f["creneau"] = self.prochain_creneau(planning.genre(f)).astimezone(timezone.utc).isoformat()
             self.alerter(f"rate-{cle}", f"{cle} n'a pas pu partir à {planning.en_clair(datetime.fromisoformat(ancien), self.conf['cadence'])}"
                          f" : reprogrammé au {planning.en_clair(datetime.fromisoformat(f['creneau']), self.conf['cadence'])}.")
         date = datetime.fromisoformat(f["creneau"]) if f.get("creneau") else self.maintenant()
@@ -506,7 +523,7 @@ class Orchestrateur:
                     f["programme"].pop(p)
 
         for cle, f in sorted(self.etat.episodes.items()):
-            if f.get("test"):
+            if f.get("test") or planning.genre(f) == "enigme":     # les énigmes ne suivent pas les heures des combats
                 continue
             try:
                 if f["statut"] == PROGRAMME and f.get("creneau") and datetime.fromisoformat(f["creneau"]) > limite                         and not bon(f["creneau"]):

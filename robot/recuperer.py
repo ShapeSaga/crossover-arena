@@ -12,6 +12,7 @@ import logging
 import re
 from pathlib import Path
 
+from . import planning
 from .config import RACINE
 from .etat import ENVOYE, Etat
 from .hebergement import HebergeurGitHub
@@ -21,7 +22,9 @@ NOM_FICHE = re.compile(r"^(EP\d{3,})\.json$")
 
 
 def recuperer(heberg: HebergeurGitHub, etat: Etat, places_vraies: int, places_test: int,
-              dossier: Path | None = None) -> list[str]:
+              dossier: Path | None = None, places_enigmes: int = 0) -> list[str]:
+    places = {"combat": places_vraies, "enigme": places_enigmes, "test": places_test}
+    sorte = lambda fiche: "test" if fiche.get("test") else planning.genre(fiche)
     dossier = Path(dossier) if dossier else RACINE / "episodes"
     dossier.mkdir(parents=True, exist_ok=True)
     deja = {p.stem for p in dossier.glob("EP*.json")}
@@ -30,11 +33,10 @@ def recuperer(heberg: HebergeurGitHub, etat: Etat, places_vraies: int, places_te
         if cle in etat.episodes:
             continue
         try:
-            test = json.loads((dossier / f"{cle}.json").read_text(encoding="utf-8")).get("test")
+            s = sorte(json.loads((dossier / f"{cle}.json").read_text(encoding="utf-8")))
         except (OSError, ValueError):
-            test = False
-        if test: places_test -= 1
-        else: places_vraies -= 1
+            s = "combat"
+        places[s] -= 1
     assets = heberg.lister()
     par_nom = {a["name"]: a for a in assets}
     pris = []
@@ -45,17 +47,17 @@ def recuperer(heberg: HebergeurGitHub, etat: Etat, places_vraies: int, places_te
         cle = m.group(1)
         if cle in etat.episodes or cle in deja or f"{cle}.mp4" not in par_nom:
             continue                                     # déjà connu, ou le PC n'a pas fini de déposer
-        if places_vraies <= 0 and places_test <= 0:
+        if all(n <= 0 for n in places.values()):
             break
         fiche = dossier / f"{cle}.json.part"
         heberg.telecharger(par_nom[nom]["id"], fiche)
         try:
-            test = bool(json.loads(fiche.read_text(encoding="utf-8")).get("test"))
+            s = sorte(json.loads(fiche.read_text(encoding="utf-8")))
         except ValueError:
             fiche.unlink(missing_ok=True)
             log.warning("Fiche illisible : %s", nom)
             continue
-        if (test and places_test <= 0) or (not test and places_vraies <= 0):
+        if places[s] <= 0:
             fiche.unlink(missing_ok=True)
             continue
         heberg.telecharger(par_nom[f"{cle}.mp4"]["id"], dossier / f"{cle}.mp4")
@@ -63,17 +65,15 @@ def recuperer(heberg: HebergeurGitHub, etat: Etat, places_vraies: int, places_te
             if annexe in par_nom:
                 heberg.telecharger(par_nom[annexe]["id"], dossier / annexe)
         fiche.replace(dossier / nom)                     # la fiche en dernier : l'épisode est complet
-        if test: places_test -= 1
-        else: places_vraies -= 1
+        places[s] -= 1
         pris.append(cle)
-        log.info("Épisode récupéré du PC : %s%s", cle, " (test)" if test else "")
+        log.info("Épisode récupéré du PC : %s%s", cle, "" if s == "combat" else f" ({s})")
     return pris
 
 
-def places(orchestrateur) -> tuple[int, int]:
-    """(créneaux libres sur la période d'avance, places de test restantes)."""
-    from . import planning
+def places(orchestrateur) -> tuple[int, int, int]:
+    """(créneaux de combat libres sur la période d'avance, places de test restantes, créneaux d'énigme libres)."""
     o = orchestrateur
-    _, libres = planning.places_libres(o.etat.episodes, o.maintenant(), o.conf["cadence"])
+    libres, enigmes = (planning.places_libres(o.etat.episodes, o.maintenant(), planning.cadence_de(o.conf["cadence"], g))[1] for g in ("combat", "enigme"))
     attente_test = sum(1 for f in o.etat.episodes.values() if f["statut"] == ENVOYE and f.get("test"))
-    return len(libres), max(0, o.conf["validation"]["max_en_attente"] - attente_test)
+    return len(libres), max(0, o.conf["validation"]["max_en_attente"] - attente_test), len(enigmes)

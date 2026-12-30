@@ -12,6 +12,16 @@ ACTIFS = ("envoye", "valide", "programme", "publie")      # un épisode dans ces
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
+def genre(f: dict) -> str:
+    """« enigme » ou « combat » : fiche d'un épisode (EPxxx.json) ou son état dans le robot."""
+    return f.get("genre") or (f.get("meta") or {}).get("genre") or "combat"
+
+
+def cadence_de(cadence: dict, g: str) -> dict:
+    """La cadence d'un genre. 30/12 : les énigmes ont leurs heures à elles (creneaux_enigmes), jamais celles des combats, et inversement."""
+    return {**cadence, "creneaux": cadence.get("creneaux_enigmes") or []} if g == "enigme" else cadence
+
+
 def _hm(texte: str) -> time:
     h, m = texte.split(":")
     return time(int(h), int(m))
@@ -52,6 +62,8 @@ def places_libres(episodes: dict, maintenant: datetime, cadence: dict) -> tuple[
                   if c > debut and c.astimezone(timezone.utc).isoformat() not in pris
                   and c.date() <= now.date() + timedelta(days=int(cadence["jours_avance"]))]
         return (libres[0].date() if libres else None), libres
+    if not cadence["creneaux"]:
+        return None, []
     jour = jour_cible(maintenant, cadence)
     if jour is None:
         return None, []

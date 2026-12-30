@@ -14,6 +14,7 @@ cadence:
   jours_avance: 7                  # une semaine de vidéos d'avance (demande de Chahine, 14/11)
   avance_min_heures: 3             # jamais d'envoi pour un créneau qui commence dans moins de 3 h
   creneaux: ["02:00", "21:00"]     # heure de Paris = 20 h et 15 h à New York (pics américains, étude du 21/11) ; 2 vidéos par jour (réglable ici, ex. ["12:00", "17:00", "21:00"])
+  creneaux_enigmes: ["18:00"]      # 30/12 : une énigme par jour EN PLUS des 2 combats, à son heure à elle ([] = arrêt des énigmes)
   marge_minutes: 30
 
 validation:
