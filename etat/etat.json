@@ -15,6 +15,7 @@
   "abandon-EP185-youtube": "2026-12-29T18:05:39.873530+00:00",
   "abandon-EP186-youtube": "2026-12-29T20:25:43.583845+00:00",
   "abandon-EP187-youtube": "2026-12-30T08:05:42.272477+00:00",
+  "abandon-EP188-youtube": "2026-12-30T20:15:36.461288+00:00",
   "abandon-EP200-youtube": "2026-12-30T13:25:33.710960+00:00",
   "abandon-EP201-youtube": "2026-12-30T13:25:34.469505+00:00",
   "abandon-EP202-youtube": "2026-12-30T19:25:36.791978+00:00",
@@ -5572,6 +5573,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP187.mp4"
   },
   "EP188": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-03T20:00:00+00:00",
    "creneau_prevu": "2027-01-03T20:00:00+00:00",
    "envoye_le": "2026-12-28T01:55:34.953724+00:00",
@@ -5596,10 +5600,11 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
-   "story_refus": 2,
+   "statut": "programme",
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Arceus vs Xerneas… pure power, no excuses ⭐✨ #shorts",
    "valide_le": "2026-12-28T09:46:18.902679+00:00",
