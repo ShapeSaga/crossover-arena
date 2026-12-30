@@ -14,6 +14,7 @@
   "abandon-EP184-youtube": "2026-12-28T20:23:59.326304+00:00",
   "abandon-EP185-youtube": "2026-12-29T18:05:39.873530+00:00",
   "abandon-EP186-youtube": "2026-12-29T20:25:43.583845+00:00",
+  "abandon-EP187-youtube": "2026-12-30T08:05:42.272477+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-29T10:55:26.345620+00:00",
@@ -218,7 +219,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 3,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5501,6 +5502,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP186.mp4"
   },
   "EP187": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-03T01:00:00+00:00",
    "creneau_prevu": "2027-01-03T01:00:00+00:00",
    "envoye_le": "2026-12-28T01:45:40.323340+00:00",
@@ -5525,9 +5529,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "story": {
     "id": "6b349473929979eff79d46d9",
     "message": "programmé pour 2027-01-03T02:00:00.000Z"
@@ -5694,15 +5698,30 @@
    "test": false,
    "titre": "Metagross vs Tyranitar… one hit could end it ⚙️🪨 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP195.mp4"
+  },
+  "EP196": {
+   "creneau_prevu": "2026-12-31T01:00:00+00:00",
+   "envoye_le": "2026-12-30T08:05:39.531098+00:00",
+   "message_id": 1099,
+   "meta": {
+    "hashtags": [],
+    "id": "EP196",
+    "legende": "Honestly, I changed my mind three times watching this one.\n\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battles every day at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n\n#pokemon #pokemoncommunity #gamingchannel #gaming #gamergram",
+    "miniature_s": 0.2,
+    "test": false,
+    "titre": "Torterra & Gigalith vs Incineroar & Florges… this one went down to the wire 🌿🔥 #shorts",
+    "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gaming #gamergram #pokemonfan #pokemontrainer #videogames"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Torterra & Gigalith vs Incineroar & Florges… this one went down to the wire 🌿🔥 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP196.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274145,
-  976274146,
-  976274147
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
