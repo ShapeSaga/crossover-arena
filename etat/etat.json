@@ -38,6 +38,7 @@
   "pub-EP185-youtube": "2026-12-29T03:08:55.131397+00:00",
   "pub-EP186-youtube": "2026-12-29T20:05:46.911150+00:00",
   "pub-EP187-youtube": "2026-12-30T05:19:45.168801+00:00",
+  "pub-EP188-youtube": "2026-12-30T20:05:46.097103+00:00",
   "pub-EP200-youtube": "2026-12-30T13:05:43.649485+00:00",
   "pub-EP201-youtube": "2026-12-30T13:05:45.810685+00:00",
   "pub-EP202-youtube": "2026-12-30T19:13:48.308083+00:00",
@@ -93,6 +94,7 @@
   "story-EP183": "2026-12-28T09:46:24.509694+00:00",
   "story-EP185": "2026-12-29T20:05:45.106206+00:00",
   "story-EP186": "2026-12-29T21:05:43.936459+00:00",
+  "story-EP188": "2026-12-30T20:05:50.164163+00:00",
   "yt-EP053": "2026-12-22T15:49:45.806829+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
   "yt-EP137": "2026-12-30T13:05:47.304857+00:00",
@@ -3575,6 +3577,7 @@
     "titre": "Mega Houndoom vs Spectrier… the type chart says one thing… 🌑👻 #shorts",
     "youtube_description": "Mega Houndoom vs Spectrier in Banquise. I did not expect this one to go like that.\nEveryone's going to say Mega Houndoom because of the type matchup. I'm not so sure about that.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingislife #gamergram #videogames #pokemontrainer #gaming"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b22ef16c1701d6494a38a09",
@@ -5569,6 +5572,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP187.mp4"
   },
   "EP188": {
+   "creneau": "2027-01-03T20:00:00+00:00",
    "creneau_prevu": "2027-01-03T20:00:00+00:00",
    "envoye_le": "2026-12-28T01:55:34.953724+00:00",
    "message_id": 1032,
@@ -5581,8 +5585,21 @@
     "titre": "Arceus vs Xerneas… pure power, no excuses ⭐✨ #shorts",
     "youtube_description": "Arceus vs Xerneas in Steel Stadium. I did not expect this one to go like that.\nArceus vs Xerneas with no type advantage either way. Honestly, anything can happen.\n\nWhat should we add to the game next: legendaries, new arenas, double battles, Gigantamax? Tell us 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamergram #gamingislife #gamingchannel #pokemontrainer #pokemonfan"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b35641a1ce30ac4b71747ae",
+     "message": "programmé pour 2027-01-03T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3564192d966fc1e3ccda93",
+     "message": "programmé pour 2027-01-03T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story_refus": 1,
    "test": false,
    "titre": "Arceus vs Xerneas… pure power, no excuses ⭐✨ #shorts",
    "valide_le": "2026-12-28T09:46:18.902679+00:00",
