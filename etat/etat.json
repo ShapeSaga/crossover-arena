@@ -17,7 +17,7 @@
   "abandon-EP187-youtube": "2026-12-30T08:05:42.272477+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
-  "file-instagram": "2026-12-29T10:55:26.345620+00:00",
+  "file-instagram": "2026-12-30T13:05:44.008066+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
@@ -35,6 +35,8 @@
   "pub-EP185-youtube": "2026-12-29T03:08:55.131397+00:00",
   "pub-EP186-youtube": "2026-12-29T20:05:46.911150+00:00",
   "pub-EP187-youtube": "2026-12-30T05:19:45.168801+00:00",
+  "pub-EP200-youtube": "2026-12-30T13:05:43.649485+00:00",
+  "pub-EP201-youtube": "2026-12-30T13:05:45.810685+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
@@ -88,6 +90,7 @@
   "story-EP186": "2026-12-29T21:05:43.936459+00:00",
   "yt-EP053": "2026-12-22T15:49:45.806829+00:00",
   "yt-EP067": "2026-12-15T10:22:46.210359+00:00",
+  "yt-EP137": "2026-12-30T13:05:47.304857+00:00",
   "yt-chaine-kevin": "2026-12-27T13:05:34.094608+00:00",
   "yt-chaine-shape": "2026-12-27T13:05:33.441790+00:00",
   "yt-chaine-swamp": "2026-12-28T22:05:39.270166+00:00",
@@ -235,7 +238,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 8,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4594,6 +4597,7 @@
     "titre": "Mew vs Tapu Koko… a real coin flip 🔮⚡ #shorts",
     "youtube_description": "This battle in Neon Stadium had me on the edge of my seat.\nNo real type advantage here, so it's pure power and timing.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gaming #pokemonfan #pokemontrainer #gamingislife #gamergram #videogames"
    },
+   "miniature_yt": "introuvable",
    "programme": {
     "instagram": {
      "id": "6b2dc15f2b0a8710749f0f6c",
@@ -5756,6 +5760,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP197.mp4"
   },
   "EP200": {
+   "creneau": "2026-12-30T17:00:00+00:00",
    "creneau_prevu": "2026-12-30T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:07.039644+00:00",
    "message_id": 1114,
@@ -5769,13 +5774,23 @@
     "titre": "One Pokémon is gone. Did you notice? 👀 #shorts",
     "youtube_description": "Memorize as many as you can, because one of them won't be there in a few seconds.\n\nDid you catch it on the first loop? Tell me who 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #pokemontrainer #gamergram #pokemonfan #gaming #videogames"
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "tiktok": {
+     "id": "6b3501a66fcef7f14cf80c3d",
+     "message": "programmé pour 2026-12-30T17:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "One Pokémon is gone. Did you notice? 👀 #shorts",
+   "valide_le": "2026-12-30T13:05:40.625831+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP200.mp4"
   },
   "EP201": {
+   "creneau": "2026-12-31T17:00:00+00:00",
    "creneau_prevu": "2026-12-31T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:11.790217+00:00",
    "message_id": 1117,
@@ -5789,10 +5804,19 @@
     "titre": "Can you spot the shiny? 👀 #shorts",
     "youtube_description": "There's exactly one shiny in this crowd, and it's hiding in plain sight.\n\nWhich one is it? Tell me in the comments 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Shiny sprites: PMD Sprite Collab (sprites.pmdcollab.org), baronessfaron · CC BY-NC 4.0\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gaming #videogames #gamingislife #pokemonfan #gamergram"
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "tiktok": {
+     "id": "6b3501a8066df54c827fb1bc",
+     "message": "programmé pour 2026-12-31T17:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "Can you spot the shiny? 👀 #shorts",
+   "valide_le": "2026-12-30T13:05:40.199106+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP201.mp4"
   },
   "EP202": {
@@ -5810,9 +5834,10 @@
     "youtube_description": "Every Pokémon here is a Steel type, except one that snuck in.\n\nReal trainers know their types. Who is it? 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamingchannel #gaming #gamingislife #gamergram #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "One of these is NOT a Steel type 👀 #shorts",
+   "valide_le": "2026-12-30T13:05:39.801979+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP202.mp4"
   },
   "EP203": {
@@ -5830,9 +5855,10 @@
     "youtube_description": "Count every Scyther in the crowd. The others are only there to mess with you.\n\nHow many did you count? No peeking at the other answers 👀👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #pokemonfan #gamingchannel #pokemontrainer #gamergram #videogames"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Count every Scyther before it loops 🔢 #shorts",
+   "valide_le": "2026-12-30T13:05:39.414781+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP203.mp4"
   },
   "EP204": {
@@ -5850,9 +5876,10 @@
     "youtube_description": "Four Legendaries, one crowd, all the same color. Watch until the end, one of them is late.\n\nHow many did you find? Name them 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Shiny sprites: PMD Sprite Collab (sprites.pmdcollab.org), El_Pangoro_Parse, Deeshura, Emmuffin, Anonymous · CC BY-NC 4.0\n\n#shorts #pokemon #pokemoncommunity #gamergram #videogames #pokemonfan #pokemontrainer #gamingislife #gamingchannel"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "4 Legendaries are hiding in this crowd ⚡ #shorts",
+   "valide_le": "2026-12-30T13:05:38.996690+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP204.mp4"
   },
   "EP205": {
@@ -5870,9 +5897,10 @@
     "youtube_description": "Look at the crowd carefully. When they move, somebody leaves.\n\nWho's missing? First one to get it wins my respect 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamingchannel #gaming #gamergram #pokemonfan #gamingislife"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Someone just disappeared. Who? 👀 #shorts",
+   "valide_le": "2026-12-30T13:05:38.611674+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP205.mp4"
   },
   "EP206": {
@@ -5890,9 +5918,10 @@
     "youtube_description": "There's exactly one shiny in this crowd, and it's hiding in plain sight.\n\nGot it? Drop its name below, no spoilers for the others… or do, I can't stop you 😅\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Shiny sprites: PMD Sprite Collab (sprites.pmdcollab.org), ShyStarryRain · CC BY-NC 4.0\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gamergram #gaming #videogames #pokemonfan #gamingchannel"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Can you spot the shiny? 👀 #shorts",
+   "valide_le": "2026-12-30T13:05:38.138091+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP206.mp4"
   },
   "EP207": {
@@ -5910,15 +5939,25 @@
     "youtube_description": "Same colors everywhere, but one of them has no business being with the Steel types.\n\nReal trainers know their types. Who is it? 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gamingchannel #gamergram #videogames #pokemonfan #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Who doesn't belong with the Steel types? 👀 #shorts",
+   "valide_le": "2026-12-30T13:05:37.265639+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP207.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274148,
+  976274149,
+  976274150,
+  976274151,
+  976274152,
+  976274153,
+  976274154,
+  976274155
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
