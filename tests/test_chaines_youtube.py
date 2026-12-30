@@ -34,7 +34,7 @@ def fiche(creneau=SOIR, **k):
 class Faux:
     def __init__(self):
         self.headers, self.kv, self.messages, self.ouvertures, self.envois, self.poses = {}, {}, [], [], [], []
-        self.titre, self.refus, self.coupure = {}, False, False
+        self.titre, self.refus, self.coupure, self.en_ligne = {}, False, False, []
         self.depots = {d: {"EP001": fiche()} for d in ("shape-saga", "swamp-replay", "kevin-got-cooked")}
 
     def request(self, methode, url, **kw):
@@ -60,7 +60,11 @@ class Faux:
             return Rep({"episodes": self.depots[depot]})
         if url.endswith("youtube/v3/channels"):
             qui = kw["headers"]["Authorization"].split("-")[1]
+            if kw["params"]["part"] == "contentDetails":
+                return Rep({"items": [{"contentDetails": {"relatedPlaylists": {"uploads": "UU-" + qui}}}]})
             return Rep({"items": [{"snippet": {"title": self.titre.get(qui, {"shape": "Shape Saga", "swamp": "SwampReplay", "kevin": "kevingotcooked", "cross": "Crossover Arena"}[qui])}}]})
+        if url.endswith("youtube/v3/playlistItems"):
+            return Rep({"items": [{"snippet": {"title": a, "publishedAt": b, "resourceId": {"videoId": "DEJA"}}} for a, b in self.en_ligne]})
         if "releases/download" in url:
             return Rep({}, contenu=b"mp4")
         if "thumbnails/set" in url:
@@ -161,3 +165,26 @@ def test_video_partie_sur_la_mauvaise_chaine_renvoyee_une_fois(monde):
     o.etat.donnees["chaines_youtube"] = {"shape": {"autorise_le": T0.isoformat(), "videos": {"EP001": {"id": "968shVpK8g8", "statut": "private"}}}}
     chaines_youtube.cycle(o); chaines_youtube.cycle(o)
     assert s.envois == ["shape"]
+
+
+def test_short_rate_par_buffer_part_en_direct_une_fois(monde):
+    """28/12 : Buffer gratuit ne publie plus les Shorts. Absent 20 min après son heure -> envoi direct ; présent -> rien."""
+    o, s, t = monde
+    s.kv["refreshshape"] = "RTsecret-shape"
+    o.etat.donnees["chaines_youtube"] = {"shape": {"autorise_le": T0.isoformat()}}
+    buffer = dict(programme={"youtube": {"id": "b"}}, abandon=None)
+    creneau = datetime.fromisoformat(SOIR)
+    s.depots = {k: {} for k in s.depots}
+    s.depots["shape-saga"] = {"EP001": fiche(**buffer)}
+    s.en_ligne = [("The Duck", "2026-12-01T19:00:00Z")]                          # ancien Short au même titre : ne compte pas
+    for t[0] in (creneau - timedelta(hours=1), creneau + timedelta(minutes=10)):
+        chaines_youtube.cycle(o)
+    assert not s.envois                                                         # Buffer a encore sa chance
+    t[0] = creneau + timedelta(minutes=30)
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["shape"] and s.ouvertures[0][1]["status"]["privacyStatus"] == "public"
+    s.depots["shape-saga"] = {"EP002": fiche(**buffer), "EP003": fiche((creneau - timedelta(hours=25)).isoformat(), **buffer)}
+    s.en_ligne = [("The Duck", "2026-12-27T19:01:00Z")]
+    chaines_youtube.cycle(o)
+    assert s.envois == ["shape"]
+    assert o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP002"] == {"id": "DEJA", "statut": "sorti par Buffer"}

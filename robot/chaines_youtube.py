@@ -24,6 +24,10 @@ log = logging.getLogger(__name__)
 API = "https://www.googleapis.com"
 AVANCE = timedelta(hours=36)
 RETARD_MAX = timedelta(hours=12)     # créneau passé depuis plus longtemps : on laisse tomber
+# 28/12/2026 : Buffer gratuit ne publie plus les Shorts tout seul (status.buffer.com). Un Short confié à Buffer et absent de la
+# chaîne 20 min après son heure part donc en direct. Si Buffer remarche, il est trouvé sur la chaîne et rien n'est renvoyé.
+ATTENTE_BUFFER = timedelta(minutes=20)
+RATTRAPAGE_BUFFER = timedelta(hours=24)
 ESSAIS_MAX = 3                       # ouvertures d'envoi refusées (aucune vidéo créée) avant d'abandonner
 ENVOIS_PAR_PASSAGE = 4
 MAUVAISE_CHAINE = ("eniJuhu0L40", "968shVpK8g8", "wVcs9kOld_4")   # 26/12 : envoyées par erreur sur Crossover, à renvoyer sur leur chaîne
@@ -101,9 +105,39 @@ class ChaineYouTube(MiniaturesYouTube):
         return [(cle, f) for cle, f in sorted(episodes.items(), key=lambda x: x[1].get("creneau") or "")
                 if f.get("statut") in (PROGRAMME, PUBLIE) and not f.get("test") and not f.get("youtube_direct")
                 and not ((self.videos.get(cle) or {}).get("statut") and self.videos[cle].get("id") not in MAUVAISE_CHAINE)
-                and (f.get("abandon") or {}).get("youtube") and "youtube" not in (f.get("programme") or {})
                 and f.get("creneau") and f.get("video_url") and f.get("meta") and not f.get("nettoye")
-                and t - RETARD_MAX <= datetime.fromisoformat(f["creneau"]) <= t + AVANCE]
+                and self.a_l_heure(f, t - datetime.fromisoformat(f["creneau"]))]
+
+    @staticmethod
+    def par_buffer(f: dict) -> bool:
+        return "youtube" in (f.get("programme") or {})
+
+    def a_l_heure(self, f: dict, retard: timedelta) -> bool:
+        if self.par_buffer(f):
+            return ATTENTE_BUFFER <= retard <= RATTRAPAGE_BUFFER
+        return bool((f.get("abandon") or {}).get("youtube")) and -AVANCE <= retard <= RETARD_MAX
+
+    def ratees_par_buffer(self, jeton: str, liste: list[tuple[str, dict]]) -> list[tuple[str, dict]]:
+        """Retire de la liste les vidéos que Buffer a bien publiées (même titre, sorties autour de leur créneau)."""
+        if not any(self.par_buffer(f) for _, f in liste):
+            return liste
+        h = {"Authorization": f"Bearer {jeton}"}
+        ch = requete(self.session, "GET", f"{API}/youtube/v3/channels", params={"part": "contentDetails", "mine": "true"},
+                     headers=h, etiquette="YouTube chaîne").json()
+        pl = requete(self.session, "GET", f"{API}/youtube/v3/playlistItems", headers=h, etiquette="YouTube vidéos",
+                     params={"part": "snippet", "maxResults": 50,
+                             "playlistId": ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]}).json()
+        reste = []
+        for cle, f in liste:
+            titre, creneau = _nu(f["meta"]["titre"])[:60], datetime.fromisoformat(f["creneau"])
+            vu = self.par_buffer(f) and next(
+                (s["resourceId"]["videoId"] for s in (i["snippet"] for i in pl["items"]) if _nu(s["title"])[:60] == titre
+                 and datetime.fromisoformat(s["publishedAt"].replace("Z", "+00:00")) >= creneau - timedelta(hours=1)), None)
+            if vu:
+                self.videos[cle] = {"id": vu, "statut": "sorti par Buffer"}
+            else:
+                reste.append((cle, f))
+        return reste
 
     def ouvrir(self, jeton: str, f: dict, pub: dict) -> tuple[str, bytes, bool]:
         """Prépare l'envoi (aucune vidéo n'est encore créée). Renvoie (adresse d'envoi, vidéo, programmée ?)."""
@@ -175,6 +209,7 @@ class ChaineYouTube(MiniaturesYouTube):
             ok, vue = self.bonne_chaine(jeton)
             if not ok:
                 raise RuntimeError(f"l'autorisation donne la chaîne « {vue} » au lieu de « {self.nom} » : rien n'est envoyé")
+            liste = self.ratees_par_buffer(jeton, liste)
         pub = (yaml.safe_load(self.lire("config.yaml"))["publication"] if self.depot else self.o.conf["publication"]) if liste else {}
         for cle, f in liste[:place]:
             self.envoyer_une(jeton, cle, f, pub)
