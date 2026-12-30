@@ -33,10 +33,12 @@
   "pub-EP184-youtube": "2026-12-28T20:05:41.813570+00:00",
   "pub-EP185-youtube": "2026-12-29T03:08:55.131397+00:00",
   "pub-EP186-youtube": "2026-12-29T20:05:46.911150+00:00",
+  "pub-EP187-youtube": "2026-12-30T05:19:45.168801+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
   "relance-EP137": "2026-12-29T18:05:41.625449+00:00",
+  "relance-EP178": "2026-12-30T05:19:49.152040+00:00",
   "stock-bas": "2026-12-27T13:25:48.639167+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
   "story-EP030": "2026-11-25T07:05:50.719968+00:00",
@@ -3497,6 +3499,7 @@
     "titre": "Umbreon & Palossand vs Mega Sceptile & Meowscarada… don't trust the type chart 🌑🌿 #shorts",
     "youtube_description": "This battle in Toundra had me on the edge of my seat.\nEveryone's going to say Mega Sceptile & Meowscarada because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #umbreon #gamergram #videogames #gamingchannel #gamingislife #gaming"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b21e3eb3926306790324a0d",
@@ -3982,6 +3985,7 @@
     "titre": "Grimmsnarl vs Mega Gardevoir… one hit could end it 🌑🔮 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamingchannel #videogames #gamergram #gamingislife #pokemontrainer"
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -5205,7 +5209,8 @@
      "message": "programmé pour 2026-12-30T01:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "relance_erreur": "Buffer a refusé le post : Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+   "statut": "publie",
    "story": {
     "id": "6b317b4a099bea9d0332df10",
     "message": "programmé pour 2026-12-30T02:00:00.000Z"
@@ -5483,6 +5488,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP186.mp4"
   },
   "EP187": {
+   "creneau": "2027-01-03T01:00:00+00:00",
    "creneau_prevu": "2027-01-03T01:00:00+00:00",
    "envoye_le": "2026-12-28T01:45:40.323340+00:00",
    "message_id": 1028,
@@ -5495,8 +5501,24 @@
     "titre": "30 Pokémon vs Giant Mesprit… a real coin flip 🔵🔴 #shorts",
     "youtube_description": "Two Pokémon walk into Fairy Garden. Only one Pokémon walks out.\n30 Pokémon vs Giant Mesprit with no type advantage either way. Honestly, anything can happen.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #videogames #gaming #pokemonfan #gamingislife #gamingchannel"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b349471f825697b2299fd8e",
+     "message": "programmé pour 2027-01-03T01:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b349470ea7c68aecbf618d4",
+     "message": "programmé pour 2027-01-03T01:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
+   "story": {
+    "id": "6b349473929979eff79d46d9",
+    "message": "programmé pour 2027-01-03T02:00:00.000Z"
+   },
    "test": false,
    "titre": "30 Pokémon vs Giant Mesprit… a real coin flip 🔵🔴 #shorts",
    "valide_le": "2026-12-28T09:46:18.600823+00:00",
