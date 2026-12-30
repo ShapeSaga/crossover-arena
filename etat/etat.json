@@ -37,7 +37,7 @@
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
   "relance-EP078": "2026-12-18T03:05:38.022067+00:00",
-  "relance-EP137": "2026-12-29T18:05:41.625449+00:00",
+  "relance-EP137": "2026-12-30T08:03:10.725048+00:00",
   "relance-EP178": "2026-12-30T05:19:49.152040+00:00",
   "stock-bas": "2026-12-27T13:25:48.639167+00:00",
   "story-EP029": "2026-11-25T01:05:45.492186+00:00",
@@ -144,6 +144,10 @@
     "EP029": {
      "id": "Lm89h9oBYBg",
      "statut": "private / 2026-12-31T00:00:00Z"
+    },
+    "EP030": {
+     "id": "4cezyz7adR0",
+     "statut": "private / 2026-12-31T20:00:00Z"
     }
    }
   },
@@ -170,6 +174,10 @@
     "EP175": {
      "id": "OZltPmSoNfs",
      "statut": "private / 2026-12-30T19:00:00Z"
+    },
+    "EP177": {
+     "id": "DDbO_nIJur8",
+     "statut": "private / 2026-12-31T19:00:00Z"
     }
    }
   },
@@ -196,6 +204,10 @@
     "EP152": {
      "id": "ICzl7hsx8ek",
      "statut": "private / 2026-12-30T20:00:00Z"
+    },
+    "EP153": {
+     "id": "2nQSqFrIST8",
+     "statut": "private / 2026-12-31T20:00:00Z"
     }
    }
   }
@@ -206,7 +218,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 3,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -4006,6 +4018,7 @@
     "titre": "Sneasler & Flygon vs Glaceon & Poliwrath… nobody's safe in this one 🥊❄️ #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nBoth sides can hit super effective here, so it's really about who lands it first.\n\nName a Pokémon that deserves way more love. Let's hear it 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gaming #gamingislife #gamergram #pokemontrainer #gamingchannel"
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -5512,7 +5525,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "story": {
@@ -5638,9 +5651,10 @@
     "youtube_description": "This battle in Sky Stadium had me on the edge of my seat.\nNeither side has the type edge, which makes this one a real coin flip.\n\nGive me a Pokémon you think nobody can beat. I'll put it to the test 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #gamingchannel #videogames #pokemonfan #gamingislife #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "30 Pokémon vs Giant Ogerpon… no type advantage, all skill 🔵🔴 #shorts",
+   "valide_le": "2026-12-30T08:03:07.756283+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP193.mp4"
   },
   "EP194": {
@@ -5657,7 +5671,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nGengar vs 29 Pokémon with no type advantage either way. Honestly, anything can happen.\n\nWhich 2 Pokémon should fight next? Drop your matchup in the comments, the most liked one gets made 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gengar #gamingchannel #videogames #pokemontrainer #gamergram #pokemonfan"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Gengar vs 29 Pokémon… pure power, no excuses 🔵🔴 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP194.mp4"
@@ -5676,7 +5690,7 @@
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nMetagross and Tyranitar can both punch through each other's defenses. One good hit could decide everything.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamergram #pokemontrainer #pokemonfan #gamingchannel #gamingislife #videogames"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Metagross vs Tyranitar… one hit could end it ⚙️🪨 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP195.mp4"
@@ -5684,7 +5698,11 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274145,
+  976274146,
+  976274147
+ ],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
