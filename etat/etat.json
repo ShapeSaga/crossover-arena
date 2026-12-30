@@ -238,7 +238,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 8,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5781,7 +5781,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -5811,7 +5811,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -5948,16 +5948,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274148,
-  976274149,
-  976274150,
-  976274151,
-  976274152,
-  976274153,
-  976274154,
-  976274155
- ],
+ "relais_a_confirmer": [],
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
