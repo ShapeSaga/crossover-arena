@@ -19,6 +19,7 @@
   "abandon-EP200-youtube": "2026-12-30T13:25:33.710960+00:00",
   "abandon-EP201-youtube": "2026-12-30T13:25:34.469505+00:00",
   "abandon-EP202-youtube": "2026-12-30T19:25:36.791978+00:00",
+  "abandon-EP203-youtube": "2026-12-31T17:25:36.928461+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2026-12-31T13:15:31.657218+00:00",
@@ -6004,6 +6005,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP202.mp4"
   },
   "EP203": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-02T17:00:00+00:00",
    "creneau_prevu": "2027-01-02T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:21.153032+00:00",
@@ -6025,7 +6029,7 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
    "statut": "valide",
    "test": false,
