@@ -112,7 +112,7 @@
  },
  "chaines_youtube": {
   "crossover": {
-   "surveille_le": "2026-12-31T19:44:04.601695+00:00",
+   "surveille_le": "2026-12-31T20:45:37.976898+00:00",
    "videos": {
     "EP134": {
      "id": "E7O4VHEnm68",
@@ -161,15 +161,11 @@
   "kevin": {
    "autorise_le": "2026-12-26T20:32:56.795979+00:00",
    "demande_le": null,
-   "surveille_le": "2026-12-31T19:44:12.515166+00:00",
+   "surveille_le": "2026-12-31T20:45:40.850442+00:00",
    "videos": {
     "EP004": {
      "id": "3J1h7GP9_NU",
-     "poses_yt": {
-      "le": "2026-12-31T19:44:12.799975+00:00",
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP005": {
      "debut": "2026-12-31T19:44:11.503829+00:00",
@@ -241,30 +237,19 @@
   "shape": {
    "autorise_le": "2026-12-26T20:32:45.132099+00:00",
    "demande_le": null,
-   "surveille_le": "2026-12-31T19:44:05.359313+00:00",
+   "surveille_le": "2026-12-31T20:45:39.028288+00:00",
    "videos": {
     "EP138": {
      "id": "t5UcOc2CsTc",
-     "poses_yt": {
-      "le": "2026-12-31T19:44:05.754628+00:00",
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP140": {
      "id": "Uc32bGkcMOo",
-     "poses_yt": {
-      "le": "2026-12-31T19:45:47.003633+00:00",
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP150": {
      "id": "Z1eB0JQ2pck",
-     "poses_yt": {
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP151": {
      "id": "60wu7HIT4s8",
@@ -272,7 +257,7 @@
     },
     "EP156": {
      "id": "RrONGXI7tpQ",
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP164": {
      "id": "aSzMCTNNSlI",
@@ -284,7 +269,7 @@
     },
     "EP168": {
      "id": "KWro2W4E0GM",
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP169": {
      "id": "YY4YL-Tl8lo",
@@ -292,7 +277,7 @@
     },
     "EP170": {
      "id": "93C6x1PLvqs",
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP171": {
      "id": "RI_LaE6CQ4k",
@@ -327,34 +312,27 @@
   "swamp": {
    "autorise_le": "2026-12-26T20:32:51.449427+00:00",
    "demande_le": null,
-   "surveille_le": "2026-12-31T19:44:07.385226+00:00",
+   "surveille_le": "2026-12-31T20:45:40.007300+00:00",
    "videos": {
     "EP107": {
      "id": "iRQ7uRDE60E",
-     "poses_yt": {
-      "le": "2026-12-31T19:44:07.742203+00:00",
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP109": {
+     "id": "Q3f9XHXiGXA",
+     "statut": "sorti par Buffer"
+    },
+    "EP119": {
      "id": "DPaJrEOV5_c",
-     "poses_yt": {
-      "le": "2026-12-31T19:45:48.777532+00:00",
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP142": {
      "id": "Kxp7HV5Sjjs",
-     "poses_yt": {
-      "n": 0
-     },
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP143": {
      "id": "1cJ4k5Rjqo8",
-     "statut": "retrouvé sur la chaîne"
+     "statut": "sorti par Buffer"
     },
     "EP145": {
      "id": "DW95epw5_WM",
