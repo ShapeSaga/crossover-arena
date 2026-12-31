@@ -105,14 +105,25 @@
   "yt-chaine-kevin": "2026-12-27T13:05:34.094608+00:00",
   "yt-chaine-shape": "2026-12-27T13:05:33.441790+00:00",
   "yt-chaine-swamp": "2026-12-28T22:05:39.270166+00:00",
-  "yt-droits": "2026-11-20T00:47:55.417648+00:00"
+  "yt-droits": "2026-11-20T00:47:55.417648+00:00",
+  "yt-droits-kevin": "2026-12-31T19:44:13.840310+00:00",
+  "yt-droits-shape": "2026-12-31T19:44:06.927536+00:00",
+  "yt-droits-swamp": "2026-12-31T19:44:09.258055+00:00"
  },
  "chaines_youtube": {
   "crossover": {
+   "surveille_le": "2026-12-31T19:44:04.601695+00:00",
    "videos": {
     "EP134": {
      "id": "E7O4VHEnm68",
      "statut": "public / uploaded"
+    },
+    "EP137": {
+     "debut": "2026-12-31T19:44:00.284936+00:00",
+     "envoye_le": "2026-12-31T19:44:01.139643+00:00",
+     "id": "JqZpC4fyqlU",
+     "sortie": "2027-01-01T11:00:00+00:00",
+     "statut": "private / 2027-01-01T11:00:00Z"
     },
     "EP178": {
      "id": "dUTIQzdwaBY",
@@ -143,7 +154,23 @@
   "kevin": {
    "autorise_le": "2026-12-26T20:32:56.795979+00:00",
    "demande_le": null,
+   "surveille_le": "2026-12-31T19:44:12.515166+00:00",
    "videos": {
+    "EP004": {
+     "id": "3J1h7GP9_NU",
+     "poses_yt": {
+      "le": "2026-12-31T19:44:12.799975+00:00",
+      "n": 0
+     },
+     "statut": "retrouvé sur la chaîne"
+    },
+    "EP005": {
+     "debut": "2026-12-31T19:44:11.503829+00:00",
+     "envoye_le": "2026-12-31T19:44:12.238069+00:00",
+     "id": "vTED_p3tygM",
+     "sortie": "2027-01-01T11:00:00+00:00",
+     "statut": "private / 2027-01-01T11:00:00Z"
+    },
     "EP006": {
      "id": "g7mmmLc37vc",
      "statut": "private / 2026-12-27T20:00:00Z"
@@ -197,10 +224,31 @@
   "shape": {
    "autorise_le": "2026-12-26T20:32:45.132099+00:00",
    "demande_le": null,
+   "surveille_le": "2026-12-31T19:44:05.359313+00:00",
    "videos": {
+    "EP138": {
+     "id": "t5UcOc2CsTc",
+     "poses_yt": {
+      "le": "2026-12-31T19:44:05.754628+00:00",
+      "n": 0
+     },
+     "statut": "retrouvé sur la chaîne"
+    },
+    "EP140": {
+     "id": "Uc32bGkcMOo",
+     "statut": "retrouvé sur la chaîne"
+    },
+    "EP150": {
+     "id": "Z1eB0JQ2pck",
+     "statut": "retrouvé sur la chaîne"
+    },
     "EP151": {
      "id": "60wu7HIT4s8",
      "statut": "public / uploaded"
+    },
+    "EP156": {
+     "id": "RrONGXI7tpQ",
+     "statut": "retrouvé sur la chaîne"
     },
     "EP164": {
      "id": "aSzMCTNNSlI",
@@ -210,9 +258,17 @@
      "id": "tswTMmR7E9Y",
      "statut": "private / 2027-01-01T19:00:00Z"
     },
+    "EP168": {
+     "id": "KWro2W4E0GM",
+     "statut": "retrouvé sur la chaîne"
+    },
     "EP169": {
      "id": "YY4YL-Tl8lo",
      "statut": "private / 2026-12-27T19:00:00Z"
+    },
+    "EP170": {
+     "id": "93C6x1PLvqs",
+     "statut": "retrouvé sur la chaîne"
     },
     "EP171": {
      "id": "RI_LaE6CQ4k",
@@ -247,7 +303,28 @@
   "swamp": {
    "autorise_le": "2026-12-26T20:32:51.449427+00:00",
    "demande_le": null,
+   "surveille_le": "2026-12-31T19:44:07.385226+00:00",
    "videos": {
+    "EP107": {
+     "id": "iRQ7uRDE60E",
+     "poses_yt": {
+      "le": "2026-12-31T19:44:07.742203+00:00",
+      "n": 0
+     },
+     "statut": "retrouvé sur la chaîne"
+    },
+    "EP109": {
+     "id": "DPaJrEOV5_c",
+     "statut": "retrouvé sur la chaîne"
+    },
+    "EP142": {
+     "id": "Kxp7HV5Sjjs",
+     "statut": "retrouvé sur la chaîne"
+    },
+    "EP143": {
+     "id": "1cJ4k5Rjqo8",
+     "statut": "retrouvé sur la chaîne"
+    },
     "EP145": {
      "id": "DW95epw5_WM",
      "statut": "public / uploaded"
@@ -4586,6 +4663,7 @@
    "creneau": "2026-12-26T20:00:00+00:00",
    "creneau_prevu": "2026-12-26T20:00:00+00:00",
    "envoye_le": "2026-12-23T11:55:42.230511+00:00",
+   "grille_yt": true,
    "message_id": 772,
    "meta": {
     "hashtags": [],
@@ -4708,6 +4786,7 @@
    "creneau": "2026-12-29T20:00:00+00:00",
    "creneau_prevu": "2026-12-29T20:00:00+00:00",
    "envoye_le": "2026-12-23T23:25:55.286401+00:00",
+   "grille_yt": true,
    "message_id": 793,
    "meta": {
     "hashtags": [],
@@ -5349,6 +5428,7 @@
    "creneau": "2026-12-30T20:00:00+00:00",
    "creneau_prevu": "2026-12-30T20:00:00+00:00",
    "envoye_le": "2026-12-27T23:15:40.873019+00:00",
+   "grille_yt": true,
    "message_id": 988,
    "meta": {
     "hashtags": [],
@@ -5968,6 +6048,7 @@
    "creneau": "2026-12-31T17:00:00+00:00",
    "creneau_prevu": "2026-12-31T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:11.790217+00:00",
+   "grille_yt": true,
    "message_id": 1117,
    "meta": {
     "genre": "enigme",
