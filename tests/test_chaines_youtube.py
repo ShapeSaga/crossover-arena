@@ -35,6 +35,7 @@ class Faux:
     def __init__(self):
         self.headers, self.kv, self.messages, self.ouvertures, self.envois, self.poses = {}, {}, [], [], [], []
         self.titre, self.refus, self.coupure, self.en_ligne = {}, False, False, []
+        self.visible, self.sans_droit = False, False
         self.depots = {d: {"EP001": fiche()} for d in ("shape-saga", "swamp-replay", "kevin-got-cooked")}
 
     def request(self, methode, url, **kw):
@@ -67,7 +68,11 @@ class Faux:
             return Rep({"items": [{"snippet": {"title": a, "publishedAt": b, "resourceId": {"videoId": "DEJA"}}} for a, b in self.en_ligne]})
         if "releases/download" in url:
             return Rep({}, contenu=b"mp4")
+        if "i.ytimg.com" in url:
+            return Rep({}, 200 if self.visible else 404)
         if "thumbnails/set" in url:
+            if self.sans_droit:
+                return Rep({"error": "The authenticated user doesn't have permissions to upload and set custom video thumbnails."}, 403)
             self.poses.append(kw["params"]["videoId"]); return Rep({})
         if "upload/youtube/v3/videos" in url:
             if self.refus:
@@ -84,6 +89,7 @@ class Faux:
 def monde(tmp_path, monkeypatch):
     monkeypatch.setenv("YOUTUBE_CLIENT_ID", "cid"); monkeypatch.setenv("YOUTUBE_CLIENT_SECRET", "GOCSPX-secret")
     monkeypatch.setattr(Orchestrateur, "adresse_relais", lambda self: RELAIS)
+    monkeypatch.setattr(chaines_youtube, "extraire", lambda video, seconde: b"image a %.1f" % seconde)
     s, t = Faux(), [T0]
     o = Orchestrateur(config=charger_config(), secrets=Secrets("tok", "42", "buf", "ghp", "ShapeSaga/crossover-arena"),
                       etat=Etat(tmp_path / "etat.json"), session=s, maintenant=lambda: t[0], dossier_episodes=tmp_path)
@@ -118,7 +124,7 @@ def test_crossover_utilise_l_autorisation_deja_donnee(monde):
     o, s, _ = monde
     s.depots = {k: {} for k in s.depots}
     o.etat.episodes.update(EP1=fiche(), EP2=fiche(youtube_direct="public"), EP3=fiche(abandon=None),
-                           EP4=fiche((T0 + timedelta(days=3)).isoformat()), EP5=fiche((T0 - timedelta(hours=13)).isoformat()),
+                           EP4=fiche((T0 + timedelta(days=3)).isoformat()), EP5=fiche((T0 - timedelta(hours=49)).isoformat()),
                            EP6=fiche((T0 - timedelta(hours=1)).isoformat()), EP7=fiche(statut="envoye"))
     chaines_youtube.cycle(o); chaines_youtube.cycle(o)
     assert s.envois == ["cross", "cross"] and s.poses == ["V1", "V2"]
@@ -187,7 +193,7 @@ def test_short_rate_par_buffer_part_en_direct_une_fois(monde):
     s.en_ligne = [("The Duck", "2026-12-27T19:01:00Z")]
     chaines_youtube.cycle(o)
     assert s.envois == ["shape"]
-    assert o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP002"] == {"id": "DEJA", "statut": "sorti par Buffer"}
+    assert o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP002"].items() >= {"id": "DEJA", "statut": "sorti par Buffer"}.items()
 
 
 def test_instagram_en_attente_ne_bloque_pas_youtube(monde):
@@ -197,3 +203,79 @@ def test_instagram_en_attente_ne_bloque_pas_youtube(monde):
     o.etat.episodes.update(EP1=fiche(statut="valide"), EP2=fiche(statut="valide", abandon=None))
     chaines_youtube.cycle(o); chaines_youtube.cycle(o)
     assert s.envois == ["cross"] and set(o.etat.donnees["chaines_youtube"]["crossover"]["videos"]) == {"EP1"}
+
+
+# ---------------------------------------------------------------------- 31/12 : miniatures des 4 chaînes, vidéos absentes
+def seule_shape(monde, **episodes):
+    o, s, t = monde
+    s.kv["refreshshape"] = "RTsecret-shape"
+    s.depots = {k: {} for k in s.depots}
+    s.depots["shape-saga"] = episodes
+    o.etat.donnees["chaines_youtube"] = {"shape": {"autorise_le": T0.isoformat()}}
+    return o, s, t
+
+
+def test_miniature_des_autres_chaines_posee_puis_controlee(monde):
+    o, s, t = seule_shape(monde, EP001=fiche())
+    chaines_youtube.cycle(o)
+    assert s.envois == ["shape"] and not s.poses                                # YouTube traite encore la vidéo
+    t[0] += timedelta(minutes=25); chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.poses == ["V1"]
+    t[0] = datetime.fromisoformat(SOIR) + timedelta(minutes=25); s.visible = True
+    s.en_ligne = [("The Duck", SOIR)]
+    chaines_youtube.cycle(o)
+    assert o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP001"]["grille_yt"] is True and s.poses == ["V1"]
+
+
+def test_chaine_sans_droit_aux_miniatures_une_seule_alerte(monde):
+    o, s, t = seule_shape(monde, EP001=fiche())
+    s.sans_droit = True
+    for _ in range(4):
+        chaines_youtube.cycle(o); t[0] += timedelta(minutes=25)
+    assert len([m for m in s.messages if "numéro de téléphone" in m["text"]]) == 1
+
+
+def test_envoi_coupe_repart_seulement_si_absent_de_la_chaine(monde):
+    o, s, t = seule_shape(monde, EP001=fiche())
+    s.coupure = True
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["shape"]
+    s.coupure = False; t[0] += timedelta(hours=1)
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert s.envois == ["shape", "shape"]                                       # la chaîne confirme qu'elle n'y est pas
+
+
+def test_envoi_coupe_mais_arrive_n_est_pas_renvoye(monde):
+    o, s, t = seule_shape(monde, EP001=fiche())
+    s.coupure = True
+    chaines_youtube.cycle(o)
+    s.en_ligne = [("The Duck", T0.isoformat())]
+    for _ in range(4):
+        t[0] += timedelta(hours=1); chaines_youtube.cycle(o)
+    assert s.envois == ["shape"] and o.etat.donnees["chaines_youtube"]["shape"]["videos"]["EP001"]["id"] == "DEJA"
+
+
+def test_robot_en_panne_deux_jours_video_rattrapee(monde):
+    o, s, t = seule_shape(monde, EP001=fiche())
+    t[0] = datetime.fromisoformat(SOIR) + timedelta(hours=40)
+    chaines_youtube.cycle(o)
+    assert s.envois == ["shape"]
+
+
+def test_video_disparue_alerte_une_fois(monde):
+    o, s, t = seule_shape(monde, EP001=fiche())
+    chaines_youtube.cycle(o)
+    avant = len(s.messages)
+    for h in (2, 3.5, 5):
+        t[0] = datetime.fromisoformat(SOIR) + timedelta(hours=h); chaines_youtube.cycle(o)
+    assert len([m for m in s.messages[avant:] if "pas sorti sur YouTube" in m["text"]]) == 1 and s.envois == ["shape"]
+
+
+def test_rattraper_une_ancienne_video_a_l_heure_choisie_une_fois(monde):
+    o, s, t = seule_shape(monde, EP001=fiche((T0 - timedelta(days=4)).isoformat(), programme={"youtube": {"id": "b"}}, abandon=None))
+    for r in o.conf["publication"]["youtube_chaines"]:
+        r["rattraper"] = {"EP001": "2026-12-27T11:00:00+00:00"} if r.get("cle") == "shape" else {}
+    for _ in range(3):
+        chaines_youtube.cycle(o)
+    assert s.envois == ["shape"] and s.ouvertures[0][1]["status"]["publishAt"] == "2026-12-27T11:00:00Z"
+    assert not s.poses and s.depots["shape-saga"]["EP001"]["creneau"].startswith("2026-12-2")

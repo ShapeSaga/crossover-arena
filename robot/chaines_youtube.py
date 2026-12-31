@@ -18,16 +18,21 @@ from . import planning
 from .etat import PROGRAMME, PUBLIE, VALIDE
 from .reseau import requete
 from .telegram_bot import echapper
-from .youtube import REDEMANDER, MiniaturesYouTube
+from .youtube import FENETRE, REDEMANDER, MiniaturesYouTube
 
 log = logging.getLogger(__name__)
 API = "https://www.googleapis.com"
 AVANCE = timedelta(hours=36)
-RETARD_MAX = timedelta(hours=12)     # créneau passé depuis plus longtemps : on laisse tomber
+RETARD_MAX = timedelta(hours=48)     # robot en panne : les vidéos des 2 derniers jours sont rattrapées
 # 28/12/2026 : Buffer gratuit ne publie plus les Shorts tout seul (status.buffer.com). Un Short confié à Buffer et absent de la
 # chaîne 20 min après son heure part donc en direct. Si Buffer remarche, il est trouvé sur la chaîne et rien n'est renvoyé.
 ATTENTE_BUFFER = timedelta(minutes=20)
-RATTRAPAGE_BUFFER = timedelta(hours=24)
+RATTRAPAGE_BUFFER = RETARD_MAX
+# Surveillance (31/12/2026) : 12 vidéos n'étaient jamais sorties sur YouTube sans que personne ne le voie. Toutes les heures, chaque
+# vidéo dont l'heure est passée est cherchée sur la vraie chaîne : envoi coupé et absent = renvoyé, sinon alerte Telegram.
+SURVEILLANCE = timedelta(minutes=55)
+DELAI_SORTIE = timedelta(minutes=90)
+RENVOIS_MAX = 2
 ESSAIS_MAX = 3                       # ouvertures d'envoi refusées (aucune vidéo créée) avant d'abandonner
 ENVOIS_PAR_PASSAGE = 4
 MAUVAISE_CHAINE = ("eniJuhu0L40", "968shVpK8g8", "wVcs9kOld_4")   # 26/12 : envoyées par erreur sur Crossover, à renvoyer sur leur chaîne
@@ -37,12 +42,32 @@ def _nu(t: str) -> str:
     return re.sub(r"[^a-z0-9]", "", (t or "").casefold())
 
 
+def extraire(video: bytes, seconde: float) -> bytes | None:
+    """Une image de la vidéo, en JPEG (YouTube : 2 Mo au plus)."""
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    import imageio_ffmpeg
+    with tempfile.TemporaryDirectory() as d:
+        source, image = Path(d) / "v.mp4", Path(d) / "i.jpg"
+        source.write_bytes(video)
+        for t in (seconde, 0):                                           # seconde au-delà de la fin : première image
+            subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-ss", str(t), "-i", str(source), "-frames:v", "1",
+                            "-q:v", "3", str(image)], timeout=120, check=False)
+            if image.exists() and image.stat().st_size:
+                return image.read_bytes()
+    return None
+
+
 class ChaineYouTube(MiniaturesYouTube):
     """Une chaîne. « cle » vide = Crossover Arena, avec l'autorisation déjà donnée pour les miniatures."""
 
     def __init__(self, orch, reglages: dict):
         super().__init__(orch)
         self.cle, self.nom, self.depot = reglages.get("cle") or "", reglages["nom"], reglages.get("depot") or ""
+        self.rattraper = reglages.get("rattraper") or {}                 # {épisode: nouvelle heure} : vidéos jamais sorties
+        self._episodes: dict | None = None
         self.memo = orch.etat.donnees.setdefault("chaines_youtube", {}).setdefault(self.cle or "crossover", {})
         self.videos = self.memo.setdefault("videos", {})
 
@@ -98,15 +123,99 @@ class ChaineYouTube(MiniaturesYouTube):
         return requete(self.session, "GET", f"https://raw.githubusercontent.com/{self.depot}/main/{fichier}",
                        etiquette=f"{self.nom} {fichier}").content.decode("utf-8")
 
-    def a_envoyer(self) -> list[tuple[str, dict]]:
+    def episodes(self) -> dict:
         import json
+        if self._episodes is None:
+            self._episodes = json.loads(self.lire("etat/etat.json"))["episodes"] if self.depot else self.o.etat.episodes
+        return self._episodes
+
+    def a_envoyer(self) -> list[tuple[str, dict]]:
         t = self.o.maintenant()
-        episodes = json.loads(self.lire("etat/etat.json"))["episodes"] if self.depot else self.o.etat.episodes
+        episodes = {cle: dict(f, creneau=self.rattraper[cle]) if cle in self.rattraper else f for cle, f in self.episodes().items()}
         return [(cle, f) for cle, f in sorted(episodes.items(), key=lambda x: x[1].get("creneau") or "")
                 if f.get("statut") in (VALIDE, PROGRAMME, PUBLIE) and not f.get("test") and not f.get("youtube_direct")
                 and not ((self.videos.get(cle) or {}).get("statut") and self.videos[cle].get("id") not in MAUVAISE_CHAINE)
                 and f.get("creneau") and f.get("video_url") and f.get("meta") and not f.get("nettoye")
-                and self.a_l_heure(f, t - datetime.fromisoformat(f["creneau"]))]
+                and (-AVANCE <= t - datetime.fromisoformat(f["creneau"]) <= RETARD_MAX if cle in self.rattraper
+                     else self.a_l_heure(f, t - datetime.fromisoformat(f["creneau"])))]
+
+    # ------------------------------------------------------------------ miniatures des autres chaînes
+    def couverture(self, cle: str) -> bytes | None:
+        """Shape Saga, Swamp, Kevin : la même image que sur Instagram et TikTok (« miniature_s »), prise dans la vidéo."""
+        if not self.depot:
+            return super().couverture(cle)
+        f = self.episodes().get(cle) or {}
+        if not f.get("video_url"):
+            return None
+        video = requete(self.session, "GET", f["video_url"], timeout=300, etiquette="Vidéo hébergée").content
+        return extraire(video, float((f.get("meta") or {}).get("miniature_s", 1.5)))
+
+    def entrees_grille(self):
+        if not self.depot:
+            return super().entrees_grille()
+        sortie = []
+        for cle, v in sorted(self.videos.items()):
+            f = self.episodes().get(cle) or {}
+            if v.get("id") and v["id"] not in MAUVAISE_CHAINE and f.get("creneau") and f.get("video_url") and not f.get("nettoye"):
+                sortie.append((cle, v, v["id"], datetime.fromisoformat(v.get("sortie") or f["creneau"]), v.get("envoye_le")))
+        return sortie
+
+    # ------------------------------------------------------------------ surveillance
+    def surveiller(self, jeton: str) -> None:
+        """Chaque vidéo dont l'heure est passée est-elle vraiment sur la chaîne, et publique ?"""
+        t, h = self.o.maintenant(), {"Authorization": f"Bearer {jeton}"}
+        ch = requete(self.session, "GET", f"{API}/youtube/v3/channels", params={"part": "contentDetails", "mine": "true"},
+                     headers=h, etiquette="YouTube chaîne").json()
+        pl = requete(self.session, "GET", f"{API}/youtube/v3/playlistItems", headers=h, etiquette="YouTube vidéos",
+                     params={"part": "snippet,status", "maxResults": 50,
+                             "playlistId": ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]}).json()
+        vues = {i["snippet"]["resourceId"]["videoId"]: i for i in pl["items"]}
+        prises = {x.get("id") for x in self.videos.values()} | {f.get("youtube_id") for f in self.episodes().values()}
+        for cle, f in sorted(self.episodes().items()):
+            v = self.videos.get(cle) or {}
+            if f.get("statut") not in (VALIDE, PROGRAMME, PUBLIE) or f.get("test") or not f.get("creneau") or not f.get("meta"):
+                continue
+            sortie = datetime.fromisoformat(v.get("sortie") or self.rattraper.get(cle) or f["creneau"])
+            retard, vid = t - sortie, v.get("id") or f.get("youtube_id")
+            if retard > FENETRE:
+                continue
+            if not vid:                                                  # sortie par Buffer, ou envoi coupé mais bien arrivé
+                titre = _nu(f["meta"]["titre"])[:60]
+                marge = timedelta(hours=1) if self.par_buffer(f) and not v else AVANCE + timedelta(hours=1)
+                vid = next((x for x, i in vues.items() if x not in prises and _nu(i["snippet"]["title"])[:60] == titre and
+                            sortie - marge <= datetime.fromisoformat(i["snippet"]["publishedAt"].replace("Z", "+00:00"))
+                            <= sortie + RETARD_MAX), None)
+                if vid and (v or self.par_buffer(f)):
+                    self.videos.setdefault(cle, {}).update(id=vid, statut="retrouvé sur la chaîne")
+                    prises.add(vid)
+            if not vid and v.get("statut"):                              # envoi coupé, et la chaîne confirme qu'il n'est pas arrivé
+                # sans « debut », YouTube avait refusé l'ouverture (panne, quota) : aucune vidéo créée, on peut toujours réessayer
+                if not v.get("debut") or (t - datetime.fromisoformat(v["debut"]) >= SURVEILLANCE and v.get("renvois", 0) < RENVOIS_MAX):
+                    self.videos[cle] = {"renvois": v.get("renvois", 0) + 1}
+                    log.warning("%s %s : envoi jamais arrivé, il repart", self.nom, cle)
+                    continue
+            if not DELAI_SORTIE <= retard <= RETARD_MAX:
+                continue
+            if not vid or vid not in vues:
+                self.o.alerter(f"yt-absente-{self.cle}{cle}", f"{self.nom} {cle} n'est pas sorti sur YouTube, à regarder avec Claude.")
+            elif (vues[vid].get("status") or {}).get("privacyStatus", "public") != "public":
+                self.o.alerter(f"yt-privee-{self.cle}{cle}", f"{self.nom} {cle} est resté privé sur YouTube : https://youtube.com/shorts/{vid}")
+        self.memo["surveille_le"] = t.isoformat()
+
+    def suivre(self, relais: str, jeton: str | None = None) -> None:
+        """Après les envois : surveillance (1 fois par heure) puis miniatures des 3 autres chaînes."""
+        t, der = self.o.maintenant(), self.memo.get("surveille_le")
+        due = not der or t - datetime.fromisoformat(der) >= SURVEILLANCE
+        grille = bool(self.depot) and any(not v.get("grille_yt") and t <= s + FENETRE for _, v, _, s, _ in self.entrees_grille())
+        if not (due or grille) or (self.cle and not self.memo.get("autorise_le")):
+            return
+        jeton = jeton or self.acces_chaine(relais)
+        if not jeton:
+            return
+        if due:
+            self.surveiller(jeton)
+        if self.depot:                                                   # Crossover : fait par MiniaturesYouTube.cycle
+            self.controler_grille(jeton)
 
     @staticmethod
     def par_buffer(f: dict) -> bool:
@@ -171,7 +280,7 @@ class ChaineYouTube(MiniaturesYouTube):
             log.error("Ouverture %s : %s", nom, detail(exc))
             self.o.alerter(f"yt-ouv-{self.cle}-{cle}", f"{nom} : YouTube refuse l'envoi. {detail(exc)}")
             return
-        v["statut"] = "en cours"
+        v.update(statut="en cours", debut=self.o.maintenant().isoformat(), sortie=f["creneau"])
         self.o.etat.sauvegarder()
         try:
             r = requete(self.session, "PUT", adresse, data=video, timeout=600, tentatives=1, etiquette="YouTube envoi",
@@ -227,6 +336,8 @@ def cycle(orch) -> None:
         try:                                                             # une chaîne en panne ne bloque pas les autres
             n, manque = c.servir(relais, place)
             place -= n
+            if not manque:
+                c.suivre(relais)
             if manque:
                 manquantes.append(c)
         except Exception as exc:  # noqa: BLE001

@@ -42,6 +42,7 @@ RELANCES_MAX = 3
 GRILLE = "https://i.ytimg.com/vi/{}/sardefault.jpg"
 TRAITEMENT_YT = timedelta(minutes=20)    # laissé à YouTube entre deux poses
 POSES_MAX = 8
+POSES_PAR_PASSAGE = 6                    # par chaîne
 FENETRE = timedelta(days=9)          # les couvertures restent 10 jours dans la release
 
 
@@ -51,6 +52,8 @@ def _norm(t: str) -> str:
 
 
 class MiniaturesYouTube:
+    cle, nom = "", "Crossover Arena"
+
     def __init__(self, orch):
         self.o = orch
         self.client_id = (os.environ.get("YOUTUBE_CLIENT_ID") or "").strip()
@@ -171,6 +174,9 @@ class MiniaturesYouTube:
     def relancer(self, cle: str, f: dict) -> bool:
         """Buffer n'a pas publié le Short : on le reprogramme chez Buffer au prochain créneau libre (même titre, même texte).
         Pas « tout de suite » : Buffer refuse plus de 2 Shorts YouTube par jour, et les créneaux du jour sont déjà pris."""
+        directs = ((self.o.etat.donnees.get("chaines_youtube") or {}).get("crossover") or {}).get("videos") or {}
+        if directs.get(cle):                    # déjà confiée à l'envoi direct : une relance chez Buffer ferait un doublon
+            return False
         n = f.get("relances_yt", 0)
         if n >= RELANCES_MAX or not f.get("video_url") or f.get("nettoye") or not f.get("meta"):
             return False
@@ -227,39 +233,59 @@ class MiniaturesYouTube:
                 params={"videoId": video_id, "uploadType": "media"}, data=image,
                 headers={"Authorization": f"Bearer {jeton}", "Content-Type": "image/jpeg"}, etiquette="YouTube miniature")
 
+    def entrees_grille(self) -> list[tuple[str, dict, str, datetime, str | None]]:
+        """(épisode, mémoire du contrôle, adresse du Short, heure de sortie, heure d'envoi) des vidéos à contrôler."""
+        directs = ((self.o.etat.donnees.get("chaines_youtube") or {}).get("crossover") or {}).get("videos") or {}
+        sortie = []
+        for cle, f in sorted(self.o.etat.episodes.items()):
+            v = directs.get(cle) or {}
+            vid = f.get("youtube_id") or v.get("id")
+            if vid and f.get("creneau") and not f.get("test") and not f.get("nettoye"):
+                sortie.append((cle, f, vid, datetime.fromisoformat(v["sortie"]) if v.get("sortie") else self.heure_yt(f), v.get("envoye_le")))
+        return sortie
+
     def controler_grille(self, jeton: str) -> None:
         """Chaque Short dont on connaît l'adresse : miniature reposée une fois avant la sortie, puis contrôlée et reposée
         jusqu'à ce qu'elle soit vraiment dans la grille des Shorts."""
-        t = self.o.maintenant()
-        directs = ((self.o.etat.donnees.get("chaines_youtube") or {}).get("crossover") or {}).get("videos") or {}
-        for cle, f in sorted(self.o.etat.episodes.items()):
-            vid = f.get("youtube_id") or (directs.get(cle) or {}).get("id")
-            if not vid or f.get("test") or f.get("grille_yt") or f.get("nettoye") or not f.get("creneau"):
+        t, poses = self.o.maintenant(), 0
+        for cle, f, vid, sortie, envoi in self.entrees_grille():
+            if f.get("grille_yt") or t > sortie + FENETRE:
                 continue
-            sortie, memo = self.heure_yt(f), f.setdefault("poses_yt", {"n": 0})
-            if t > sortie + FENETRE or (memo.get("le") and t < datetime.fromisoformat(memo["le"]) + TRAITEMENT_YT):
+            memo = f.setdefault("poses_yt", {"n": 0})
+            if memo.get("le") and t < datetime.fromisoformat(memo["le"]) + TRAITEMENT_YT:
                 continue
             try:
                 if t < sortie:                              # encore privée : une seule pose, le contrôle viendra après la sortie
-                    envoi = (directs.get(cle) or {}).get("envoye_le")
                     if memo["n"] or (envoi and t < datetime.fromisoformat(envoi) + TRAITEMENT_YT):
                         continue
                 elif requete(self.session, "GET", GRILLE.format(vid), params={"t": int(t.timestamp())}, accepter=(404,),
                              etiquette="Miniature affichée").status_code == 200:
                     f["grille_yt"] = True
-                    log.info("Miniature visible dans la grille des Shorts : %s (%s)", cle, vid)
+                    log.info("Miniature visible dans la grille des Shorts : %s %s (%s)", self.nom, cle, vid)
                     continue
                 if memo["n"] >= POSES_MAX:
-                    self.o.alerter(f"yt-grille-{cle}", f"{cle} : la miniature ne s'affiche toujours pas dans la grille des Shorts. "
-                                   f"https://youtube.com/shorts/{vid}")
+                    self.o.alerter(f"yt-grille-{self.cle}{cle}", f"{self.nom} {cle} : la miniature ne s'affiche toujours pas dans la "
+                                   f"grille des Shorts. https://youtube.com/shorts/{vid}")
                     continue
+                if poses >= POSES_PAR_PASSAGE:
+                    break
+                poses += 1
                 memo.update(n=memo["n"] + 1, le=t.isoformat())
                 image = self.couverture(cle)
                 if image:
                     self.poser(jeton, vid, image)
-                    log.info("Miniature reposée : %s (%s), essai %d", cle, vid, memo["n"])
+                    log.info("Miniature reposée : %s %s (%s), essai %d", self.nom, cle, vid, memo["n"])
+                else:
+                    log.warning("Miniature %s %s : couverture introuvable", self.nom, cle)
             except Exception as exc:  # noqa: BLE001  (une vidéo effacée ne bloque pas les autres)
-                log.warning("Miniature %s : %s", cle, self.masquer(f"{exc} {getattr(exc, 'corps', '')}")[:300])
+                corps = str(getattr(exc, "corps", ""))
+                log.warning("Miniature %s %s : %s", self.nom, cle, self.masquer(f"{exc} {corps}")[:300])
+                if "permissions to upload and set custom video thumbnails" in corps:
+                    memo["n"] -= 1
+                    self.o.alerter(f"yt-droits-{self.cle}", f"Miniatures {self.nom} bloquées : dans YouTube Studio de cette chaîne, "
+                                   "Paramètres → Chaîne → Accès aux fonctionnalités → valider le numéro de téléphone. "
+                                   "Le robot réessaie tout seul ensuite.")
+                    return
 
     # ------------------------------------------------------------------ envoi direct (sans Buffer)
     def envoyer(self, jeton: str, f: dict) -> dict:
