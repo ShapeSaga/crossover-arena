@@ -188,6 +188,9 @@
     },
     "EP023": {
      "id": "10idSVDAGc4",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "private / 2026-12-28T00:00:00Z"
     },
     "EP024": {
@@ -251,6 +254,9 @@
     },
     "EP150": {
      "id": "Z1eB0JQ2pck",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "retrouvé sur la chaîne"
     },
     "EP151": {
@@ -334,6 +340,9 @@
     },
     "EP142": {
      "id": "Kxp7HV5Sjjs",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "retrouvé sur la chaîne"
     },
     "EP143": {
@@ -6262,6 +6271,11 @@
    "valide_le": "2026-12-30T13:05:37.265639+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP207.mp4"
   }
+ },
+ "miniatures_refusees": {
+  "Kevin Got Cooked": "2026-12-31T19:46:22.357923+00:00",
+  "Shape Saga": "2026-12-31T19:46:19.526227+00:00",
+  "Swamp Replay": "2026-12-31T19:46:20.931378+00:00"
  },
  "offset": 0,
  "pause": false,
