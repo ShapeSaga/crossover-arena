@@ -165,6 +165,9 @@
    "videos": {
     "EP004": {
      "id": "3J1h7GP9_NU",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "sorti par Buffer"
     },
     "EP005": {
@@ -241,6 +244,9 @@
    "videos": {
     "EP138": {
      "id": "t5UcOc2CsTc",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "sorti par Buffer"
     },
     "EP140": {
@@ -316,6 +322,9 @@
    "videos": {
     "EP107": {
      "id": "iRQ7uRDE60E",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "sorti par Buffer"
     },
     "EP109": {
@@ -6272,9 +6281,9 @@
   }
  },
  "miniatures_refusees": {
-  "Kevin Got Cooked": "2026-12-31T19:46:22.357923+00:00",
-  "Shape Saga": "2026-12-31T19:46:19.526227+00:00",
-  "Swamp Replay": "2026-12-31T19:46:20.931378+00:00"
+  "Kevin Got Cooked": "2026-12-31T21:51:02.484578+00:00",
+  "Shape Saga": "2026-12-31T21:50:57.971838+00:00",
+  "Swamp Replay": "2026-12-31T21:50:59.746345+00:00"
  },
  "offset": 0,
  "pause": false,
