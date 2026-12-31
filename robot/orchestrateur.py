@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import re
 import traceback
 from datetime import datetime, time, timedelta, timezone
 from pathlib import Path
@@ -27,6 +28,7 @@ log = logging.getLogger(__name__)
 MAX_YOUTUBE_JOUR = 2                    # limite Buffer (offre gratuite) : 2 Shorts YouTube par jour et par chaîne
 STOCK_ALERTE = 4                         # créneaux vides (sur 7 jours) sans vidéo prête -> alerte Telegram
 STORY_APRES = timedelta(hours=1)       # story Instagram « NEW REEL » après le Reel
+RESEAUX = ("instagram", "tiktok")        # leur couverture est une image de la vidéo
 NOMS = {"tiktok": "TikTok", "youtube": "YouTube", "instagram": "Instagram"}
 META = ("id", "titre", "legende", "youtube_description", "hashtags", "miniature_s", "sondage", "test", "genre")
 # Offre gratuite : 10 posts en attente par réseau. Sur Instagram, 2 jours = 4 combats + 2 énigmes + les stories du lendemain (2 ou 3).
@@ -63,7 +65,7 @@ class Orchestrateur:
         self.session = session
         self.maintenant = maintenant or (lambda: datetime.now(timezone.utc))
         self.dossier = Path(dossier_episodes) if dossier_episodes else RACINE / "episodes"
-        self._bot = self._publieurs = self._heberg = None
+        self._bot = self._publieurs = self._heberg = self._reseaux = None
 
     # ------------------------------------------------------------------ outils
     @property
@@ -411,11 +413,55 @@ class Orchestrateur:
         texte = self.legende(ep)
         if plateforme == "youtube":
             texte = self.appel(ep, f"{ep.get('youtube_description') or ep.get('legende', '')}\n\n{' '.join(tags)}".strip())
+        reseaux = self.version_reseaux(cle, ep) if plateforme in RESEAUX else None
         return Publication(cle=f"{cle}-{plateforme}", episode_id=cle, plateforme=plateforme, date=date, texte=texte,
-                           titre=(ep.get("titre") or cle)[:100], hashtags=tags, video_url=f["video_url"],
+                           titre=(ep.get("titre") or cle)[:100], hashtags=tags, video_url=reseaux or f["video_url"],
                            contenu_ia=bool(self.conf["publication"]["contenu_ia"]), brouillon=bool(f.get("test")),
-                           miniature_ms=int(float(ep.get("miniature_s", 1.5)) * 1000),
+                           miniature_ms=1 if reseaux else int(float(ep.get("miniature_s", 1.5)) * 1000),   # 1 et pas 0 : toujours la 1re image
                            premier_commentaire=(ep.get("sondage") or {}).get("commentaire", ""))
+
+    def version_reseaux(self, cle: str, ep: dict) -> str | None:
+        """Énigme : adresse de {cle}_reseaux.mp4 (la miniature néon en toute 1re image, 1/60 s), pour Instagram et TikTok.
+        Ils ne prennent qu'une image de la vidéo comme couverture. YouTube garde {cle}.mp4, sans cette image (31/12, Chahine)."""
+        if planning.genre(ep) != "enigme":
+            return None
+        if self._reseaux is None:
+            try:
+                self._reseaux = {a["name"]: a["browser_download_url"] for a in self.hebergeur.lister()
+                                 if a["name"].endswith("_reseaux.mp4") and a.get("state", "uploaded") == "uploaded"}
+            except Exception as exc:  # noqa: BLE001  (une énigme sans miniature vaut mieux que pas d'énigme)
+                log.warning("Versions Instagram/TikTok : liste des fichiers indisponible (%s)", exc)
+                return None
+        return self._reseaux.get(f"{cle}_reseaux.mp4")
+
+    def remplacer_enigmes(self) -> None:
+        """Énigmes confiées à Buffer avant l'arrivée de leur version Instagram/TikTok : le post est refait, même heure, même texte."""
+        for cle, f in sorted(self.etat.episodes.items()):
+            if self.etat.donnees["pause"] or f["statut"] not in (PROGRAMME, VALIDE) or f.get("test") or not f.get("meta") or not f.get("creneau"):
+                continue
+            date, ep = datetime.fromisoformat(f["creneau"]), dict(f["meta"], id=cle)
+            if date < self.maintenant() + timedelta(minutes=30) or not self.version_reseaux(cle, ep):
+                continue
+            for plateforme in RESEAUX:
+                post = f["programme"].get(plateforme) or {}
+                heure = re.search(r"programmé pour (\S+)", post.get("message", ""))
+                if not post.get("id") or post.get("reseaux") or not heure \
+                        or datetime.fromisoformat(heure[1].replace("Z", "+00:00")) != date:
+                    continue                            # absent, déjà bon, ou déjà sorti à une ancienne heure (jamais deux fois)
+                pub = self.publieurs[plateforme]
+                try:
+                    pub.supprimer(post["id"])
+                    f["programme"].pop(plateforme)
+                    f["statut"] = VALIDE                # si la suite échoue, l'étape « publication » le refera
+                    self.etat.sauvegarder()
+                    res = pub.programmer(self.publication(cle, f, ep, plateforme, date))
+                    f["programme"][plateforme] = {"id": res.id_distant, "message": res.message, "reseaux": True}
+                    log.info("%s : version avec miniature sur %s", cle, plateforme)
+                except ErreurPublication as exc:
+                    self.alerter(f"reseaux-{cle}-{plateforme}", f"{cle} : miniature pas encore posée sur {NOMS[plateforme]} : {exc}")
+                if all(p in f["programme"] or f.get("abandon", {}).get(p) for p in self.conf["publication"]["plateformes"]):
+                    f["statut"] = PROGRAMME
+                self.etat.sauvegarder()
 
     def publier_episode(self, cle: str, f: dict, ep: dict) -> None:
         test = bool(f.get("test"))
@@ -468,6 +514,8 @@ class Orchestrateur:
                     self.alerter(f"pub-{cle}-{plateforme}", f"{cle} sur {NOMS[plateforme]} : {exc}")
                 continue
             f["programme"][plateforme] = {"id": res.id_distant, "message": res.message}
+            if p.video_url != f["video_url"]:
+                f["programme"][plateforme]["reseaux"] = True
             self.etat.sauvegarder()
         self.programmer_story(cle, f, ep, date)
         if all(p in f["programme"] or f.get("abandon", {}).get(p) for p in self.conf["publication"]["plateformes"]):
@@ -592,7 +640,7 @@ class Orchestrateur:
                 if self.maintenant() > ref + timedelta(days=jours):
                     try:
                         self.hebergeur.supprimer_nom(f"{cle}.mp4"); f["nettoye"] = True
-                        for annexe in (f"{cle}.json", f"{cle}.jpg", f"{cle}_couverture.jpg", f"{cle}_story.mp4"):   # fichiers du PC
+                        for annexe in (f"{cle}.json", f"{cle}.jpg", f"{cle}_couverture.jpg", f"{cle}_story.mp4", f"{cle}_reseaux.mp4"):   # fichiers du PC
                             self.hebergeur.supprimer_nom(annexe)
                     except ErreurHebergement as exc:
                         log.warning("Nettoyage de %s impossible : %s", cle, exc)
@@ -611,7 +659,7 @@ class Orchestrateur:
             raise SystemExit("Secrets manquants : " + ", ".join(manquants))
         for nom, fn in (("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
                         ("nouveaux horaires", self.replanifier), ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
-                        ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
+                        ("miniatures des énigmes", self.remplacer_enigmes), ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
                         ("2e Short YouTube des 4 chaînes", self.chaines_youtube),
                         ("ménage", self.menage)):
             self._etape(nom, fn)

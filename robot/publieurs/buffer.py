@@ -203,6 +203,8 @@ class PublieurBuffer(Publieur):
         res = self.gql(M_SUPPRIMER, {"input": {"id": id_distant}}, tentatives=1)["deletePost"]
         if res.get("__typename") != "DeletePostSuccess":
             raise ErreurPublication(f"Buffer n'a pas supprimé le post {id_distant} : {res}", temporaire=False)
+        for file in self._file.values():                # sinon deja_programme() le croirait encore là
+            file[:] = [n for n in file if n["id"] != id_distant]
 
     def statistiques(self, depuis: datetime) -> dict | None:
         resultat: dict = {}
