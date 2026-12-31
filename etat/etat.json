@@ -44,6 +44,7 @@
   "pub-EP200-youtube": "2026-12-30T13:05:43.649485+00:00",
   "pub-EP201-youtube": "2026-12-30T13:05:45.810685+00:00",
   "pub-EP202-youtube": "2026-12-30T19:13:48.308083+00:00",
+  "pub-EP203-youtube": "2026-12-31T17:05:39.621980+00:00",
   "rate-EP200": "2026-12-30T19:13:45.140294+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
@@ -5984,6 +5985,10 @@
     "youtube_description": "Every Pokémon here is a Steel type, except one that snuck in.\n\nReal trainers know their types. Who is it? 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamingchannel #gaming #gamingislife #gamergram #pokemontrainer"
    },
    "programme": {
+    "instagram": {
+     "id": "6b368b5fbb0f54f22dfacc03",
+     "message": "programmé pour 2027-01-01T17:00:00.000Z"
+    },
     "tiktok": {
      "id": "6b3557eb066df54c82aa58aa",
      "message": "programmé pour 2027-01-01T17:00:00.000Z"
@@ -5992,13 +5997,14 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "One of these is NOT a Steel type 👀 #shorts",
    "valide_le": "2026-12-30T13:05:39.801979+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP202.mp4"
   },
   "EP203": {
+   "creneau": "2027-01-02T17:00:00+00:00",
    "creneau_prevu": "2027-01-02T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:21.153032+00:00",
    "message_id": 1123,
@@ -6012,7 +6018,15 @@
     "titre": "Count every Scyther before it loops 🔢 #shorts",
     "youtube_description": "Count every Scyther in the crowd. The others are only there to mess with you.\n\nHow many did you count? No peeking at the other answers 👀👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingislife #pokemonfan #gamingchannel #pokemontrainer #gamergram #videogames"
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b368b62bb0f54f22dfacc54",
+     "message": "programmé pour 2027-01-02T17:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Count every Scyther before it loops 🔢 #shorts",
