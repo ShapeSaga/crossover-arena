@@ -5559,6 +5559,7 @@
    "creneau": "2026-12-31T20:00:00+00:00",
    "creneau_prevu": "2026-12-31T20:00:00+00:00",
    "envoye_le": "2026-12-28T00:15:39.511263+00:00",
+   "grille_yt": true,
    "message_id": 1005,
    "meta": {
     "hashtags": [],
