@@ -42,6 +42,7 @@ RELANCES_MAX = 3
 GRILLE = "https://i.ytimg.com/vi/{}/sardefault.jpg"
 TRAITEMENT_YT = timedelta(minutes=20)    # laissé à YouTube entre deux poses
 POSES_MAX = 8
+REESSAI_DROITS = timedelta(hours=2)
 POSES_PAR_PASSAGE = 6                    # par chaîne
 FENETRE = timedelta(days=9)          # les couvertures restent 10 jours dans la release
 
@@ -248,6 +249,9 @@ class MiniaturesYouTube:
         """Chaque Short dont on connaît l'adresse : miniature reposée une fois avant la sortie, puis contrôlée et reposée
         jusqu'à ce qu'elle soit vraiment dans la grille des Shorts."""
         t, poses = self.o.maintenant(), 0
+        droits = self.o.etat.donnees.setdefault("miniatures_refusees", {})   # chaîne sans numéro validé : 1 essai toutes les 2 h (quota)
+        if droits.get(self.nom) and t < datetime.fromisoformat(droits[self.nom]) + REESSAI_DROITS:
+            return
         for cle, f, vid, sortie, envoi in self.entrees_grille():
             if f.get("grille_yt") or t > sortie + FENETRE:
                 continue
@@ -274,6 +278,7 @@ class MiniaturesYouTube:
                 image = self.couverture(cle)
                 if image:
                     self.poser(jeton, vid, image)
+                    droits.pop(self.nom, None)
                     log.info("Miniature reposée : %s %s (%s), essai %d", self.nom, cle, vid, memo["n"])
                 else:
                     log.warning("Miniature %s %s : couverture introuvable", self.nom, cle)
@@ -282,9 +287,11 @@ class MiniaturesYouTube:
                 log.warning("Miniature %s %s : %s", self.nom, cle, self.masquer(f"{exc} {corps}")[:300])
                 if "permissions to upload and set custom video thumbnails" in corps:
                     memo["n"] -= 1
+                    memo.pop("le", None)
+                    droits[self.nom] = t.isoformat()
                     self.o.alerter(f"yt-droits-{self.cle}", f"Miniatures {self.nom} bloquées : dans YouTube Studio de cette chaîne, "
-                                   "Paramètres → Chaîne → Accès aux fonctionnalités → valider le numéro de téléphone. "
-                                   "Le robot réessaie tout seul ensuite.")
+                                   "Paramètres → Chaîne → Accès aux fonctionnalités → valider le numéro de téléphone "
+                                   "(ou youtube.com/verify). Le robot réessaie tout seul ensuite.")
                     return
 
     # ------------------------------------------------------------------ envoi direct (sans Buffer)

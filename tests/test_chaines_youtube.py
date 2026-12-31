@@ -35,7 +35,7 @@ class Faux:
     def __init__(self):
         self.headers, self.kv, self.messages, self.ouvertures, self.envois, self.poses = {}, {}, [], [], [], []
         self.titre, self.refus, self.coupure, self.en_ligne = {}, False, False, []
-        self.visible, self.sans_droit = False, False
+        self.visible, self.sans_droit, self.demandes = False, False, 0
         self.depots = {d: {"EP001": fiche()} for d in ("shape-saga", "swamp-replay", "kevin-got-cooked")}
 
     def request(self, methode, url, **kw):
@@ -65,12 +65,13 @@ class Faux:
                 return Rep({"items": [{"contentDetails": {"relatedPlaylists": {"uploads": "UU-" + qui}}}]})
             return Rep({"items": [{"snippet": {"title": self.titre.get(qui, {"shape": "Shape Saga", "swamp": "SwampReplay", "kevin": "kevingotcooked", "cross": "Crossover Arena"}[qui])}}]})
         if url.endswith("youtube/v3/playlistItems"):
-            return Rep({"items": [{"snippet": {"title": a, "publishedAt": b, "resourceId": {"videoId": "DEJA"}}} for a, b in self.en_ligne]})
+            return Rep({"items": [{"snippet": {"title": a, "publishedAt": b, "resourceId": {"videoId": (*r, "DEJA")[2]}}} for r in self.en_ligne for a, b in [r[:2]]]})
         if "releases/download" in url:
             return Rep({}, contenu=b"mp4")
         if "i.ytimg.com" in url:
             return Rep({}, 200 if self.visible else 404)
         if "thumbnails/set" in url:
+            self.demandes += 1
             if self.sans_droit:
                 return Rep({"error": "The authenticated user doesn't have permissions to upload and set custom video thumbnails."}, 403)
             self.poses.append(kw["params"]["videoId"]); return Rep({})
@@ -232,7 +233,20 @@ def test_chaine_sans_droit_aux_miniatures_une_seule_alerte(monde):
     s.sans_droit = True
     for _ in range(4):
         chaines_youtube.cycle(o); t[0] += timedelta(minutes=25)
-    assert len([m for m in s.messages if "numéro de téléphone" in m["text"]]) == 1
+    assert len([m for m in s.messages if "numéro de téléphone" in m["text"]]) == 1 and s.demandes == 1
+    s.sans_droit = False; t[0] += timedelta(hours=2)
+    chaines_youtube.cycle(o)
+    assert s.poses == ["V1"] and not o.etat.donnees["miniatures_refusees"]      # numéro validé : ça repart tout seul
+
+
+def test_deux_videos_au_meme_titre_chacune_son_short(monde):
+    b = dict(programme={"youtube": {"id": "b"}}, abandon=None, statut="publie")
+    o, s, t = seule_shape(monde, EP109=fiche("2026-12-24T00:00:00+00:00", **b), EP119=fiche("2026-12-25T20:00:00+00:00", **b))
+    s.en_ligne = [("The Duck", "2026-12-25T20:03:00Z", "NEUF"), ("The Duck", "2026-12-24T00:03:00Z", "VIEUX")]
+    o.etat.donnees["chaines_youtube"]["shape"]["videos"] = {"EP109": {"id": "NEUF", "statut": "retrouvé sur la chaîne"}}
+    chaines_youtube.cycle(o)
+    v = o.etat.donnees["chaines_youtube"]["shape"]["videos"]
+    assert v["EP109"]["id"] == "VIEUX" and v["EP119"]["id"] == "NEUF" and not s.envois
 
 
 def test_envoi_coupe_repart_seulement_si_absent_de_la_chaine(monde):

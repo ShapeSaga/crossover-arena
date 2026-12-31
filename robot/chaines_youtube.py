@@ -170,6 +170,8 @@ class ChaineYouTube(MiniaturesYouTube):
                      params={"part": "snippet,status", "maxResults": 50,
                              "playlistId": ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]}).json()
         vues = {i["snippet"]["resourceId"]["videoId"]: i for i in pl["items"]}
+        for cle in [k for k, x in self.videos.items() if x.get("statut") == "retrouvé sur la chaîne" and self.par_buffer(self.episodes().get(k) or {})]:
+            del self.videos[cle]                                         # 31/12, 1er passage : EP109 et EP119 (même titre) confondues
         prises = {x.get("id") for x in self.videos.values()} | {f.get("youtube_id") for f in self.episodes().values()}
         for cle, f in sorted(self.episodes().items()):
             v = self.videos.get(cle) or {}
@@ -182,11 +184,12 @@ class ChaineYouTube(MiniaturesYouTube):
             if not vid:                                                  # sortie par Buffer, ou envoi coupé mais bien arrivé
                 titre = _nu(f["meta"]["titre"])[:60]
                 marge = timedelta(hours=1) if self.par_buffer(f) and not v else AVANCE + timedelta(hours=1)
-                vid = next((x for x, i in vues.items() if x not in prises and _nu(i["snippet"]["title"])[:60] == titre and
-                            sortie - marge <= datetime.fromisoformat(i["snippet"]["publishedAt"].replace("Z", "+00:00"))
-                            <= sortie + RETARD_MAX), None)
+                ecarts = {x: abs(datetime.fromisoformat(i["snippet"]["publishedAt"].replace("Z", "+00:00")) - sortie)
+                          for x, i in vues.items() if x not in prises and _nu(i["snippet"]["title"])[:60] == titre and
+                          sortie - marge <= datetime.fromisoformat(i["snippet"]["publishedAt"].replace("Z", "+00:00")) <= sortie + RETARD_MAX}
+                vid = min(ecarts, key=ecarts.get, default=None)          # titres répétés : la plus proche de l'heure prévue
                 if vid and (v or self.par_buffer(f)):
-                    self.videos.setdefault(cle, {}).update(id=vid, statut="retrouvé sur la chaîne")
+                    self.videos.setdefault(cle, {}).update(id=vid, statut="retrouvé sur la chaîne" if v else "sorti par Buffer")
                     prises.add(vid)
             if not vid and v.get("statut"):                              # envoi coupé, et la chaîne confirme qu'il n'est pas arrivé
                 # sans « debut », YouTube avait refusé l'ouverture (panne, quota) : aucune vidéo créée, on peut toujours réessayer
