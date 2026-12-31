@@ -182,12 +182,12 @@ class ChaineYouTube(MiniaturesYouTube):
             self.o.alerter(f"yt-env-{self.cle}-{cle}", f"{nom} : envoi à YouTube interrompu, à vérifier dans YouTube Studio. {detail(exc)}")
             return
         st = r.get("status") or {}
-        v.update(id=r["id"], statut=f"{st.get('privacyStatus')} / {st.get('publishAt') or st.get('uploadStatus')}")
+        v.update(id=r["id"], envoye_le=self.o.maintenant().isoformat(), statut=f"{st.get('privacyStatus')} / {st.get('publishAt') or st.get('uploadStatus')}")
         self.o.etat.sauvegarder()
         log.info("Envoi direct %s : %s %s", nom, r["id"], v["statut"])
         if plus_tard and not st.get("publishAt"):
             self.o.alerter(f"yt-prog-{self.cle}-{cle}", f"{nom} : YouTube n'a pas gardé l'heure de publication, la vidéo reste privée.")
-        if not self.depot:                                               # Crossover : miniature néon
+        if not self.depot:                                               # Crossover : miniature néon (reposée puis contrôlée par controler_grille)
             try:
                 image = self.couverture(cle)
                 if image:

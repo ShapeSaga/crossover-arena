@@ -37,6 +37,11 @@ VERIF_APRES = timedelta(hours=2)     # Short toujours absent 2 h après son heur
 RELANCES_MAX = 3
 # Envoi direct par l'API YouTube : possible en public sans audit Google depuis le 02/11/2026 (Revision History de l'API).
 # Une vidéo n'est envoyée qu'une fois : l'état passe à « en cours » AVANT l'envoi ; après un échec, jamais de nouvel essai seul.
+# 31/12/2026 : miniature posée juste après un envoi direct (vidéo pas encore traitée) = gardée en 16:9 seulement, la grille des Shorts
+# montrait une image du combat (EP134, EP138, EP179, EP201). YouTube ne crée « sardefault.jpg » que si la grille a bien la miniature.
+GRILLE = "https://i.ytimg.com/vi/{}/sardefault.jpg"
+TRAITEMENT_YT = timedelta(minutes=20)    # laissé à YouTube entre deux poses
+POSES_MAX = 8
 FENETRE = timedelta(days=9)          # les couvertures restent 10 jours dans la release
 
 
@@ -222,6 +227,40 @@ class MiniaturesYouTube:
                 params={"videoId": video_id, "uploadType": "media"}, data=image,
                 headers={"Authorization": f"Bearer {jeton}", "Content-Type": "image/jpeg"}, etiquette="YouTube miniature")
 
+    def controler_grille(self, jeton: str) -> None:
+        """Chaque Short dont on connaît l'adresse : miniature reposée une fois avant la sortie, puis contrôlée et reposée
+        jusqu'à ce qu'elle soit vraiment dans la grille des Shorts."""
+        t = self.o.maintenant()
+        directs = ((self.o.etat.donnees.get("chaines_youtube") or {}).get("crossover") or {}).get("videos") or {}
+        for cle, f in sorted(self.o.etat.episodes.items()):
+            vid = f.get("youtube_id") or (directs.get(cle) or {}).get("id")
+            if not vid or f.get("test") or f.get("grille_yt") or f.get("nettoye") or not f.get("creneau"):
+                continue
+            sortie, memo = self.heure_yt(f), f.setdefault("poses_yt", {"n": 0})
+            if t > sortie + FENETRE or (memo.get("le") and t < datetime.fromisoformat(memo["le"]) + TRAITEMENT_YT):
+                continue
+            try:
+                if t < sortie:                              # encore privée : une seule pose, le contrôle viendra après la sortie
+                    envoi = (directs.get(cle) or {}).get("envoye_le")
+                    if memo["n"] or (envoi and t < datetime.fromisoformat(envoi) + TRAITEMENT_YT):
+                        continue
+                elif requete(self.session, "GET", GRILLE.format(vid), params={"t": int(t.timestamp())}, accepter=(404,),
+                             etiquette="Miniature affichée").status_code == 200:
+                    f["grille_yt"] = True
+                    log.info("Miniature visible dans la grille des Shorts : %s (%s)", cle, vid)
+                    continue
+                if memo["n"] >= POSES_MAX:
+                    self.o.alerter(f"yt-grille-{cle}", f"{cle} : la miniature ne s'affiche toujours pas dans la grille des Shorts. "
+                                   f"https://youtube.com/shorts/{vid}")
+                    continue
+                memo.update(n=memo["n"] + 1, le=t.isoformat())
+                image = self.couverture(cle)
+                if image:
+                    self.poser(jeton, vid, image)
+                    log.info("Miniature reposée : %s (%s), essai %d", cle, vid, memo["n"])
+            except Exception as exc:  # noqa: BLE001  (une vidéo effacée ne bloque pas les autres)
+                log.warning("Miniature %s : %s", cle, self.masquer(f"{exc} {getattr(exc, 'corps', '')}")[:300])
+
     # ------------------------------------------------------------------ envoi direct (sans Buffer)
     def envoyer(self, jeton: str, f: dict) -> dict:
         """Envoie la vidéo sur la chaîne, en public. Renvoie la ressource vidéo de YouTube (id, status)."""
@@ -257,6 +296,7 @@ class MiniaturesYouTube:
                 self.o.alerter(f"yt-direct-{cle}", f"{cle} : envoi direct sur YouTube refusé. {f['youtube_direct'][:200]}")
                 continue
             f["youtube_id"] = v["id"]
+            f["poses_yt"] = {"n": 0, "le": self.o.maintenant().isoformat()}     # reposée après le traitement par YouTube
             f["youtube_direct"] = f"{v['status'].get('privacyStatus')} / {v['status'].get('uploadStatus')}"
             self.o.etat.sauvegarder()
             log.info("Envoi direct YouTube : %s (%s) %s", cle, v["id"], f["youtube_direct"])
@@ -279,6 +319,7 @@ class MiniaturesYouTube:
             if not jeton:
                 return
             self.envois_directs(jeton)
+            self.controler_grille(jeton)
             liste = self.a_traiter()
             if not liste:
                 return
