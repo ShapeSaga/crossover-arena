@@ -12,14 +12,18 @@ ACTIFS = ("envoye", "valide", "programme", "publie")      # un épisode dans ces
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
+HEURES = {"enigme": "creneaux_enigmes", "trouve5": "creneaux_trouve5"}      # genres qui ont leurs heures à eux ; les autres : « creneaux »
+NOMS_GENRES = {"enigme": "énigme(s)", "trouve5": "« Trouve les 5 »"}
+
+
 def genre(f: dict) -> str:
-    """« enigme » ou « combat » : fiche d'un épisode (EPxxx.json) ou son état dans le robot."""
+    """« enigme », « trouve5 » ou « combat » : fiche d'un épisode (EPxxx.json) ou son état dans le robot."""
     return f.get("genre") or (f.get("meta") or {}).get("genre") or "combat"
 
 
 def cadence_de(cadence: dict, g: str) -> dict:
     """La cadence d'un genre. 30/12 : les énigmes ont leurs heures à elles (creneaux_enigmes), jamais celles des combats, et inversement."""
-    return {**cadence, "creneaux": cadence.get("creneaux_enigmes") or []} if g == "enigme" else cadence
+    return {**cadence, "creneaux": cadence.get(HEURES[g]) or []} if g in HEURES else cadence
 
 
 def _hm(texte: str) -> time:

@@ -31,9 +31,10 @@ STORY_APRES = timedelta(hours=1)       # story Instagram « NEW REEL » après l
 RESEAUX = ("instagram", "tiktok")        # leur couverture est une image de la vidéo
 NOMS = {"tiktok": "TikTok", "youtube": "YouTube", "instagram": "Instagram"}
 META = ("id", "titre", "legende", "youtube_description", "hashtags", "miniature_s", "sondage", "test", "genre")
-# Offre gratuite : 10 posts en attente par réseau. Sur Instagram, 2 jours = 4 combats + 2 énigmes + les stories du lendemain (2 ou 3).
+# Offre gratuite : 10 posts en attente par réseau. Sur Instagram, 32 h à 4 vidéos par jour = 7 vidéos au plus + 2 stories.
+# 01/01 : 2 jours suffisaient à remplir la file avec la 4e vidéo.
 # 30/12 : avec 4 jours de combats et leurs stories, la file était pleine et l'énigme du jour n'est pas sortie.
-FENETRE_ENIGMES = FENETRE_BUFFER = timedelta(days=2)
+FENETRE_ENIGMES = FENETRE_BUFFER = timedelta(hours=32)
 FENETRE_STORY = timedelta(hours=24)
 ABANDON_APRES = 3                    # refus définitifs de Buffer avant d'abandonner un réseau pour un épisode
 # 21/11 (Chahine) : sur toutes les vidéos, demander bien en évidence quel combat les spectateurs veulent voir
@@ -123,7 +124,7 @@ class Orchestrateur:
     @staticmethod
     def appel(ep: dict, texte: str) -> str:
         """« Quel combat veux-tu voir ? » n'a rien à faire sous une énigme."""
-        return texte if planning.genre(ep) == "enigme" else avec_appel(texte)
+        return texte if planning.genre(ep) in planning.HEURES else avec_appel(texte)
 
     # ------------------------------------------------------------------ Telegram
     def adresse_relais(self) -> str | None:
@@ -242,11 +243,12 @@ class Orchestrateur:
         jour, libres = planning.places_libres(self.etat.episodes, self.maintenant(), cad)
         nouveaux = [e for e in self.episodes_prets() if e["id"] not in self.etat.episodes and not e.get("test")]
         a_envoyer = [e for e in nouveaux if planning.genre(e) == "combat"]
-        _, libres_enigmes = planning.places_libres(self.etat.episodes, self.maintenant(), planning.cadence_de(cad, "enigme"))
-        enigmes = min(len(libres_enigmes), len(nouveaux) - len(a_envoyer))
-        if enigmes:
-            self.bot.envoyer_message(f"🧩 <b>{enigmes} énigme(s) à valider</b>, une par jour à partir de {planning.en_clair(libres_enigmes[0], cad)}. "
-                                     "✅ = publiée à son heure, ❌ = remplacée.")
+        libres_de = {g: planning.places_libres(self.etat.episodes, self.maintenant(), planning.cadence_de(cad, g))[1] for g in planning.HEURES}
+        for g, heures in libres_de.items():
+            n = min(len(heures), sum(planning.genre(e) == g and not e.get("deja_valide") for e in nouveaux))
+            if n:
+                self.bot.envoyer_message(f"🧩 <b>{n} {planning.NOMS_GENRES[g]} à valider</b>, une par jour à partir de {planning.en_clair(heures[0], cad)}. "
+                                         "✅ = publiée à son heure, ❌ = remplacée.")
         if cad.get("jours_avance") and len(libres) >= STOCK_ALERTE and not a_envoyer:
             # règle de Chahine : toujours 7 jours d'avance. Des créneaux vides et rien de prêt = la fabrique ne livre plus
             self.alerter("stock-bas", f"Stock bas : {len(libres)} créneau(x) sans vidéo sur les {cad['jours_avance']} "
@@ -268,10 +270,10 @@ class Orchestrateur:
                 if place <= 0:
                     continue
                 prevu = None
-            elif planning.genre(ep) == "enigme":
-                if not libres_enigmes:
+            elif planning.genre(ep) in libres_de:
+                if not libres_de[planning.genre(ep)]:
                     continue
-                prevu = libres_enigmes.pop(0)
+                prevu = libres_de[planning.genre(ep)].pop(0)
             elif libres:
                 prevu = libres.pop(0)
             else:
@@ -292,7 +294,11 @@ class Orchestrateur:
                      "meta": {k: ep[k] for k in META if k in ep}}
             if prevu:
                 fiche["creneau_prevu"] = prevu.astimezone(timezone.utc).isoformat()
+            if ep.get("deja_valide") and not ep.get("test"):   # vidéo que Chahine a déjà validée sur le PC (les 10 « Trouve les 5 » du 31/12)
+                fiche.update(statut=VALIDE, valide_le=self.maintenant().isoformat())
             self.etat.episodes[ep["id"]] = fiche          # enregistré AVANT la suite : jamais renvoyé en double
+            if fiche["statut"] == VALIDE:
+                self.marquer(fiche, ep["id"], "✅ DÉJÀ VALIDÉ")
             place -= 1
             for envoi in (lambda: self.bot.envoyer_message(self.fiche(ep), reponse_a=mid),
                           lambda: self.bot.envoyer_photo(ep["_fichier"].with_name(ep["id"] + "_couverture.jpg"),
@@ -393,7 +399,7 @@ class Orchestrateur:
             if f["statut"] != VALIDE:
                 continue
             prevu = f.get("creneau") or f.get("creneau_prevu")
-            if prevu and datetime.fromisoformat(prevu) > self.maintenant() + (FENETRE_ENIGMES if planning.genre(f) == "enigme" else FENETRE_BUFFER):
+            if prevu and datetime.fromisoformat(prevu) > self.maintenant() + (FENETRE_ENIGMES if planning.genre(f) in planning.HEURES else FENETRE_BUFFER):
                 continue                                # validé, mis en réserve : confié à Buffer plus tard
             ep = prets.get(cle) or (dict(f["meta"], id=cle) if f.get("meta") and f.get("video_url") else None)
             if not ep:
@@ -423,7 +429,7 @@ class Orchestrateur:
     def version_reseaux(self, cle: str, ep: dict) -> str | None:
         """Énigme : adresse de {cle}_reseaux.mp4 (la miniature néon en toute 1re image, 1/60 s), pour Instagram et TikTok.
         Ils ne prennent qu'une image de la vidéo comme couverture. YouTube garde {cle}.mp4, sans cette image (31/12, Chahine)."""
-        if planning.genre(ep) != "enigme":
+        if planning.genre(ep) not in planning.HEURES:
             return None
         if self._reseaux is None:
             try:
@@ -580,7 +586,7 @@ class Orchestrateur:
                     f["programme"].pop(p)
 
         for cle, f in sorted(self.etat.episodes.items()):
-            if f.get("test") or planning.genre(f) == "enigme":     # les énigmes ne suivent pas les heures des combats
+            if f.get("test") or planning.genre(f) in planning.HEURES:     # les énigmes ne suivent pas les heures des combats
                 continue
             try:
                 if f["statut"] == PROGRAMME and f.get("creneau") and datetime.fromisoformat(f["creneau"]) > limite                         and not bon(f["creneau"]):

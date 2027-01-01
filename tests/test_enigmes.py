@@ -77,13 +77,13 @@ def test_pas_d_appel_au_combat_sous_une_enigme(tmp_path):
             assert ("YOUR TURN" in o.publication("EP1", {"video_url": "u"}, ep, p, paris(26, 18)).texte) is attendu
 
 
-def test_enigme_confiee_a_buffer_deux_jours_avant(tmp_path):
+def test_enigme_confiee_a_buffer_la_veille(tmp_path):
     etat = etat_vide(tmp_path)
     for cle, j in (("EP040", 27), ("EP041", 29)):
         etat.episodes[cle] = {"statut": "valide", "message_id": 1, "titre": "x", "test": False, "programme": {}, "video_url": "https://x/v.mp4",
                               "envoye_le": paris(26, 8).isoformat(), "creneau_prevu": paris(j, 18).astimezone(timezone.utc).isoformat(),
                               "meta": {"titre": "x", "legende": "y", "genre": "enigme"}}
-    o, _ = monde(tmp_path, paris(26, 9), etat)
+    o, _ = monde(tmp_path, paris(26, 15), etat)
     o.publier_valides()
     assert etat.episodes["EP040"]["statut"] == "programme" and etat.episodes["EP041"]["statut"] == "valide"
 

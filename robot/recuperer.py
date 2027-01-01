@@ -22,8 +22,8 @@ NOM_FICHE = re.compile(r"^(EP\d{3,})\.json$")
 
 
 def recuperer(heberg: HebergeurGitHub, etat: Etat, places_vraies: int, places_test: int,
-              dossier: Path | None = None, places_enigmes: int = 0) -> list[str]:
-    places = {"combat": places_vraies, "enigme": places_enigmes, "test": places_test}
+              dossier: Path | None = None, places_enigmes: int = 0, places_trouve5: int = 0) -> list[str]:
+    places = {"combat": places_vraies, "enigme": places_enigmes, "trouve5": places_trouve5, "test": places_test}
     sorte = lambda fiche: "test" if fiche.get("test") else planning.genre(fiche)
     dossier = Path(dossier) if dossier else RACINE / "episodes"
     dossier.mkdir(parents=True, exist_ok=True)
@@ -71,9 +71,9 @@ def recuperer(heberg: HebergeurGitHub, etat: Etat, places_vraies: int, places_te
     return pris
 
 
-def places(orchestrateur) -> tuple[int, int, int]:
-    """(créneaux de combat libres sur la période d'avance, places de test restantes, créneaux d'énigme libres)."""
+def places(orchestrateur) -> tuple[int, int, int, int]:
+    """(créneaux de combat libres sur la période d'avance, places de test restantes, créneaux d'énigme libres, créneaux « Trouve les 5 » libres)."""
     o = orchestrateur
-    libres, enigmes = (planning.places_libres(o.etat.episodes, o.maintenant(), planning.cadence_de(o.conf["cadence"], g))[1] for g in ("combat", "enigme"))
+    libres, enigmes, trouve5 = (planning.places_libres(o.etat.episodes, o.maintenant(), planning.cadence_de(o.conf["cadence"], g))[1] for g in ("combat", "enigme", "trouve5"))
     attente_test = sum(1 for f in o.etat.episodes.values() if f["statut"] == ENVOYE and f.get("test"))
-    return len(libres), max(0, o.conf["validation"]["max_en_attente"] - attente_test), len(enigmes)
+    return len(libres), max(0, o.conf["validation"]["max_en_attente"] - attente_test), len(enigmes), len(trouve5)
