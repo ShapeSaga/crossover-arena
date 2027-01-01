@@ -67,6 +67,7 @@ class ChaineYouTube(MiniaturesYouTube):
         super().__init__(orch)
         self.cle, self.nom, self.depot = reglages.get("cle") or "", reglages["nom"], reglages.get("depot") or ""
         self.rattraper = reglages.get("rattraper") or {}                 # {épisode: nouvelle heure} : vidéos jamais sorties
+        self.remplacer = reglages.get("remplacer") or {}                 # {épisode: ancienne adresse} : version corrigée à envoyer
         self._episodes: dict | None = None
         self.memo = orch.etat.donnees.setdefault("chaines_youtube", {}).setdefault(self.cle or "crossover", {})
         self.videos = self.memo.setdefault("videos", {})
@@ -138,6 +139,31 @@ class ChaineYouTube(MiniaturesYouTube):
                 and f.get("creneau") and f.get("video_url") and f.get("meta") and not f.get("nettoye")
                 and (-AVANCE <= t - datetime.fromisoformat(f["creneau"]) <= RETARD_MAX if cle in self.rattraper
                      else self.a_l_heure(f, t - datetime.fromisoformat(f["creneau"])))]
+
+    def reprendre_retirees(self, relais: str) -> None:
+        """01/01 : vidéos corrigées après leur envoi. Le robot n'a pas le droit d'effacer sur YouTube : Chahine supprime l'ancienne
+        (encore privée) ; absente à 2 passages de suite, la nouvelle part à sa place, pour la même heure. Jamais les deux à la fois."""
+        t = self.o.maintenant()
+        liste = {cle: x for cle, x in self.remplacer.items() if (self.videos.get(cle) or {}).get("id") == x
+                 and datetime.fromisoformat(self.videos[cle].get("sortie") or t.isoformat()) > t + timedelta(minutes=30)}
+        if not liste:
+            return
+        jeton = self.acces_chaine(relais)
+        if not jeton:
+            return
+        r = requete(self.session, "GET", f"{API}/youtube/v3/videos", params={"part": "id", "id": ",".join(liste.values())},
+                    headers={"Authorization": f"Bearer {jeton}"}, etiquette="YouTube anciennes versions").json()
+        if "items" not in r:
+            return
+        la = {i["id"] for i in r["items"]}
+        for cle, ancienne in liste.items():
+            v = self.videos[cle]
+            v["absente"] = 0 if ancienne in la else v.get("absente", 0) + 1
+            if v["absente"] >= 2:
+                del self.videos[cle]
+                for memo in ("poses_yt", "grille_yt"):
+                    self.episodes().get(cle, {}).pop(memo, None)
+                log.info("%s %s : ancienne version retirée par Chahine, la nouvelle part", self.nom, cle)
 
     # ------------------------------------------------------------------ miniatures des autres chaînes
     def couverture(self, cle: str) -> bytes | None:
@@ -311,6 +337,7 @@ class ChaineYouTube(MiniaturesYouTube):
 
     def servir(self, relais: str, place: int) -> tuple[int, bool]:
         """Renvoie (vidéos envoyées, autorisation manquante ?)."""
+        self.reprendre_retirees(relais)
         liste = self.a_envoyer()
         if not liste and (self.memo.get("autorise_le") or not self.cle):
             return 0, False

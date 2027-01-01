@@ -35,6 +35,7 @@ class Faux:
     def __init__(self):
         self.headers, self.kv, self.messages, self.ouvertures, self.envois, self.poses = {}, {}, [], [], [], []
         self.titre, self.refus, self.coupure, self.en_ligne = {}, False, False, []
+        self.gardees = {"VIEUX"}
         self.visible, self.sans_droit, self.demandes = False, False, 0
         self.depots = {d: {"EP001": fiche()} for d in ("shape-saga", "swamp-replay", "kevin-got-cooked")}
 
@@ -64,6 +65,8 @@ class Faux:
             if kw["params"]["part"] == "contentDetails":
                 return Rep({"items": [{"contentDetails": {"relatedPlaylists": {"uploads": "UU-" + qui}}}]})
             return Rep({"items": [{"snippet": {"title": self.titre.get(qui, {"shape": "Shape Saga", "swamp": "SwampReplay", "kevin": "kevingotcooked", "cross": "Crossover Arena"}[qui])}}]})
+        if url.endswith("youtube/v3/videos") and methode == "GET":
+            return Rep({"items": [{"id": x} for x in kw["params"]["id"].split(",") if x in self.gardees]})
         if url.endswith("youtube/v3/playlistItems"):
             return Rep({"items": [{"snippet": {"title": a, "publishedAt": b, "resourceId": {"videoId": (*r, "DEJA")[2]}}} for r in self.en_ligne for a, b in [r[:2]]]})
         if "releases/download" in url:
@@ -293,3 +296,30 @@ def test_rattraper_une_ancienne_video_a_l_heure_choisie_une_fois(monde):
         chaines_youtube.cycle(o)
     assert s.envois == ["shape"] and s.ouvertures[0][1]["status"]["publishAt"] == "2026-12-27T11:00:00Z"
     assert not s.poses and s.depots["shape-saga"]["EP001"]["creneau"].startswith("2026-12-2")
+
+
+def test_version_corrigee_part_seulement_quand_l_ancienne_est_supprimee(monde):
+    """01/01 : jamais l'ancienne et la nouvelle ensemble sur la chaîne."""
+    o, s, t = monde
+    o.conf["publication"]["youtube_chaines"] = [{"nom": "Crossover Arena", "remplacer": {"EP203": "VIEUX"}}]
+    o.etat.episodes["EP203"] = fiche(poses_yt={"n": 1})
+    o.etat.donnees["chaines_youtube"] = {"crossover": {"videos": {"EP203": {"id": "VIEUX", "statut": "private / x", "sortie": SOIR}}}}
+    for _ in range(3):
+        chaines_youtube.cycle(o)
+    assert not s.envois
+    s.gardees = set()
+    chaines_youtube.cycle(o)
+    assert not s.envois                                                         # une seule absence peut être un raté de YouTube
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    v = o.etat.donnees["chaines_youtube"]["crossover"]["videos"]["EP203"]
+    assert s.envois == ["cross"] and v["id"] == "V1" and v["sortie"] == SOIR
+
+
+def test_ancienne_version_deja_publique_on_ne_touche_a_rien(monde):
+    o, s, t = monde
+    o.conf["publication"]["youtube_chaines"] = [{"nom": "Crossover Arena", "remplacer": {"EP203": "VIEUX"}}]
+    o.etat.episodes["EP203"] = fiche()
+    o.etat.donnees["chaines_youtube"] = {"crossover": {"videos": {"EP203": {"id": "VIEUX", "statut": "private / x", "sortie": SOIR}}}}
+    s.gardees, t[0] = set(), datetime.fromisoformat(SOIR) + timedelta(hours=1)
+    chaines_youtube.cycle(o); chaines_youtube.cycle(o); chaines_youtube.cycle(o)
+    assert not s.envois

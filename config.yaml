@@ -29,10 +29,13 @@ publication:
   youtube_direct: ["EP138"]        # essai du 26/12 : envoi direct sur YouTube, sans Buffer (1 fois par vidéo)
   youtube_chaines:                 # 2 Shorts par jour sur chaque chaîne (Chahine, 26/12) : ceux que Buffer refuse partent en direct (robot/chaines_youtube.py)
     # rattraper : vidéos jamais sorties sur YouTube, à envoyer pour cette heure (1 fois)
-    - { nom: "Crossover Arena", rattraper: { EP137: "2027-01-01T11:00:00+00:00" } }
+    # remplacer : vidéos corrigées le 01/01 ; la nouvelle part dès que Chahine a supprimé l'ancienne (son adresse) de la chaîne
+    - { nom: "Crossover Arena", rattraper: { EP137: "2027-01-01T11:00:00+00:00" }, remplacer: { EP203: "ly9EREIz8cQ", EP214: "QgJsHFcTKTg" } }
     - { cle: "shape", nom: "Shape Saga", depot: "ShapeSaga/shape-saga" }
     - { cle: "swamp", nom: "Swamp Replay", depot: "ShapeSaga/swamp-replay" }
     - { cle: "kevin", nom: "Kevin Got Cooked", depot: "gorgonzella/kevin-got-cooked", rattraper: { EP005: "2027-01-01T11:00:00+00:00" } }
+  miniature_au_debut: false        # 01/01 (Chahine) : la 1re image « miniature » cassait la boucle sur Instagram et TikTok
+  corrigees_depuis: "2027-01-01T20:30:00+00:00"   # un post déjà chez Buffer n'est refait que si sa vidéo a été renvoyée par le PC après cette heure
   limite_file_par_canal: 10
   contenu_ia: true                 # arènes dessinées avec l'aide d'une IA : étiquette « contenu IA » par prudence
   buffer:

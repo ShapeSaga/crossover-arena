@@ -77,6 +77,7 @@ def test_pas_d_appel_au_combat(tmp_path):
     o, _ = monde(tmp_path, paris(26, 9))
     ep = {"id": "EP1", "titre": "t", "legende": "a\n\n#b", "youtube_description": "c\n\n#d", "genre": "trouve5"}
     o._reseaux = {"EP1_reseaux.mp4": "https://x/r.mp4"}
+    o.conf["publication"]["miniature_au_debut"] = True
     p = {x: o.publication("EP1", {"video_url": "u"}, ep, x, paris(26, 23)) for x in ("tiktok", "instagram", "youtube")}
     assert all("YOUR TURN" not in x.texte for x in p.values())
     assert p["tiktok"].video_url == p["instagram"].video_url == "https://x/r.mp4" and p["youtube"].video_url == "u"

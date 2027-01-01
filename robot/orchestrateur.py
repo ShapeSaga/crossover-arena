@@ -66,7 +66,7 @@ class Orchestrateur:
         self.session = session
         self.maintenant = maintenant or (lambda: datetime.now(timezone.utc))
         self.dossier = Path(dossier_episodes) if dossier_episodes else RACINE / "episodes"
-        self._bot = self._publieurs = self._heberg = self._reseaux = None
+        self._bot = self._publieurs = self._heberg = self._reseaux = self._dates = None
 
     # ------------------------------------------------------------------ outils
     @property
@@ -426,10 +426,15 @@ class Orchestrateur:
                            miniature_ms=1 if reseaux else int(float(ep.get("miniature_s", 1.5)) * 1000),   # 1 et pas 0 : toujours la 1re image
                            premier_commentaire=(ep.get("sondage") or {}).get("commentaire", ""))
 
+    @property
+    def miniature_au_debut(self) -> bool:
+        """01/01 (Chahine) : plus de miniature dans la vidéo, elle cassait la boucle (config.yaml > publication.miniature_au_debut)."""
+        return bool(self.conf["publication"].get("miniature_au_debut", True))
+
     def version_reseaux(self, cle: str, ep: dict) -> str | None:
         """Énigme : adresse de {cle}_reseaux.mp4 (la miniature néon en toute 1re image, 1/60 s), pour Instagram et TikTok.
         Ils ne prennent qu'une image de la vidéo comme couverture. YouTube garde {cle}.mp4, sans cette image (31/12, Chahine)."""
-        if planning.genre(ep) not in planning.HEURES:
+        if planning.genre(ep) not in planning.HEURES or not self.miniature_au_debut:
             return None
         if self._reseaux is None:
             try:
@@ -440,18 +445,36 @@ class Orchestrateur:
                 return None
         return self._reseaux.get(f"{cle}_reseaux.mp4")
 
+    def corrigee(self, cle: str) -> bool:
+        """La vidéo corrigée est-elle arrivée du PC ? (config.yaml > publication.corrigees_depuis). Sinon le post garde l'ancienne version."""
+        depuis = self.conf["publication"].get("corrigees_depuis")
+        if not depuis:
+            return True
+        if self._dates is None:
+            try:
+                self._dates = {a["name"]: a.get("created_at") for a in self.hebergeur.lister() if a.get("state", "uploaded") == "uploaded"}
+            except Exception as exc:  # noqa: BLE001  (on réessaiera au prochain passage)
+                log.warning("Vidéos corrigées : liste des fichiers indisponible (%s)", exc)
+                return False
+        le = self._dates.get(f"{cle}.mp4")
+        return bool(le) and datetime.fromisoformat(le.replace("Z", "+00:00")) >= datetime.fromisoformat(depuis)
+
     def remplacer_enigmes(self) -> None:
-        """Énigmes confiées à Buffer avant l'arrivée de leur version Instagram/TikTok : le post est refait, même heure, même texte."""
+        """Posts déjà confiés à Buffer avec la mauvaise version de la vidéo (sans la miniature quand on la veut, ou avec quand Chahine
+        n'en veut plus) : le post est refait, même heure, même texte."""
         for cle, f in sorted(self.etat.episodes.items()):
             if self.etat.donnees["pause"] or f["statut"] not in (PROGRAMME, VALIDE) or f.get("test") or not f.get("meta") or not f.get("creneau"):
                 continue
             date, ep = datetime.fromisoformat(f["creneau"]), dict(f["meta"], id=cle)
-            if date < self.maintenant() + timedelta(minutes=30) or not self.version_reseaux(cle, ep):
+            if date < self.maintenant() + timedelta(minutes=30):
+                continue
+            voulue = bool(self.version_reseaux(cle, ep))
+            if not voulue and (self.miniature_au_debut or not self.corrigee(cle)):
                 continue
             for plateforme in RESEAUX:
                 post = f["programme"].get(plateforme) or {}
                 heure = re.search(r"programmé pour (\S+)", post.get("message", ""))
-                if not post.get("id") or post.get("reseaux") or not heure \
+                if not post.get("id") or bool(post.get("reseaux")) == voulue or not heure \
                         or datetime.fromisoformat(heure[1].replace("Z", "+00:00")) != date:
                     continue                            # absent, déjà bon, ou déjà sorti à une ancienne heure (jamais deux fois)
                 pub = self.publieurs[plateforme]
@@ -461,10 +484,10 @@ class Orchestrateur:
                     f["statut"] = VALIDE                # si la suite échoue, l'étape « publication » le refera
                     self.etat.sauvegarder()
                     res = pub.programmer(self.publication(cle, f, ep, plateforme, date))
-                    f["programme"][plateforme] = {"id": res.id_distant, "message": res.message, "reseaux": True}
-                    log.info("%s : version avec miniature sur %s", cle, plateforme)
+                    f["programme"][plateforme] = {"id": res.id_distant, "message": res.message, **({"reseaux": True} if voulue else {})}
+                    log.info("%s : version %s miniature sur %s", cle, "avec" if voulue else "sans", plateforme)
                 except ErreurPublication as exc:
-                    self.alerter(f"reseaux-{cle}-{plateforme}", f"{cle} : miniature pas encore posée sur {NOMS[plateforme]} : {exc}")
+                    self.alerter(f"reseaux-{cle}-{plateforme}", f"{cle} : vidéo pas encore remplacée sur {NOMS[plateforme]} : {exc}")
                 if all(p in f["programme"] or f.get("abandon", {}).get(p) for p in self.conf["publication"]["plateformes"]):
                     f["statut"] = PROGRAMME
                 self.etat.sauvegarder()

@@ -15,6 +15,7 @@ HEURE = "2026-11-22T17:00:00.000Z"
 def enigme(monde, noms, **plus):
     o, s, t = monde
     b = preparer(o, t, noms)
+    o.conf["publication"].update(miniature_au_debut=True, corrigees_depuis=None)
     o._reseaux = None
     f = o.etat.episodes["EP020"]
     f.update(creneau="2026-11-22T17:00:00+00:00", **plus)
@@ -87,3 +88,41 @@ def test_post_supprime_oublie_par_l_anti_doublon():
     b.gql = lambda *a, **k: {"deletePost": {"__typename": "DeletePostSuccess"}}
     b.supprimer("x")
     assert b._file == {"tiktok": [{"id": "y"}]}
+
+
+def test_sans_miniature_le_post_deja_programme_est_refait_une_fois(monde):
+    """01/01 : Chahine ne veut plus la miniature au début ; les posts déjà chez Buffer passent à la vidéo nue."""
+    avec = {p: {**x, "reseaux": True} if p != "youtube" else x for p, x in posts().items()}
+    o, b, f = enigme(monde, ["EP020.mp4", "EP020_reseaux.mp4"], statut=PROGRAMME, programme=avec)
+    o.conf["publication"]["miniature_au_debut"] = False
+    o.remplacer_enigmes()
+    assert sorted(b.supprimes) == ["a-instagram", "a-tiktok"]
+    assert {(p.video_url, p.miniature_ms) for p in b.crees} == {("https://x/EP020.mp4", 1000)} and len(b.crees) == 2
+    assert f["statut"] == PROGRAMME and not any(x.get("reseaux") for x in f["programme"].values())
+    o.remplacer_enigmes()
+    assert len(b.crees) == 2
+
+
+def test_sans_miniature_rien_ne_bouge_si_deja_sorti(monde):
+    avec = {p: {**x, "reseaux": True} for p, x in posts("2026-11-20T17:00:00.000Z").items()}
+    o, b, f = enigme(monde, ["EP020.mp4", "EP020_reseaux.mp4"], statut=PROGRAMME, programme=avec)
+    o.conf["publication"]["miniature_au_debut"] = False
+    o.remplacer_enigmes()
+    assert not b.supprimes and not b.crees
+
+
+def test_reglage_du_vrai_robot():
+    from robot.config import charger_config
+    assert charger_config()["publication"]["miniature_au_debut"] is False
+
+
+def test_sans_miniature_attend_la_video_corrigee(monde):
+    avec = {p: {**x, "reseaux": True} for p, x in posts().items()}
+    o, b, f = enigme(monde, ["EP020.mp4"], statut=PROGRAMME, programme=avec)
+    o.conf["publication"].update(miniature_au_debut=False, corrigees_depuis="2026-11-21T00:00:00+00:00")
+    o._dates = {"EP020.mp4": "2026-11-20T00:00:00Z"}
+    o.remplacer_enigmes()
+    assert not b.supprimes and not b.crees
+    o._dates = {"EP020.mp4": "2026-11-21T08:00:00Z"}
+    o.remplacer_enigmes()
+    assert sorted(b.supprimes) == ["a-instagram", "a-tiktok"] and len(b.crees) == 2
