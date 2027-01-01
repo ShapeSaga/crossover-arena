@@ -20,6 +20,7 @@
   "abandon-EP201-youtube": "2026-12-30T13:25:34.469505+00:00",
   "abandon-EP202-youtube": "2026-12-30T19:25:36.791978+00:00",
   "abandon-EP203-youtube": "2026-12-31T17:25:36.928461+00:00",
+  "abandon-EP213-youtube": "2027-01-01T15:15:39.410060+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2027-01-01T15:06:20.894285+00:00",
@@ -185,6 +186,13 @@
      "id": "ly9EREIz8cQ",
      "sortie": "2027-01-02T17:00:00+00:00",
      "statut": "private / 2027-01-02T17:00:00Z"
+    },
+    "EP213": {
+     "debut": "2027-01-01T15:15:45.834402+00:00",
+     "envoye_le": "2027-01-01T15:15:46.573547+00:00",
+     "id": "1lqJd1C5nP8",
+     "sortie": "2027-01-01T22:00:00+00:00",
+     "statut": "private / 2027-01-01T22:00:00Z"
     }
    }
   },
@@ -6438,6 +6446,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP209.mp4"
   },
   "EP213": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-01T22:00:00+00:00",
    "creneau_prevu": "2027-01-01T22:00:00+00:00",
    "envoye_le": "2027-01-01T14:55:41.732779+00:00",
@@ -6465,9 +6476,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "5 Pokémon are hiding on this beach 🔍 #shorts",
    "valide_le": "2027-01-01T14:55:41.732811+00:00",
@@ -6496,7 +6507,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
