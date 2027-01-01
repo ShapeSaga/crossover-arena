@@ -116,7 +116,7 @@
  },
  "chaines_youtube": {
   "crossover": {
-   "surveille_le": "2027-01-01T19:15:39.993155+00:00",
+   "surveille_le": "2027-01-01T20:15:42.760870+00:00",
    "videos": {
     "EP134": {
      "id": "E7O4VHEnm68",
@@ -207,7 +207,7 @@
   "kevin": {
    "autorise_le": "2026-12-26T20:32:56.795979+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-01T19:15:42.614617+00:00",
+   "surveille_le": "2027-01-01T20:15:48.184442+00:00",
    "videos": {
     "EP004": {
      "id": "3J1h7GP9_NU",
@@ -307,7 +307,7 @@
   "shape": {
    "autorise_le": "2026-12-26T20:32:45.132099+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-01T19:15:40.830712+00:00",
+   "surveille_le": "2027-01-01T20:15:43.707071+00:00",
    "videos": {
     "EP138": {
      "id": "t5UcOc2CsTc",
@@ -402,7 +402,7 @@
   "swamp": {
    "autorise_le": "2026-12-26T20:32:51.449427+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-01T19:15:41.628308+00:00",
+   "surveille_le": "2027-01-01T20:15:45.507070+00:00",
    "videos": {
     "EP107": {
      "id": "iRQ7uRDE60E",
@@ -4560,6 +4560,7 @@
     "titre": "Cosmog & Xerneas vs Primo-Kyogre & Terrakion… don't trust the type chart 🔮💧 #shorts",
     "youtube_description": "They walk into Dragon Sanctuary. Only one team walks out.\nPsychic against water should be easy for Cosmog & Xerneas… unless Primo-Kyogre & Terrakion has other plans.\n\nWhich move do you want to see next? Best idea gets used in the next battle 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gamingislife #gaming #gamingchannel #pokemonfan #gamergram"
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "refuse",
@@ -4580,6 +4581,7 @@
     "titre": "Parasect vs Togekiss… the type chart says one thing… 🐛✨ #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nEveryone's going to say Togekiss because of the type matchup. I'm not so sure about that.\n\nMega Evolution or Gigantamax? Defend your answer in the comments 😤\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #videogames #gamingchannel #gamingislife #pokemonfan #pokemontrainer #gaming"
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "refuse",
@@ -6671,9 +6673,9 @@
   }
  },
  "miniatures_refusees": {
-  "Kevin Got Cooked": "2027-01-01T18:11:14.615407+00:00",
-  "Shape Saga": "2027-01-01T18:11:09.025434+00:00",
-  "Swamp Replay": "2027-01-01T18:11:11.163523+00:00"
+  "Kevin Got Cooked": "2027-01-01T20:15:48.432892+00:00",
+  "Shape Saga": "2027-01-01T20:15:44.034176+00:00",
+  "Swamp Replay": "2027-01-01T20:15:45.869728+00:00"
  },
  "offset": 0,
  "pause": false,
