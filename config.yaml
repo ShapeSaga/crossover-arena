@@ -24,6 +24,7 @@ validation:
   max_en_attente: 4                # vidéos de TEST en attente (les vraies suivent les créneaux libres)
 
 publication:
+  relancer_sorties: true          # Instagram et TikTok : une vidéo pas sortie est refaite toute seule pendant 48 h (robot/sortie.py)
   plateformes: ["tiktok", "youtube", "instagram"]
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
   youtube_direct: ["EP138"]        # essai du 26/12 : envoi direct sur YouTube, sans Buffer (1 fois par vidéo)
