@@ -6546,6 +6546,16 @@
    "refus": {
     "youtube": 3
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/Dhq01jOO0-P/",
+     "ok": "2027-01-01T22:35:41.540220+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7725962482778508545",
+     "ok": "2027-01-01T22:35:41.540220+00:00"
+    }
+   },
    "statut": "programme",
    "test": false,
    "titre": "5 Pokémon are hiding on this beach 🔍 #shorts",
@@ -6729,8 +6739,8 @@
  "pause": false,
  "relais_a_confirmer": [],
  "sorties_lues": {
-  "instagram": "2027-01-01T21:47:17.353917+00:00",
-  "tiktok": "2027-01-01T21:47:17.353917+00:00"
+  "instagram": "2027-01-01T22:35:41.540220+00:00",
+  "tiktok": "2027-01-01T22:35:41.540220+00:00"
  },
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
