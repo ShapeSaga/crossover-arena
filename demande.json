@@ -1,14 +1,4 @@
 {
- "id": "94c3d7547b3b",
- "action": "repondre",
- "reponses": [
-  {
-   "id": "6b369e0b1f2a46c5c3cf370d",
-   "texte": "Early and already locked in on Eevee 👀 How long did it take you to pick?"
-  },
-  {
-   "id": "6b369be41f2a46c5c3cd8f46",
-   "texte": "Giving the exact row too, that's some serious detective work 🔍"
-  }
- ]
+ "id": "cd699ae93b31",
+ "action": "lire"
 }
