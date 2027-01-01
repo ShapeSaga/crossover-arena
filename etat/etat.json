@@ -350,6 +350,9 @@
     },
     "EP109": {
      "id": "Q3f9XHXiGXA",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "sorti par Buffer"
     },
     "EP119": {
@@ -6360,9 +6363,9 @@
   }
  },
  "miniatures_refusees": {
-  "Kevin Got Cooked": "2026-12-31T23:55:57.725730+00:00",
-  "Shape Saga": "2026-12-31T23:55:53.834987+00:00",
-  "Swamp Replay": "2026-12-31T23:55:55.638053+00:00"
+  "Kevin Got Cooked": "2027-01-01T02:05:41.518652+00:00",
+  "Shape Saga": "2027-01-01T02:05:37.841426+00:00",
+  "Swamp Replay": "2027-01-01T02:05:39.494046+00:00"
  },
  "offset": 0,
  "pause": false,
