@@ -31,9 +31,22 @@ publication:
     # rattraper : vidéos jamais sorties sur YouTube, à envoyer pour cette heure (1 fois)
     # remplacer : vidéos corrigées le 01/01 ; la nouvelle part dès que Chahine a supprimé l'ancienne (son adresse) de la chaîne
     - { nom: "Crossover Arena", rattraper: { EP137: "2027-01-01T11:00:00+00:00" }, remplacer: { EP203: "ly9EREIz8cQ", EP214: "QgJsHFcTKTg" } }
-    - { cle: "shape", nom: "Shape Saga", depot: "ShapeSaga/shape-saga" }
-    - { cle: "swamp", nom: "Swamp Replay", depot: "ShapeSaga/swamp-replay" }
-    - { cle: "kevin", nom: "Kevin Got Cooked", depot: "gorgonzella/kevin-got-cooked", rattraper: { EP005: "2027-01-01T11:00:00+00:00" } }
+    # miniatures : seconde de l'image choisie à l'œil pour YouTube (Chahine, 01/01) : moment critique juste avant la chute ; Kevin = en colère
+    # contre l'écran. Une vidéo absente de la liste prend « miniature_s » de sa fiche (les fabriques suivent la même règle).
+    - cle: "shape"
+      nom: "Shape Saga"
+      depot: "ShapeSaga/shape-saga"
+      miniatures: {EP164: 15.2, EP165: 13.0, EP166: 15.2, EP167: 15.2, EP168: 13.9, EP169: 15.2, EP170: 13.9, EP171: 8.5, EP172: 10.8, EP173: 15.2, EP174: 15.2, EP175: 12.0, EP176: 15.1, EP177: 11.2, EP178: 3.4, EP179: 10.1, EP180: 14.6, EP181: 14.6, EP182: 13.8, EP183: 12.6, EP184: 10.8, EP185: 8.0, EP186: 4.6, EP187: 11.2, EP188: 9.9, EP189: 5.6}
+    - cle: "swamp"
+      nom: "Swamp Replay"
+      depot: "ShapeSaga/swamp-replay"
+      rattraper: { EP144: "2027-01-03T17:00:00+00:00" }
+      miniatures: {EP142: 12.0, EP143: 12.5, EP144: 10.0, EP145: 10.5, EP146: 9.0, EP147: 1.0, EP148: 10.2, EP149: 15.0, EP150: 12.5, EP151: 9.3, EP152: 13.0, EP153: 9.9, EP154: 14.9, EP155: 9.8, EP156: 10.2, EP157: 10.3, EP158: 13.0, EP159: 13.2, EP160: 12.0, EP161: 11.0, EP162: 8.6}
+    - cle: "kevin"
+      nom: "Kevin Got Cooked"
+      depot: "gorgonzella/kevin-got-cooked"
+      rattraper: { EP005: "2027-01-01T11:00:00+00:00" }
+      miniatures: {EP005: 8.9, EP022: 3.2, EP023: 7.0, EP024: 8.3, EP025: 11.4, EP026: 11.3, EP027: 10.4, EP028: 10.4, EP029: 7.5, EP030: 9.5, EP031: 3.2, EP032: 12.2, EP033: 10.4, EP034: 10.9, EP035: 7.3, EP036: 6.6, EP037: 7.4, EP038: 9.7, EP039: 7.4, EP040: 8.2, EP041: 9.7, EP042: 6.5, EP043: 4.1, EP044: 9.0, EP045: 6.9, EP046: 8.3, EP047: 3.5, EP048: 8.0}
   miniature_au_debut: false        # 01/01 (Chahine) : la 1re image « miniature » cassait la boucle sur Instagram et TikTok
   corrigees_depuis: "2027-01-01T20:30:00+00:00"   # un post déjà chez Buffer n'est refait que si sa vidéo a été renvoyée par le PC après cette heure
   limite_file_par_canal: 10

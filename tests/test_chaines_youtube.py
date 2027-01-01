@@ -323,3 +323,15 @@ def test_ancienne_version_deja_publique_on_ne_touche_a_rien(monde):
     s.gardees, t[0] = set(), datetime.fromisoformat(SOIR) + timedelta(hours=1)
     chaines_youtube.cycle(o); chaines_youtube.cycle(o); chaines_youtube.cycle(o)
     assert not s.envois
+
+
+def test_miniature_choisie_a_l_oeil_passe_avant_la_fiche(monde, monkeypatch):
+    from robot import chaines_youtube as cy
+    vues = []
+    monkeypatch.setattr(cy, "extraire", lambda video, s: vues.append(s) or b"i")
+    monkeypatch.setattr(cy, "requete", lambda *a, **k: type("R", (), {"content": b"v"})())
+    c = cy.ChaineYouTube.__new__(cy.ChaineYouTube)
+    c.depot, c.session, c.miniatures = "x/y", None, {"EP1": 12.5}
+    c._episodes = {e: {"video_url": "u", "meta": {"miniature_s": 1.0}} for e in ("EP1", "EP2")}
+    c.couverture("EP1"), c.couverture("EP2")
+    assert vues == [12.5, 1.0]

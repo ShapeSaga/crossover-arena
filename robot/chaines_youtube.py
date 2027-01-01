@@ -68,6 +68,7 @@ class ChaineYouTube(MiniaturesYouTube):
         self.cle, self.nom, self.depot = reglages.get("cle") or "", reglages["nom"], reglages.get("depot") or ""
         self.rattraper = reglages.get("rattraper") or {}                 # {épisode: nouvelle heure} : vidéos jamais sorties
         self.remplacer = reglages.get("remplacer") or {}                 # {épisode: ancienne adresse} : version corrigée à envoyer
+        self.miniatures = reglages.get("miniatures") or {}               # {épisode: seconde} choisie à l'œil pour YouTube
         self._episodes: dict | None = None
         self.memo = orch.etat.donnees.setdefault("chaines_youtube", {}).setdefault(self.cle or "crossover", {})
         self.videos = self.memo.setdefault("videos", {})
@@ -167,14 +168,14 @@ class ChaineYouTube(MiniaturesYouTube):
 
     # ------------------------------------------------------------------ miniatures des autres chaînes
     def couverture(self, cle: str) -> bytes | None:
-        """Shape Saga, Swamp, Kevin : la même image que sur Instagram et TikTok (« miniature_s »), prise dans la vidéo."""
+        """Shape Saga, Swamp, Kevin : image choisie (config.yaml > miniatures), sinon « miniature_s » de la fiche, prise dans la vidéo."""
         if not self.depot:
             return super().couverture(cle)
         f = self.episodes().get(cle) or {}
         if not f.get("video_url"):
             return None
         video = requete(self.session, "GET", f["video_url"], timeout=300, etiquette="Vidéo hébergée").content
-        return extraire(video, float((f.get("meta") or {}).get("miniature_s", 1.5)))
+        return extraire(video, float(self.miniatures.get(cle, (f.get("meta") or {}).get("miniature_s", 1.5))))
 
     def entrees_grille(self):
         if not self.depot:

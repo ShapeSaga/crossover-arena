@@ -525,8 +525,8 @@ class Orchestrateur:
             try:
                 place = pub.places_disponibles(plateforme) if not test else None
             except ErreurPublication as exc:
-                log.warning("Places Buffer inconnues (%s) : on essaie quand même", exc)
-                place = None
+                log.warning("File Buffer illisible (%s) : %s attend le prochain passage, pas de doublon", exc, cle)
+                continue
             if place == 0:
                 self.alerter(f"file-{plateforme}", f"File Buffer pleine sur {NOMS[plateforme]} : {cle} attend une place.")
                 continue
@@ -572,7 +572,8 @@ class Orchestrateur:
             if not f.get("test") and self.publieurs["instagram"].places_disponibles("instagram") == 0:
                 return                                  # file pleine : nouvel essai au prochain passage, sans compter un refus
         except ErreurPublication as exc:
-            log.warning("Places Buffer inconnues (%s) : on essaie quand même", exc)
+            log.warning("File Buffer illisible (%s) : story %s au prochain passage", exc, cle)
+            return
         p = self.publication(cle, f, ep, "instagram", date + STORY_APRES)
         p.cle, p.texte, p.video_url, p.story = f"{cle}-story", "New reel 🔥", asset["browser_download_url"], True
         try:
@@ -658,6 +659,10 @@ class Orchestrateur:
         from .chaines_youtube import cycle
         cycle(self)
 
+    def sorties(self) -> None:
+        from .sortie import controler
+        controler(self)
+
     def menage(self) -> None:
         jours = self.conf["publication"]["hebergement"]["conserver_jours"]
         for cle, f in self.etat.episodes.items():
@@ -690,6 +695,6 @@ class Orchestrateur:
                         ("nouveaux horaires", self.replanifier), ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
                         ("miniatures des énigmes", self.remplacer_enigmes), ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
                         ("2e Short YouTube des 4 chaînes", self.chaines_youtube),
-                        ("ménage", self.menage)):
+                        ("sorties Instagram et TikTok", self.sorties), ("ménage", self.menage)):
             self._etape(nom, fn)
         self.etat.sauvegarder()
