@@ -5800,7 +5800,7 @@
      "ok": "2027-01-01T21:47:17.353917+00:00"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b3324452e0f5d2fa04cdcb7",
     "message": "programmé pour 2027-01-01T21:00:00.000Z"
@@ -6517,6 +6517,7 @@
    "creneau": "2027-01-01T22:00:00+00:00",
    "creneau_prevu": "2027-01-01T22:00:00+00:00",
    "envoye_le": "2027-01-01T14:55:41.732779+00:00",
+   "grille_yt": true,
    "message_id": 1212,
    "meta": {
     "genre": "trouve5",
