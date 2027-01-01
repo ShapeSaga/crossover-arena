@@ -116,7 +116,7 @@
  },
  "chaines_youtube": {
   "crossover": {
-   "surveille_le": "2027-01-01T16:35:45.205138+00:00",
+   "surveille_le": "2027-01-01T18:11:07.584206+00:00",
    "videos": {
     "EP134": {
      "id": "E7O4VHEnm68",
@@ -207,7 +207,7 @@
   "kevin": {
    "autorise_le": "2026-12-26T20:32:56.795979+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-01T16:35:47.956099+00:00",
+   "surveille_le": "2027-01-01T18:11:14.342898+00:00",
    "videos": {
     "EP004": {
      "id": "3J1h7GP9_NU",
@@ -307,7 +307,7 @@
   "shape": {
    "autorise_le": "2026-12-26T20:32:45.132099+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-01T16:35:45.998271+00:00",
+   "surveille_le": "2027-01-01T18:11:08.632821+00:00",
    "videos": {
     "EP138": {
      "id": "t5UcOc2CsTc",
@@ -402,7 +402,7 @@
   "swamp": {
    "autorise_le": "2026-12-26T20:32:51.449427+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-01T16:35:46.936901+00:00",
+   "surveille_le": "2027-01-01T18:11:10.767300+00:00",
    "videos": {
     "EP107": {
      "id": "iRQ7uRDE60E",
@@ -6249,6 +6249,7 @@
    "creneau": "2027-01-01T17:00:00+00:00",
    "creneau_prevu": "2027-01-01T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:16.053647+00:00",
+   "grille_yt": true,
    "message_id": 1120,
    "meta": {
     "genre": "enigme",
@@ -6519,6 +6520,11 @@
     "n": 1
    },
    "programme": {
+    "instagram": {
+     "id": "6b37ec375871fb99d58d0b72",
+     "message": "programmé pour 2027-01-02T22:00:00.000Z",
+     "reseaux": true
+    },
     "tiktok": {
      "id": "6b37c0ec5491fab350325356",
      "message": "programmé pour 2027-01-02T22:00:00.000Z",
@@ -6528,7 +6534,7 @@
    "refus": {
     "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "5 Pokémon are hiding around this volcano 🔍 #shorts",
    "valide_le": "2027-01-01T15:05:50.109127+00:00",
@@ -6662,9 +6668,9 @@
   }
  },
  "miniatures_refusees": {
-  "Kevin Got Cooked": "2027-01-01T14:45:46.231545+00:00",
-  "Shape Saga": "2027-01-01T14:45:43.366138+00:00",
-  "Swamp Replay": "2027-01-01T14:45:44.669765+00:00"
+  "Kevin Got Cooked": "2027-01-01T18:11:14.615407+00:00",
+  "Shape Saga": "2027-01-01T18:11:09.025434+00:00",
+  "Swamp Replay": "2027-01-01T18:11:11.163523+00:00"
  },
  "offset": 0,
  "pause": false,
