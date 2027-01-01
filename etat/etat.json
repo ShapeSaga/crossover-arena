@@ -22,7 +22,7 @@
   "abandon-EP203-youtube": "2026-12-31T17:25:36.928461+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
-  "file-instagram": "2026-12-31T13:15:31.657218+00:00",
+  "file-instagram": "2027-01-01T15:06:20.894285+00:00",
   "pub-EP019-tiktok": "2026-11-24T19:46:25.216670+00:00",
   "pub-EP058-youtube": "2026-12-06T01:05:46.423187+00:00",
   "pub-EP081-youtube": "2026-12-15T20:05:48.993877+00:00",
@@ -47,6 +47,7 @@
   "pub-EP202-youtube": "2026-12-30T19:13:48.308083+00:00",
   "pub-EP203-youtube": "2026-12-31T17:05:39.621980+00:00",
   "pub-EP213-youtube": "2027-01-01T14:55:46.469857+00:00",
+  "pub-EP214-youtube": "2027-01-01T15:06:20.664775+00:00",
   "rate-EP200": "2026-12-30T19:13:45.140294+00:00",
   "relance-EP011": "2026-11-20T06:18:27.429198+00:00",
   "relance-EP067": "2026-12-15T10:22:46.021712+00:00",
@@ -6464,13 +6465,170 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
    "titre": "5 Pokémon are hiding on this beach 🔍 #shorts",
    "valide_le": "2027-01-01T14:55:41.732811+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP213.mp4"
+  },
+  "EP214": {
+   "creneau": "2027-01-02T22:00:00+00:00",
+   "creneau_prevu": "2027-01-02T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:05:50.109094+00:00",
+   "message_id": 1216,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP214",
+    "legende": "Five Pokémon are hiding around this volcano. You know who to look for, now find them.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #pokemontrainer #videogames #gamergram",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "5 Pokémon are hiding around this volcano 🔍 #shorts",
+    "youtube_description": "Five Pokémon are hiding around this volcano. You know who to look for, now find them.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #gamergram #gamingislife #gamingchannel #gaming"
+   },
+   "programme": {
+    "tiktok": {
+     "id": "6b37c0ec5491fab350325356",
+     "message": "programmé pour 2027-01-02T22:00:00.000Z",
+     "reseaux": true
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
+   "test": false,
+   "titre": "5 Pokémon are hiding around this volcano 🔍 #shorts",
+   "valide_le": "2027-01-01T15:05:50.109127+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP214.mp4"
+  },
+  "EP215": {
+   "creneau_prevu": "2027-01-03T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:05:53.883706+00:00",
+   "message_id": 1219,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP215",
+    "legende": "Five Pokémon are hiding in the snow. You know who to look for, now find them.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #gaming #gamingislife #videogames",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Find all 5 Pokémon hiding in the snow 👀 #shorts",
+    "youtube_description": "Five Pokémon are hiding in the snow. You know who to look for, now find them.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gaming #gamingislife #videogames #pokemontrainer #gamergram #gamingchannel"
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "Find all 5 Pokémon hiding in the snow 👀 #shorts",
+   "valide_le": "2027-01-01T15:05:53.883735+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP215.mp4"
+  },
+  "EP216": {
+   "creneau_prevu": "2027-01-04T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:05:57.655642+00:00",
+   "message_id": 1222,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP216",
+    "legende": "Five Pokémon are hiding in this forest. You know who to look for, now find them.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #pokemontrainer #gaming #videogames",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "5 Pokémon are hiding in this forest 🔍 #shorts",
+    "youtube_description": "Five Pokémon are hiding in this forest. You know who to look for, now find them.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #gaming #videogames #gamergram #pokemonfan #gamingislife"
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "5 Pokémon are hiding in this forest 🔍 #shorts",
+   "valide_le": "2027-01-01T15:05:57.655670+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP216.mp4"
+  },
+  "EP217": {
+   "creneau_prevu": "2027-01-05T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:06:01.186480+00:00",
+   "message_id": 1225,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP217",
+    "legende": "Five Pokémon are hiding in this castle. You know who to look for, now find them.\n\nWhich one took you the longest? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #pokemontrainer #videogames #pokemonfan",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "5 Pokémon are hiding in this castle 🔍 #shorts",
+    "youtube_description": "Five Pokémon are hiding in this castle. You know who to look for, now find them.\n\nWhich one took you the longest? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #pokemontrainer #videogames #pokemonfan #gamingislife #gamingchannel #gamergram"
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "5 Pokémon are hiding in this castle 🔍 #shorts",
+   "valide_le": "2027-01-01T15:06:01.186510+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP217.mp4"
+  },
+  "EP218": {
+   "creneau_prevu": "2027-01-06T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:06:05.611627+00:00",
+   "message_id": 1228,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP218",
+    "legende": "Five to find in this cave, ten seconds per loop. Take your time, it starts over.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #gamingchannel #gamergram #gaming",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Can you find all 5 in this cave? 👀 #shorts",
+    "youtube_description": "Five to find in this cave, ten seconds per loop. Take your time, it starts over.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gamergram #gaming #pokemonfan #gamingislife #videogames"
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "Can you find all 5 in this cave? 👀 #shorts",
+   "valide_le": "2027-01-01T15:06:05.611656+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP218.mp4"
+  },
+  "EP219": {
+   "creneau_prevu": "2027-01-07T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:06:09.427456+00:00",
+   "message_id": 1231,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP219",
+    "legende": "Five to find on this mountain, ten seconds per loop. Take your time, it starts over.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #gaming #gamergram #gamingislife",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Find all 5 Pokémon hiding on this mountain 👀 #shorts",
+    "youtube_description": "Five to find on this mountain, ten seconds per loop. Take your time, it starts over.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gaming #gamergram #gamingislife #videogames #pokemontrainer #gamingchannel"
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "Find all 5 Pokémon hiding on this mountain 👀 #shorts",
+   "valide_le": "2027-01-01T15:06:09.427485+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP219.mp4"
+  },
+  "EP220": {
+   "creneau_prevu": "2027-01-08T22:00:00+00:00",
+   "envoye_le": "2027-01-01T15:06:14.853528+00:00",
+   "message_id": 1234,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP220",
+    "legende": "Five to find in this haunted manor, ten seconds per loop. Take your time, it starts over.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #gamergram #gamingchannel #gamingislife",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Can you find all 5 in this haunted manor? 👀 #shorts",
+    "youtube_description": "Five to find in this haunted manor, ten seconds per loop. Take your time, it starts over.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamergram #gamingchannel #gamingislife #videogames #pokemonfan #gaming"
+   },
+   "programme": {},
+   "statut": "valide",
+   "test": false,
+   "titre": "Can you find all 5 in this haunted manor? 👀 #shorts",
+   "valide_le": "2027-01-01T15:06:14.853595+00:00",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP220.mp4"
   }
  },
  "miniatures_refusees": {
