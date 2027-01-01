@@ -5683,6 +5683,16 @@
      "message": "programmé pour 2027-01-01T01:00:00.000Z"
     }
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DholOmUxQ8N/",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7725638680010050836",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    }
+   },
    "statut": "publie",
    "story_abandon": true,
    "story_refus": 3,
@@ -5724,6 +5734,16 @@
     "youtube": {
      "id": "6b322fedc62895d0de60f289",
      "message": "programmé pour 2026-12-31T20:00:00.000Z"
+    }
+   },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhoDFVXNW2N/",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7725561846861778194",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
     }
    },
    "statut": "publie",
@@ -5769,6 +5789,16 @@
    },
    "refus": {
     "youtube": 3
+   },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/Dhqn8DJskri/",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7725932834535378194",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    }
    },
    "statut": "programme",
    "story": {
@@ -6244,6 +6274,16 @@
    "refus": {
     "youtube": 3
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhnuXALpFaC/",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7725515683102035206",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    }
+   },
    "statut": "publie",
    "test": false,
    "titre": "Can you spot the shiny? 👀 #shorts",
@@ -6287,6 +6327,16 @@
    },
    "refus": {
     "youtube": 3
+   },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhqTH_QyG8F/",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7725886615062711558",
+     "ok": "2027-01-01T21:47:17.353917+00:00"
+    }
    },
    "statut": "publie",
    "test": false,
@@ -6677,6 +6727,10 @@
  "offset": 0,
  "pause": false,
  "relais_a_confirmer": [],
+ "sorties_lues": {
+  "instagram": "2027-01-01T21:47:17.353917+00:00",
+  "tiktok": "2027-01-01T21:47:17.353917+00:00"
+ },
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
   "demande_le": null
