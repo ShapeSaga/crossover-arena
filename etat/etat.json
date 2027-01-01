@@ -21,6 +21,7 @@
   "abandon-EP202-youtube": "2026-12-30T19:25:36.791978+00:00",
   "abandon-EP203-youtube": "2026-12-31T17:25:36.928461+00:00",
   "abandon-EP213-youtube": "2027-01-01T15:15:39.410060+00:00",
+  "abandon-EP214-youtube": "2027-01-01T15:25:44.078568+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
   "etape-miniatures YouTube": "2026-11-20T16:56:53.711148+00:00",
   "file-instagram": "2027-01-01T15:06:20.894285+00:00",
@@ -193,6 +194,13 @@
      "id": "1lqJd1C5nP8",
      "sortie": "2027-01-01T22:00:00+00:00",
      "statut": "private / 2027-01-01T22:00:00Z"
+    },
+    "EP214": {
+     "debut": "2027-01-01T15:25:49.397181+00:00",
+     "envoye_le": "2027-01-01T15:25:50.137702+00:00",
+     "id": "QgJsHFcTKTg",
+     "sortie": "2027-01-02T22:00:00+00:00",
+     "statut": "private / 2027-01-02T22:00:00Z"
     }
    }
   },
@@ -6463,6 +6471,9 @@
     "titre": "5 Pokémon are hiding on this beach 🔍 #shorts",
     "youtube_description": "Five to find on this beach, ten seconds per loop. Take your time, it starts over.\n\nWhich one took you the longest? 👇\n\nNew puzzles every day at 12 PM and 5 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #pokemonfan #gamergram #gamingislife #gamingchannel #videogames #gaming"
    },
+   "poses_yt": {
+    "n": 0
+   },
    "programme": {
     "instagram": {
      "id": "6b37be73bb0f54f22d79d241",
@@ -6485,6 +6496,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP213.mp4"
   },
   "EP214": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-02T22:00:00+00:00",
    "creneau_prevu": "2027-01-02T22:00:00+00:00",
    "envoye_le": "2027-01-01T15:05:50.109094+00:00",
@@ -6507,7 +6521,7 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
    "statut": "valide",
    "test": false,
