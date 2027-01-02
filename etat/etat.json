@@ -5858,6 +5858,16 @@
    "refus": {
     "youtube": 3
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhrJ8W_MmCB/",
+     "ok": "2027-01-02T01:35:46.730239+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@crossover.arena/video/7726009718841396501",
+     "ok": "2027-01-02T01:35:46.730239+00:00"
+    }
+   },
    "statut": "programme",
    "story_abandon": true,
    "story_refus": 3,
@@ -7004,8 +7014,8 @@
  "pause": false,
  "relais_a_confirmer": [],
  "sorties_lues": {
-  "instagram": "2027-01-01T22:35:41.540220+00:00",
-  "tiktok": "2027-01-01T22:35:41.540220+00:00"
+  "instagram": "2027-01-02T01:35:46.730239+00:00",
+  "tiktok": "2027-01-02T01:35:46.730239+00:00"
  },
  "youtube": {
   "autorise_le": "2026-11-20T00:41:48.428773+00:00",
