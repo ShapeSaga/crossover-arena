@@ -429,6 +429,9 @@
     },
     "EP119": {
      "id": "DPaJrEOV5_c",
+     "poses_yt": {
+      "n": 0
+     },
      "statut": "sorti par Buffer"
     },
     "EP142": {
@@ -5987,7 +5990,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP188.mp4"
   },
   "EP189": {
-   "creneau_prevu": "2027-01-04T01:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-10T20:00:00+00:00",
    "envoye_le": "2026-12-28T02:05:37.357454+00:00",
    "message_id": 1036,
    "meta": {
@@ -6027,7 +6031,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP190.mp4"
   },
   "EP191": {
-   "creneau_prevu": "2027-01-05T01:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-11T01:00:00+00:00",
    "envoye_le": "2026-12-28T23:05:39.728391+00:00",
    "message_id": 1057,
    "meta": {
@@ -6067,7 +6072,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP192.mp4"
   },
   "EP193": {
-   "creneau_prevu": "2027-01-06T01:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-11T20:00:00+00:00",
    "envoye_le": "2026-12-29T23:05:56.277498+00:00",
    "message_id": 1082,
    "meta": {
@@ -6125,8 +6131,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP195.mp4"
   },
   "EP196": {
-   "creneau": "2027-01-08T01:00:00+00:00",
-   "creneau_prevu": null,
+   "creneau": null,
+   "creneau_prevu": "2027-01-12T20:00:00+00:00",
    "envoye_le": "2026-12-30T08:05:39.531098+00:00",
    "message_id": 1099,
    "meta": {
@@ -6138,12 +6144,7 @@
     "titre": "Torterra & Gigalith vs Incineroar & Florges… this one went down to the wire 🌿🔥 #shorts",
     "youtube_description": "Honestly, I changed my mind three times watching this one.\nNo safe side in this one: each of them has the type to hurt the other badly.\n\nBuild your dream team of 2 in the comments and I'll make them fight 👇\n\nNew battle every day at 3 PM and 8 PM ET. If you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gaming #gamergram #pokemonfan #pokemontrainer #videogames"
    },
-   "programme": {
-    "tiktok": {
-     "id": "6b36243e6fcef7f14c74bb8b",
-     "message": "programmé pour 2027-01-08T01:00:00.000Z"
-    }
-   },
+   "programme": {},
    "rappel": true,
    "refus": {
     "youtube": 1
@@ -6176,7 +6177,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP197.mp4"
   },
   "EP198": {
-   "creneau_prevu": "2027-01-07T01:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-12T01:00:00+00:00",
    "envoye_le": "2026-12-30T23:05:41.090560+00:00",
    "message_id": 1154,
    "meta": {
@@ -6521,7 +6523,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP209.mp4"
   },
   "EP210": {
-   "creneau_prevu": "2027-01-09T01:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-13T01:00:00+00:00",
    "envoye_le": "2027-01-01T23:05:47.797496+00:00",
    "message_id": 1249,
    "meta": {
@@ -6694,7 +6697,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP215.mp4"
   },
   "EP216": {
-   "creneau_prevu": "2027-01-04T22:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-04T01:00:00+00:00",
    "envoye_le": "2027-01-01T15:05:57.655642+00:00",
    "message_id": 1222,
    "meta": {
@@ -6715,7 +6719,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP216.mp4"
   },
   "EP217": {
-   "creneau_prevu": "2027-01-05T22:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-04T22:00:00+00:00",
    "envoye_le": "2027-01-01T15:06:01.186480+00:00",
    "message_id": 1225,
    "meta": {
@@ -6736,7 +6741,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP217.mp4"
   },
   "EP218": {
-   "creneau_prevu": "2027-01-06T22:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-05T01:00:00+00:00",
    "envoye_le": "2027-01-01T15:06:05.611627+00:00",
    "message_id": 1228,
    "meta": {
@@ -6757,7 +6763,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP218.mp4"
   },
   "EP219": {
-   "creneau_prevu": "2027-01-07T22:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-05T22:00:00+00:00",
    "envoye_le": "2027-01-01T15:06:09.427456+00:00",
    "message_id": 1231,
    "meta": {
@@ -6778,7 +6785,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP219.mp4"
   },
   "EP220": {
-   "creneau_prevu": "2027-01-08T22:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-06T01:00:00+00:00",
    "envoye_le": "2027-01-01T15:06:14.853528+00:00",
    "message_id": 1234,
    "meta": {
@@ -6799,7 +6807,8 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP220.mp4"
   },
   "EP221": {
-   "creneau_prevu": "2027-01-09T22:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": "2027-01-06T22:00:00+00:00",
    "envoye_le": "2027-01-01T23:06:00.341556+00:00",
    "message_id": 1258,
    "meta": {
@@ -6820,10 +6829,11 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP221.mp4"
   }
  },
+ "essai_applique": "2027-01-04",
  "miniatures_refusees": {
-  "Kevin Got Cooked": "2027-01-01T22:25:45.469323+00:00",
-  "Shape Saga": "2027-01-01T22:25:41.159285+00:00",
-  "Swamp Replay": "2027-01-01T22:25:43.275830+00:00"
+  "Kevin Got Cooked": "2027-01-02T00:35:44.825793+00:00",
+  "Shape Saga": "2027-01-02T00:35:41.582393+00:00",
+  "Swamp Replay": "2027-01-02T00:35:43.011276+00:00"
  },
  "offset": 0,
  "pause": false,
