@@ -116,7 +116,7 @@
  },
  "chaines_youtube": {
   "crossover": {
-   "surveille_le": "2027-01-02T00:15:42.928828+00:00",
+   "surveille_le": "2027-01-02T01:15:59.231518+00:00",
    "videos": {
     "EP134": {
      "id": "E7O4VHEnm68",
@@ -209,7 +209,7 @@
   "kevin": {
    "autorise_le": "2026-12-26T20:32:56.795979+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-02T00:15:48.445652+00:00",
+   "surveille_le": "2027-01-02T01:16:01.784363+00:00",
    "videos": {
     "EP004": {
      "id": "3J1h7GP9_NU",
@@ -309,7 +309,7 @@
   "shape": {
    "autorise_le": "2026-12-26T20:32:45.132099+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-02T00:15:45.526882+00:00",
+   "surveille_le": "2027-01-02T01:15:59.943692+00:00",
    "videos": {
     "EP138": {
      "id": "t5UcOc2CsTc",
@@ -411,7 +411,7 @@
   "swamp": {
    "autorise_le": "2026-12-26T20:32:51.449427+00:00",
    "demande_le": null,
-   "surveille_le": "2027-01-02T00:15:47.210244+00:00",
+   "surveille_le": "2027-01-02T01:16:00.884042+00:00",
    "videos": {
     "EP107": {
      "id": "iRQ7uRDE60E",
@@ -512,7 +512,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 3,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -6952,6 +6952,46 @@
    "titre": "Find all 5 Pokémon hiding around this cozy chalet 👀 #shorts",
    "valide_le": "2027-01-02T00:55:36.626250+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP230.mp4"
+  },
+  "EP231": {
+   "creneau_prevu": "2027-01-07T22:00:00+00:00",
+   "envoye_le": "2027-01-02T01:15:45.579833+00:00",
+   "message_id": 1283,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP231",
+    "legende": "Five Pokémon are hiding on these cliffs. You know who to look for, now find them.\n\nWhich one took you the longest? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #gamingislife #gaming #gamergram",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Find all 5 Pokémon hiding on these cliffs 👀 #shorts",
+    "youtube_description": "Five Pokémon are hiding on these cliffs. You know who to look for, now find them.\n\nWhich one took you the longest? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gaming #gamergram #pokemontrainer #gamingchannel #pokemonfan"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Find all 5 Pokémon hiding on these cliffs 👀 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP231.mp4"
+  },
+  "EP232": {
+   "creneau_prevu": "2027-01-08T22:00:00+00:00",
+   "envoye_le": "2027-01-02T01:15:53.225792+00:00",
+   "message_id": 1286,
+   "meta": {
+    "genre": "trouve5",
+    "hashtags": [],
+    "id": "EP232",
+    "legende": "Five Pokémon are hiding in this land of magma. You know who to look for, now find them.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\n📲 Crossover Arena is on YouTube, TikTok & Instagram — links in bio 🔗\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#pokemon #pokemoncommunity #gamingchannel #gaming #gamergram",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Can you find all 5 in this land of magma? 👀 #shorts",
+    "youtube_description": "Five Pokémon are hiding in this land of magma. You know who to look for, now find them.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #gaming #gamergram #gamingislife #pokemontrainer #videogames"
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "Can you find all 5 in this land of magma? 👀 #shorts",
+   "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP232.mp4"
   }
  },
  "essai_applique": "2027-01-04",
@@ -6962,11 +7002,7 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  976274164,
-  976274165,
-  976274166
- ],
+ "relais_a_confirmer": [],
  "sorties_lues": {
   "instagram": "2027-01-01T22:35:41.540220+00:00",
   "tiktok": "2027-01-01T22:35:41.540220+00:00"
