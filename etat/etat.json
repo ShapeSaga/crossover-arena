@@ -20,6 +20,7 @@
   "abandon-EP201-youtube": "2026-12-30T13:25:34.469505+00:00",
   "abandon-EP202-youtube": "2026-12-30T19:25:36.791978+00:00",
   "abandon-EP203-youtube": "2026-12-31T17:25:36.928461+00:00",
+  "abandon-EP204-youtube": "2027-01-02T09:25:41.957357+00:00",
   "abandon-EP213-youtube": "2027-01-01T15:15:39.410060+00:00",
   "abandon-EP214-youtube": "2027-01-01T15:25:44.078568+00:00",
   "decale-EP130": "2026-12-24T00:45:45.221200+00:00",
@@ -196,6 +197,13 @@
      "id": "ly9EREIz8cQ",
      "sortie": "2027-01-02T17:00:00+00:00",
      "statut": "private / 2027-01-02T17:00:00Z"
+    },
+    "EP204": {
+     "debut": "2027-01-02T09:25:47.253880+00:00",
+     "envoye_le": "2027-01-02T09:25:48.000954+00:00",
+     "id": "ZPL8bybxLeY",
+     "sortie": "2027-01-03T17:00:00+00:00",
+     "statut": "private / 2027-01-03T17:00:00Z"
     },
     "EP213": {
      "debut": "2027-01-01T15:15:45.834402+00:00",
@@ -6451,6 +6459,9 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP203.mp4"
   },
   "EP204": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-03T17:00:00+00:00",
    "creneau_prevu": "2027-01-03T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:25.338312+00:00",
@@ -6476,9 +6487,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "4 Legendaries are hiding in this crowd ⚡ #shorts",
    "valide_le": "2026-12-30T13:05:38.996690+00:00",
