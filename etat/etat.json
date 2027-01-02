@@ -48,6 +48,7 @@
   "pub-EP201-youtube": "2026-12-30T13:05:45.810685+00:00",
   "pub-EP202-youtube": "2026-12-30T19:13:48.308083+00:00",
   "pub-EP203-youtube": "2026-12-31T17:05:39.621980+00:00",
+  "pub-EP204-youtube": "2027-01-02T09:05:47.537055+00:00",
   "pub-EP213-youtube": "2027-01-01T14:55:46.469857+00:00",
   "pub-EP214-youtube": "2027-01-01T15:06:20.664775+00:00",
   "rate-EP200": "2026-12-30T19:13:45.140294+00:00",
@@ -6450,6 +6451,7 @@
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP203.mp4"
   },
   "EP204": {
+   "creneau": "2027-01-03T17:00:00+00:00",
    "creneau_prevu": "2027-01-03T17:00:00+00:00",
    "envoye_le": "2026-12-30T11:46:25.338312+00:00",
    "message_id": 1126,
@@ -6463,7 +6465,19 @@
     "titre": "4 Legendaries are hiding in this crowd ⚡ #shorts",
     "youtube_description": "Four Legendaries, one crowd, all the same color. Watch until the end, one of them is late.\n\nHow many did you find? Name them 👇\n\nNew puzzle every day at 12 PM ET, and new battles at 3 PM and 8 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Shiny sprites: PMD Sprite Collab (sprites.pmdcollab.org), El_Pangoro_Parse, Deeshura, Emmuffin, Anonymous · CC BY-NC 4.0\n\n#shorts #pokemon #pokemoncommunity #gamergram #videogames #pokemonfan #pokemontrainer #gamingislife #gamingchannel"
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b38bdec392b2fb2d32e2640",
+     "message": "programmé pour 2027-01-03T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b38bdea5491fab3509f6da9",
+     "message": "programmé pour 2027-01-03T17:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "4 Legendaries are hiding in this crowd ⚡ #shorts",
