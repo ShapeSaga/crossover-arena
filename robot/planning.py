@@ -23,7 +23,15 @@ def genre(f: dict) -> str:
 
 def cadence_de(cadence: dict, g: str) -> dict:
     """La cadence d'un genre. 30/12 : les énigmes ont leurs heures à elles (creneaux_enigmes), jamais celles des combats, et inversement."""
-    return {**cadence, "creneaux": cadence.get(HEURES[g]) or []} if g in HEURES else cadence
+    return {**cadence, "creneaux": cadence.get(HEURES[g]) or [], "genre": g} if g in HEURES else cadence
+
+
+def heures_du_jour(jour: date, cadence: dict) -> list[str]:
+    """Les heures de ce genre ce jour-là. « essai » (02/01/2027) : autres heures entre deux dates comprises, puis retour automatique."""
+    e = cadence.get("essai") or {}
+    if e and e["du"] <= jour.isoformat() <= e["au"]:
+        return e.get(HEURES.get(cadence.get("genre"), "creneaux"), cadence["creneaux"]) or []
+    return cadence["creneaux"]
 
 
 def _hm(texte: str) -> time:
@@ -48,7 +56,7 @@ def jour_cible(maintenant: datetime, cadence: dict) -> date | None:
 
 def creneaux_du_jour(jour: date, cadence: dict) -> list[datetime]:
     tz = ZoneInfo(cadence["fuseau"])
-    return [datetime.combine(jour, h, tz) for h in sorted(_hm(x) for x in cadence["creneaux"])]
+    return [datetime.combine(jour, h, tz) for h in sorted(_hm(x) for x in heures_du_jour(jour, cadence))]
 
 
 def places_libres(episodes: dict, maintenant: datetime, cadence: dict) -> tuple[date | None, list[datetime]]:

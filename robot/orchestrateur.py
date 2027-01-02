@@ -367,15 +367,14 @@ class Orchestrateur:
         pris = {f.get("creneau") or f.get("creneau_prevu") for f in memes if f["statut"] in planning.ACTIFS}
         pris |= {f["relance_yt"] for f in memes if f.get("relance_yt")}   # Short YouTube relancé
         marge = timedelta(minutes=self.conf["cadence"]["marge_minutes"])
-        heures = sorted(tuple(int(x) for x in h.split(":")) for h in planning.cadence_de(self.conf["cadence"], genre)["creneaux"])
+        cadence = planning.cadence_de(self.conf["cadence"], genre)
         par_jour = {}                                   # Buffer refuse plus de 2 Shorts YouTube par jour
         for x in pris:
             if x:
                 j = datetime.fromisoformat(x).astimezone(tz).date()
                 par_jour[j] = par_jour.get(j, 0) + 1
         for d in range(90):
-            for hh, mm in heures:
-                dt = datetime.combine(now.date() + timedelta(days=d), time(hh, mm), tz)
+            for dt in planning.creneaux_du_jour(now.date() + timedelta(days=d), cadence):
                 if (dt >= max(now + marge, apres or now) and dt.astimezone(timezone.utc).isoformat() not in pris
                         and par_jour.get(dt.date(), 0) < MAX_YOUTUBE_JOUR):
                     par_jour[dt.date()] = par_jour.get(dt.date(), 0) + 1
@@ -643,6 +642,45 @@ class Orchestrateur:
             lignes += [f"⚠️ {echapper(e)}" for e in echecs]
             self.bot.envoyer_message("🕘 <b>Nouveaux horaires appliqués</b> (" + " et ".join(voulus) + ")\n" + "\n".join(lignes))
 
+    def appliquer_essai(self) -> None:
+        """Essai d'horaires (config.yaml > cadence.essai) : une seule fois, les vidéos en réserve prennent les nouvelles places.
+        Combats : ceux dont l'heure n'existe plus passent après. « Trouve les 5 » : resserrées dans l'ordre.
+        Une vidéo entièrement programmée, ou déjà chez YouTube, ne bouge jamais (elle sortirait deux fois)."""
+        cadence = self.conf["cadence"]
+        e = cadence.get("essai")
+        if not e or self.etat.donnees.get("essai_applique") == e["du"]:
+            return
+        tz = ZoneInfo(cadence["fuseau"])
+        debut = datetime.combine(datetime.fromisoformat(e["du"]).date(), time(0, 0), tz)
+        sur_youtube = ((self.etat.donnees.get("chaines_youtube") or {}).get("crossover") or {}).get("videos") or {}
+        lignes = []
+        for genre in ("combat", "trouve5"):
+            cad, bouge = planning.cadence_de(cadence, genre), []
+            for cle, f in self.etat.episodes.items():
+                iso = f.get("creneau") or f.get("creneau_prevu")
+                if (planning.genre(f) != genre or f["statut"] not in (VALIDE, ENVOYE) or f.get("test")
+                        or cle in sur_youtube or not iso):
+                    continue
+                dt = datetime.fromisoformat(iso).astimezone(tz)
+                if dt >= debut and (genre == "trouve5" or dt not in planning.creneaux_du_jour(dt.date(), cad)):
+                    try:
+                        for p in list(f.get("programme") or {}):        # confiée en partie (EP196, TikTok) : retirée de Buffer d'abord
+                            self.publieurs[p].supprimer(f["programme"][p]["id"])
+                            f["programme"].pop(p)
+                    except ErreurPublication as exc:
+                        lignes.append(f"⚠️ {echapper(cle)} garde son heure : {echapper(str(exc))}")
+                        continue
+                    bouge.append((dt, cle, f))
+            bouge.sort(key=lambda x: x[:2])
+            for _, _, f in bouge:
+                f["creneau"] = f["creneau_prevu"] = None
+            for (_, cle, f), dt in zip(bouge, self.creneaux_libres(len(bouge), debut, genre) if bouge else []):
+                f["creneau_prevu"] = dt.astimezone(timezone.utc).isoformat()
+                lignes.append(f"• {echapper(cle)} → {planning.en_clair(dt, cadence)}")
+        self.etat.donnees["essai_applique"] = e["du"]
+        self.etat.sauvegarder()
+        self.bot.envoyer_message(f"🧪 <b>Essai du {e['du']} au {e['au']}</b> : une énigme de map remplace le combat de 2 h.\n" + "\n".join(lignes))
+
     def echecs_fabrication(self) -> None:
         """Le générateur tourne avant le robot : s'il a échoué, Chahine doit le savoir (sinon rien n'arrive, sans explication)."""
         fichier = RACINE / "etat" / "echecs_fabrication.json"
@@ -692,7 +730,8 @@ class Orchestrateur:
         if manquants:
             raise SystemExit("Secrets manquants : " + ", ".join(manquants))
         for nom, fn in (("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
-                        ("nouveaux horaires", self.replanifier), ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
+                        ("nouveaux horaires", self.replanifier), ("essai d'horaires", self.appliquer_essai),
+                        ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
                         ("miniatures des énigmes", self.remplacer_enigmes), ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
                         ("2e Short YouTube des 4 chaînes", self.chaines_youtube),
                         ("sorties Instagram et TikTok", self.sorties), ("ménage", self.menage)):
