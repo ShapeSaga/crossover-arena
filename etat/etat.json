@@ -512,7 +512,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 2,
+  "clics_recus": 3,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -5830,6 +5830,7 @@
    "creneau": "2027-01-02T01:00:00+00:00",
    "creneau_prevu": "2027-01-02T01:00:00+00:00",
    "envoye_le": "2026-12-28T01:25:39.937954+00:00",
+   "grille_yt": true,
    "message_id": 1020,
    "meta": {
     "hashtags": [],
@@ -6864,7 +6865,7 @@
     "youtube_description": "Five to find around this ship, ten seconds per loop. Take your time, it starts over.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamergram #gamingchannel #videogames #pokemonfan #gamingislife #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Can you find all 5 around this ship? 👀 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP226.mp4"
@@ -6884,9 +6885,10 @@
     "youtube_description": "Somewhere on this tropical island, five Pokémon are waiting to be found. The last one always takes forever.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamingchannel #pokemontrainer #videogames #gamergram #gaming #gamingislife"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Can you find all 5 on this tropical island? 👀 #shorts",
+   "valide_le": "2027-01-02T01:05:40.787518+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP227.mp4"
   },
   "EP228": {
@@ -6904,7 +6906,7 @@
     "youtube_description": "Five to find in this lagoon, ten seconds per loop. Take your time, it starts over.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #videogames #gamingchannel #gamingislife #gamergram #pokemontrainer #pokemonfan"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "refuse",
    "test": false,
    "titre": "Find all 5 Pokémon hiding in this lagoon 👀 #shorts",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP228.mp4"
@@ -6961,8 +6963,9 @@
  "offset": 0,
  "pause": false,
  "relais_a_confirmer": [
-  976274162,
-  976274163
+  976274164,
+  976274165,
+  976274166
  ],
  "sorties_lues": {
   "instagram": "2027-01-01T22:35:41.540220+00:00",
