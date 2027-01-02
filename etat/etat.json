@@ -512,7 +512,7 @@
   "21:00"
  ],
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 2,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -6924,9 +6924,10 @@
     "youtube_description": "Somewhere in this Japanese village, five Pokémon are waiting to be found. The last one always takes forever.\n\nDid you get all 5? Be honest 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gamingislife #gamergram #pokemontrainer #gamingchannel #pokemonfan #gaming"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Can you find all 5 in this Japanese village? 👀 #shorts",
+   "valide_le": "2027-01-02T00:55:37.220677+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP229.mp4"
   },
   "EP230": {
@@ -6944,9 +6945,10 @@
     "youtube_description": "Five Pokémon are hiding around this cozy chalet. You know who to look for, now find them.\n\nHow many did you find on the first loop? 👇\n\nNew puzzles every day at 12 PM, 5 PM and 8 PM ET, and new battles at 3 PM ET ⚡\nIf you like these, subscribe, there's a lot more coming.\n\n📲 Follow Crossover Arena everywhere:\n▶️ TikTok: https://www.tiktok.com/@crossover.arena\n📸 Instagram: https://www.instagram.com/crossoverarena/\n🔔 Subscribe: https://www.youtube.com/@CrossoverArena?sub_confirmation=1\n\n🎨 Sprites: PMD Sprite Collab (sprites.pmdcollab.org)\n\n#shorts #pokemon #pokemoncommunity #gaming #videogames #gamingislife #gamingchannel #pokemonfan #pokemontrainer"
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Find all 5 Pokémon hiding around this cozy chalet 👀 #shorts",
+   "valide_le": "2027-01-02T00:55:36.626250+00:00",
    "video_url": "https://github.com/ShapeSaga/crossover-arena/releases/download/videos/EP230.mp4"
   }
  },
@@ -6958,7 +6960,10 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [],
+ "relais_a_confirmer": [
+  976274162,
+  976274163
+ ],
  "sorties_lues": {
   "instagram": "2027-01-01T22:35:41.540220+00:00",
   "tiktok": "2027-01-01T22:35:41.540220+00:00"
